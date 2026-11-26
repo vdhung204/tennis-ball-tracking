@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "method": "manual correspondences on the first frame of each fixed camera; not a trained court detector",
+  "dimensions_m": {"length": 23.77, "doubles_width": 10.97, "singles_width": 8.23, "service_distance_from_net": 6.4},
+  "videos": {
+    "video_005": {
+      "reference_size": [1920, 1080],
+      "image_points": [[206,779],[1704,781],[568,575],[1359,575]],
+      "court_points": [[1.37,23.77],[9.6,23.77],[1.37,18.285],[9.6,18.285]],
+      "reference_frame": "val/video_005/frames/ytb_005_r001/000002.png"
+    },
+    "video_001": {
+      "reference_size": [1920, 1080],
+      "image_points": [[373,525],[1527,525],[950,801],[951,405]],
+      "court_points": [[1.37,18.285],[9.6,18.285],[5.485,23.77],[5.485,11.885]],
+      "reference_frame": "test/video_001/frames/ytb_001_r001/000000.png"
+    }
+  }
+}

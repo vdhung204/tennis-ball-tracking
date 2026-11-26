@@ -1,0 +1,2 @@
+# Tested on Colab T4 with torch 2.14.1+cu130. FFmpeg is also required.
+ultralytics==8.4.218

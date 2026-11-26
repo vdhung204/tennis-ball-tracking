@@ -1,0 +1,12 @@
+{
+  "checkpoint": "/content/drive/MyDrive/datasets/tennis_dataset/tracknetv2_run_01/epoch04.pt",
+  "sha256": "a0f665bc727146595ea47fe4c931655ae9a0a36e65cb4418460f017e2457d35f",
+  "frames": 5004,
+  "split": "test",
+  "imgsz": 512,
+  "batch": 8,
+  "players": false,
+  "model": "tracknet",
+  "preprocessing": "cached OpenCV RGB INTER_LINEAR 512x288",
+  "annotation_sha256": "6458d9b767f1d0029d48a341db654dd8913b189ddea2f0aeccddd0530d9b2445"
+}

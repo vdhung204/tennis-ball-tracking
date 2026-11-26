@@ -1,0 +1,1867 @@
+{
+  "curated_on": "2026-11-26",
+  "purpose": "Primary evidence for the report; duplicate backups, transfer logs and regenerable outputs removed.",
+  "checkpoint_manifest": "checkpoints/manifest.json",
+  "imported_files": [
+    {
+      "path": "log/phase3/comparison.csv",
+      "bytes": 1061,
+      "sha256": "190bda1829b5128615ade2c0e3b6a07f217089bbc2596c961baff0bbf7549f32",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\comparison.csv"
+    },
+    {
+      "path": "log/phase3/comparison.json",
+      "bytes": 2451,
+      "sha256": "3a38cffa0b43283474700fbc2387c3afbf72d069815c306e8e8de11908988d0a",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_live_backup\\comparison.json"
+    },
+    {
+      "path": "log/phase3/frozen_selection.json",
+      "bytes": 4573,
+      "sha256": "b8cc24816c02d33bff3c46fdcd9eeb9acb596b82a97d0fe199b39f0d57e1d745",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_live_backup\\frozen_selection.json"
+    },
+    {
+      "path": "log/phase3/reports/cache_metadata/cnn_epoch01_val.metadata.json",
+      "bytes": 419,
+      "sha256": "153ad6dcffe0b1334c488edcbfcdf7a28c502c660f7864507412f60f4c32a6d2",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\reports\\cache_metadata\\cnn_epoch01_val.metadata.json"
+    },
+    {
+      "path": "log/phase3/reports/cache_metadata/cnn_epoch02_val.metadata.json",
+      "bytes": 419,
+      "sha256": "a394b8826a2f496ad5ffbc09a07a7af03ac46e29d4d1b3d08e929040e7be66df",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\reports\\cache_metadata\\cnn_epoch02_val.metadata.json"
+    },
+    {
+      "path": "log/phase3/reports/cache_metadata/cnn_finetuned_test.metadata.json",
+      "bytes": 417,
+      "sha256": "16d39fb57afd8aa9bfe45c01f38a2446352b7b73645f7d3ae8d0d2f12c0f539c",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\reports\\cache_metadata\\cnn_finetuned_test.metadata.json"
+    },
+    {
+      "path": "log/phase3/reports/cache_metadata/cnn_finetuned_val.metadata.json",
+      "bytes": 416,
+      "sha256": "73384fb86f04d988fb460bd81fab191aa2ac464506e326dba5ea9e2447f7bef0",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\reports\\cache_metadata\\cnn_finetuned_val.metadata.json"
+    },
+    {
+      "path": "log/phase3/reports/cache_metadata/cnn_prior_test.metadata.json",
+      "bytes": 448,
+      "sha256": "5e67ada1f1bb199f99d0c5514468b9c90c8b288d59773357bbe0fff32bd5ac4d",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\reports\\cache_metadata\\cnn_prior_test.metadata.json"
+    },
+    {
+      "path": "log/phase3/reports/cache_metadata/cnn_prior_val.metadata.json",
+      "bytes": 447,
+      "sha256": "680c5a98c6afdb99f693ae9258756b34c1ab75919fc084ce996e477ad90284db",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\reports\\cache_metadata\\cnn_prior_val.metadata.json"
+    },
+    {
+      "path": "log/phase3/reports/cache_metadata/tracknet_epoch01_val.metadata.json",
+      "bytes": 429,
+      "sha256": "64752a4065785dcfa3f6774f6711dc7a0c99287e6104a1902542b51c04e835de",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\reports\\cache_metadata\\tracknet_epoch01_val.metadata.json"
+    },
+    {
+      "path": "log/phase3/reports/cache_metadata/tracknet_epoch03_val.metadata.json",
+      "bytes": 429,
+      "sha256": "b2bd10d976119d11b112af70bba9a6ed0ebe9c3c151979db51e916272209335c",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\reports\\cache_metadata\\tracknet_epoch03_val.metadata.json"
+    },
+    {
+      "path": "log/phase3/reports/cache_metadata/tracknet_finetuned_val.metadata.json",
+      "bytes": 426,
+      "sha256": "5a5c57bbb140b0ba584161e5e4008a8230d4f13eceafce4f3ead83313edcc916",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\reports\\cache_metadata\\tracknet_finetuned_val.metadata.json"
+    },
+    {
+      "path": "log/phase3/reports/cache_metadata/tracknet_prior_test.metadata.json",
+      "bytes": 439,
+      "sha256": "5579db238943cd3488c84c298b1689630990ae1991bbc6460100b8dead34627d",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\reports\\cache_metadata\\tracknet_prior_test.metadata.json"
+    },
+    {
+      "path": "log/phase3/reports/cache_metadata/tracknet_prior_val.metadata.json",
+      "bytes": 438,
+      "sha256": "4f9a109cc95cc3e5d36e4b2e94be4973cd0f0ec906cd4d17b8a611fee058cbab",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\reports\\cache_metadata\\tracknet_prior_val.metadata.json"
+    },
+    {
+      "path": "log/phase3/reports/cache_metadata/yolo_epoch01_val.metadata.json",
+      "bytes": 492,
+      "sha256": "386a39f8b95c4e4bbe365cfc234113d2576425c5e6a4f0683f62689feb6d4774",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_live_backup\\validation\\yolo_epoch01_metadata.json"
+    },
+    {
+      "path": "log/phase3/reports/cache_metadata/yolo_epoch02_test.metadata.json",
+      "bytes": 493,
+      "sha256": "14f905351040563885e374cfba27495a5624550e3cbf991568b45fe292465e46",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\reports\\cache_metadata\\yolo_epoch02_test.metadata.json"
+    },
+    {
+      "path": "log/phase3/reports/cache_metadata/yolo_epoch02_val.metadata.json",
+      "bytes": 492,
+      "sha256": "340723b237d65eb4faf37513f9e2fcd0f31b7e80f43d7eb630d1ce1383f6846d",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\reports\\cache_metadata\\yolo_epoch02_val.metadata.json"
+    },
+    {
+      "path": "log/phase3/reports/cache_metadata/yolo_epoch03_val.metadata.json",
+      "bytes": 492,
+      "sha256": "25dc32c2f0425b001a668be7c477d3588c172df8bb82c106c13427ae23177aef",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\reports\\cache_metadata\\yolo_epoch03_val.metadata.json"
+    },
+    {
+      "path": "log/phase3/reports/cache_metadata/yolo_prior_test.metadata.json",
+      "bytes": 336,
+      "sha256": "a363d785695cc1de543c1bbc3496a99b8d90a5076e1005fe0f55afdce7f9a746",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\reports\\cache_metadata\\yolo_prior_test.metadata.json"
+    },
+    {
+      "path": "log/phase3/reports/cache_metadata/yolo_prior_val.metadata.json",
+      "bytes": 335,
+      "sha256": "1e82133b86e128db711e29869491c5c1d2a42e984be144bc70b946bc9892dfc1",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_offline_checks\\val_refined.metadata.json"
+    },
+    {
+      "path": "log/phase3/reports/registry.json",
+      "bytes": 2984,
+      "sha256": "4d624a7858ba8e8136ed75b3d4f87422265077ebca46538ac315e0591d31b226",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\reports\\registry.json"
+    },
+    {
+      "path": "log/phase3/reports/test/cnn_finetuned/test_tracking_metrics.json",
+      "bytes": 878,
+      "sha256": "5f79bc94c0e0dae989cdcdd1723cf6e176f5b40b83ac53901f19231262fc0adb",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_live_backup\\test\\cnn_finetuned\\test_tracking_metrics.json"
+    },
+    {
+      "path": "log/phase3/reports/test/cnn_finetuned/test_tracking_points.json",
+      "bytes": 857309,
+      "sha256": "0df8e4009ecc0b8bafe9b6b6e0a42dd91486fce7be36db81ffc8814d96b84772",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\reports\\test\\cnn_finetuned\\test_tracking_points.json"
+    },
+    {
+      "path": "log/phase3/reports/test/cnn_prior/test_tracking_metrics.json",
+      "bytes": 998,
+      "sha256": "e446284e384e0ffccd6b9ea7657e82097efb8e538d0a12bf1d933cdfaeaf66d4",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_live_backup\\test\\cnn_prior\\test_tracking_metrics.json"
+    },
+    {
+      "path": "log/phase3/reports/test/cnn_prior/test_tracking_points.json",
+      "bytes": 857798,
+      "sha256": "e9e8ce6b00060571d4e70cfbfa094b8644da9c15bbb9bdd3afaf33e5fa1a0230",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\reports\\test\\cnn_prior\\test_tracking_points.json"
+    },
+    {
+      "path": "log/phase3/reports/test/tracknet_prior/test_tracking_metrics.json",
+      "bytes": 1002,
+      "sha256": "112ab3e644827c81715f85d6d18f7a0c17a1a2600a4dbc7e83c9abb8e256d77b",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_live_backup\\test\\tracknet_prior\\test_tracking_metrics.json"
+    },
+    {
+      "path": "log/phase3/reports/test/tracknet_prior/test_tracking_points.json",
+      "bytes": 875279,
+      "sha256": "648290de3dd228e7f910ab413b4d7233268cac414d0bea806e03bd37463ea861",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\reports\\test\\tracknet_prior\\test_tracking_points.json"
+    },
+    {
+      "path": "log/phase3/reports/test/yolo_epoch02/test_tracking_metrics.json",
+      "bytes": 987,
+      "sha256": "79b2981b1c5ce2b4c43aebec80e4b42daf567220d2b26b23058e743f8141eb0d",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_live_backup\\test\\yolo_epoch02\\test_tracking_metrics.json"
+    },
+    {
+      "path": "log/phase3/reports/test/yolo_epoch02/test_tracking_points.json",
+      "bytes": 871855,
+      "sha256": "fb3efd6b4618de647b0766ad30e398879dddffbe2ec2482e0397096bea5e478a",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\reports\\test\\yolo_epoch02\\test_tracking_points.json"
+    },
+    {
+      "path": "log/phase3/reports/test/yolo_prior/test_tracking_metrics.json",
+      "bytes": 986,
+      "sha256": "567404b5bbb1787c04b8b0a958c07cceffd55ee4b6919d8377e1bc51c865d7e6",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\TennisVisualizer_final\\reports\\test_tracking_metrics.json"
+    },
+    {
+      "path": "log/phase3/reports/test/yolo_prior/test_tracking_points.json",
+      "bytes": 875750,
+      "sha256": "3edeb7f3dbc88e31663cbb8e6c8a841eb54c4a99ae611365401ada1932ef2ef8",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\reports\\test\\yolo_prior\\test_tracking_points.json"
+    },
+    {
+      "path": "log/phase3/reports/validation/cnn_epoch01/tracker_selection.json",
+      "bytes": 1620,
+      "sha256": "ecae7831eec70c734d2c768bcbc503d098d7bfadb015a4c3ea102a71e9c883cc",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\reports\\validation\\cnn_epoch01\\tracker_selection.json"
+    },
+    {
+      "path": "log/phase3/reports/validation/cnn_epoch01/val_tracking_metrics.json",
+      "bytes": 886,
+      "sha256": "e04dfb9045998ac5e97ce543b856bc5ac74a86db4226a5b6d50fe71238ccf2af",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_live_backup\\validation\\cnn_epoch01.json"
+    },
+    {
+      "path": "log/phase3/reports/validation/cnn_epoch01/val_tracking_points.json",
+      "bytes": 914678,
+      "sha256": "630bf56f16516ac838f9150eccbdefb6fbeab7175cea11eeddbd1d57859052b7",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\reports\\validation\\cnn_epoch01\\val_tracking_points.json"
+    },
+    {
+      "path": "log/phase3/reports/validation/cnn_epoch01/validation_search.json",
+      "bytes": 36083,
+      "sha256": "59a6842ca795515c2c581f0f3595c7316587221a7074efb7222347705e458f20",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\reports\\validation\\cnn_epoch01\\validation_search.json"
+    },
+    {
+      "path": "log/phase3/reports/validation/cnn_epoch02/tracker_selection.json",
+      "bytes": 1624,
+      "sha256": "e449c26836bb5fedc98ef59eafec077976f706b95b6d97b213d7fa29dee90461",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\reports\\validation\\cnn_epoch02\\tracker_selection.json"
+    },
+    {
+      "path": "log/phase3/reports/validation/cnn_epoch02/val_tracking_metrics.json",
+      "bytes": 889,
+      "sha256": "83dcfa8774ae386cd22cebd0fca730a138c7e2ea65ced9be9b6a99aa9ec993c1",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_live_backup\\validation\\cnn_epoch02.json"
+    },
+    {
+      "path": "log/phase3/reports/validation/cnn_epoch02/val_tracking_points.json",
+      "bytes": 910076,
+      "sha256": "029e742dd2664cd55debf1df0e46d547fbb0b9542c2d752520d7c14db0affaff",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\reports\\validation\\cnn_epoch02\\val_tracking_points.json"
+    },
+    {
+      "path": "log/phase3/reports/validation/cnn_epoch02/validation_search.json",
+      "bytes": 36029,
+      "sha256": "37a75b7d41412f93f6ef2fc5c7f5acc71f7afd160feba5a0e3fee747d16b7900",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\reports\\validation\\cnn_epoch02\\validation_search.json"
+    },
+    {
+      "path": "log/phase3/reports/validation/cnn_finetuned/tracker_selection.json",
+      "bytes": 1622,
+      "sha256": "3054478efb525a347f20acf83f2a13b51b7ffeda5002450a993912a24df09a4d",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\reports\\validation\\cnn_finetuned\\tracker_selection.json"
+    },
+    {
+      "path": "log/phase3/reports/validation/cnn_finetuned/val_tracking_metrics.json",
+      "bytes": 889,
+      "sha256": "cbecb17e21d9b0b374261494276402d700ad8d771186a58500b5d948588d66ef",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_live_backup\\validation\\cnn_finetuned.json"
+    },
+    {
+      "path": "log/phase3/reports/validation/cnn_finetuned/val_tracking_points.json",
+      "bytes": 912796,
+      "sha256": "7c852ad6e6f3021a099132a0dfd930f7c02aeb07f0736f2b74fe4842be6bff57",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\reports\\validation\\cnn_finetuned\\val_tracking_points.json"
+    },
+    {
+      "path": "log/phase3/reports/validation/cnn_finetuned/validation_search.json",
+      "bytes": 36027,
+      "sha256": "02da583e2ac5db3e21aa058a428ca0908a205618a85c27881d72e9b298ecd5a2",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\reports\\validation\\cnn_finetuned\\validation_search.json"
+    },
+    {
+      "path": "log/phase3/reports/validation/cnn_prior/tracker_selection.json",
+      "bytes": 1758,
+      "sha256": "e721926475cd20c691125ee53c2adcce918c5c7de5487685750f7be3a00eea4c",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\reports\\validation\\cnn_prior\\tracker_selection.json"
+    },
+    {
+      "path": "log/phase3/reports/validation/cnn_prior/val_tracking_metrics.json",
+      "bytes": 996,
+      "sha256": "0491a1a7b60294f879f3acb8c9dd287fb7cc2fa616fa30bed2993de4b870124b",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_live_backup\\validation\\cnn_prior.json"
+    },
+    {
+      "path": "log/phase3/reports/validation/cnn_prior/val_tracking_points.json",
+      "bytes": 913342,
+      "sha256": "46d4d90f968ecfffd1fe6328989e1203e67d7870528a1e3507027773d7a7de38",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\reports\\validation\\cnn_prior\\val_tracking_points.json"
+    },
+    {
+      "path": "log/phase3/reports/validation/cnn_prior/validation_search.json",
+      "bytes": 36008,
+      "sha256": "a7183f5a573c70073cda16afee165ebe311e9ae15d344baca78181107fac8151",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\reports\\validation\\cnn_prior\\validation_search.json"
+    },
+    {
+      "path": "log/phase3/reports/validation/tracknet_epoch01/tracker_selection.json",
+      "bytes": 1751,
+      "sha256": "f12ed059634a00dc29f36b60b3117822292a98458c74dc227f4b41d3d2ebcb7c",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\reports\\validation\\tracknet_epoch01\\tracker_selection.json"
+    },
+    {
+      "path": "log/phase3/reports/validation/tracknet_epoch01/val_tracking_metrics.json",
+      "bytes": 1000,
+      "sha256": "85073e367ea3fa9b225d09763c766de61a6e2fa38c1c55910e68016c5cc7756e",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_live_backup\\validation\\tracknet_epoch01.json"
+    },
+    {
+      "path": "log/phase3/reports/validation/tracknet_epoch01/val_tracking_points.json",
+      "bytes": 918080,
+      "sha256": "d131a89c5c852709ac95dd54d1542b5761f9438af3561a9b2578c41fb1fb0a93",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\reports\\validation\\tracknet_epoch01\\val_tracking_points.json"
+    },
+    {
+      "path": "log/phase3/reports/validation/tracknet_epoch01/validation_search.json",
+      "bytes": 36165,
+      "sha256": "0976c8006b73067a319f317104cbcd23c056e5795dc1e93213dae53f6103a811",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\reports\\validation\\tracknet_epoch01\\validation_search.json"
+    },
+    {
+      "path": "log/phase3/reports/validation/tracknet_epoch03/tracker_selection.json",
+      "bytes": 1753,
+      "sha256": "affad0ff5fa23379530a2ed741da9260598f33c8578d8de07a766ab638d0b0e6",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\reports\\validation\\tracknet_epoch03\\tracker_selection.json"
+    },
+    {
+      "path": "log/phase3/reports/validation/tracknet_epoch03/val_tracking_metrics.json",
+      "bytes": 1000,
+      "sha256": "eccf8e8dd1b3b77d058a3ab47d59f0f363c1f8192d03abfa3dabe5e66e468686",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\reports\\validation\\tracknet_epoch03\\val_tracking_metrics.json"
+    },
+    {
+      "path": "log/phase3/reports/validation/tracknet_epoch03/val_tracking_points.json",
+      "bytes": 917002,
+      "sha256": "fefaff3a14934aff877f613fa667c7f162b030cd6eb6a153a77498b2d5497618",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\reports\\validation\\tracknet_epoch03\\val_tracking_points.json"
+    },
+    {
+      "path": "log/phase3/reports/validation/tracknet_epoch03/validation_search.json",
+      "bytes": 36139,
+      "sha256": "8f4b804c91a2b4231c2a2922c953dbfc0d79c2e1ae8708d0d2ab61fbd64838df",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\reports\\validation\\tracknet_epoch03\\validation_search.json"
+    },
+    {
+      "path": "log/phase3/reports/validation/tracknet_finetuned/tracker_selection.json",
+      "bytes": 1748,
+      "sha256": "677029866a532f3b9639dbb8eac95cf157ae7e2f739db173473bd94410212e0e",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\reports\\validation\\tracknet_finetuned\\tracker_selection.json"
+    },
+    {
+      "path": "log/phase3/reports/validation/tracknet_finetuned/val_tracking_metrics.json",
+      "bytes": 999,
+      "sha256": "ba181a0d9f95f26dd769fabeb9bfbda4000beccf198a7714fe26455f5db5c1b3",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_live_backup\\validation\\tracknet_finetuned.json"
+    },
+    {
+      "path": "log/phase3/reports/validation/tracknet_finetuned/val_tracking_points.json",
+      "bytes": 914498,
+      "sha256": "9becf4f7cebabed31a7833ad33272a15e265d98d4431196775dace5d16a17f07",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\reports\\validation\\tracknet_finetuned\\val_tracking_points.json"
+    },
+    {
+      "path": "log/phase3/reports/validation/tracknet_finetuned/validation_search.json",
+      "bytes": 36105,
+      "sha256": "e2c7051a927efcdd414571b8435a24ad2407824c59accbfa59e55267a9969668",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\reports\\validation\\tracknet_finetuned\\validation_search.json"
+    },
+    {
+      "path": "log/phase3/reports/validation/tracknet_prior/tracker_selection.json",
+      "bytes": 1752,
+      "sha256": "6a7b9a4f33737777206b45152fd070122282a96a5754dcc70fbff48d7af0af1d",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\reports\\validation\\tracknet_prior\\tracker_selection.json"
+    },
+    {
+      "path": "log/phase3/reports/validation/tracknet_prior/val_tracking_metrics.json",
+      "bytes": 995,
+      "sha256": "e9c50b4a78406b7c7747c64f1f6896910c96e0cb3f30cb1f66ff3241b3e5d1df",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_live_backup\\validation\\tracknet_prior.json"
+    },
+    {
+      "path": "log/phase3/reports/validation/tracknet_prior/val_tracking_points.json",
+      "bytes": 912993,
+      "sha256": "5367d2daa4ad33b711115dafd7e932ca2bf4450939e0b4227e526a6d4be71ab1",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\reports\\validation\\tracknet_prior\\val_tracking_points.json"
+    },
+    {
+      "path": "log/phase3/reports/validation/tracknet_prior/validation_search.json",
+      "bytes": 36078,
+      "sha256": "62d6aa2b44176de9f638c9e99f6378687a746b8e85eed4d7da1116dbbc8f635a",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\reports\\validation\\tracknet_prior\\validation_search.json"
+    },
+    {
+      "path": "log/phase3/reports/validation/yolo_epoch01/tracker_selection.json",
+      "bytes": 1605,
+      "sha256": "cb27008cf2117254e3dff32a98ca6b67ce4c98edd66027b05d8dd16a7ff7b5cc",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\reports\\validation\\yolo_epoch01\\tracker_selection.json"
+    },
+    {
+      "path": "log/phase3/reports/validation/yolo_epoch01/val_tracking_metrics.json",
+      "bytes": 979,
+      "sha256": "e10595a53e62d899a5dfb52c04e450fd4576d22ce6402e858a23eecc8d96ead9",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_live_backup\\validation\\yolo_epoch01.json"
+    },
+    {
+      "path": "log/phase3/reports/validation/yolo_epoch01/val_tracking_points.json",
+      "bytes": 903782,
+      "sha256": "a90d2f271f67b8c1cffc0676845316fd82e2c6cd9597335d006ecd6c6b2a4ff8",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\reports\\validation\\yolo_epoch01\\val_tracking_points.json"
+    },
+    {
+      "path": "log/phase3/reports/validation/yolo_epoch01/validation_search.json",
+      "bytes": 17805,
+      "sha256": "3ed4828aaf392dcbe3d5f4bdca7280abcc0fc8d7fb43b18705cd6ff2fc3cc87e",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\reports\\validation\\yolo_epoch01\\validation_search.json"
+    },
+    {
+      "path": "log/phase3/reports/validation/yolo_epoch02/tracker_selection.json",
+      "bytes": 1606,
+      "sha256": "b9a1511172d6fba2a8c9687c9bbbe2cd86bffd1344cdae23b9dea3beff455d18",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\visualizer\\tracker_selection.json"
+    },
+    {
+      "path": "log/phase3/reports/validation/yolo_epoch02/val_tracking_metrics.json",
+      "bytes": 981,
+      "sha256": "db7a4e77014b93b73dd0408baca6bb8215ba5e1391987e7e81751011d8f330dd",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_live_backup\\validation\\yolo_epoch02.json"
+    },
+    {
+      "path": "log/phase3/reports/validation/yolo_epoch02/val_tracking_points.json",
+      "bytes": 904701,
+      "sha256": "4ed74ca1469f4a79d23facb76c123c888ac5c273244983b2bf67a139fb04ba03",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\reports\\validation\\yolo_epoch02\\val_tracking_points.json"
+    },
+    {
+      "path": "log/phase3/reports/validation/yolo_epoch02/validation_search.json",
+      "bytes": 17778,
+      "sha256": "95b26fedca3b250c5784bf8ff53daacd2c106b9fde3f4deef145b5d3b5fa91fd",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\reports\\validation\\yolo_epoch02\\validation_search.json"
+    },
+    {
+      "path": "log/phase3/reports/validation/yolo_epoch03/tracker_selection.json",
+      "bytes": 1606,
+      "sha256": "3abc4766260e38fc5b5d76e23b5ebca06f9c156bde257c12e24ab177d249b258",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\reports\\validation\\yolo_epoch03\\tracker_selection.json"
+    },
+    {
+      "path": "log/phase3/reports/validation/yolo_epoch03/val_tracking_metrics.json",
+      "bytes": 981,
+      "sha256": "137ba94ab5edda346b546dc0c28c1f71ad5a92379207ba19fcc4d7146e629c66",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_live_backup\\validation\\yolo_epoch03.json"
+    },
+    {
+      "path": "log/phase3/reports/validation/yolo_epoch03/val_tracking_points.json",
+      "bytes": 899828,
+      "sha256": "18d58e09cfcc9cf595eee7c7d081b29fcf63442f1340364c21be46059b5aa447",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\reports\\validation\\yolo_epoch03\\val_tracking_points.json"
+    },
+    {
+      "path": "log/phase3/reports/validation/yolo_epoch03/validation_search.json",
+      "bytes": 17777,
+      "sha256": "d48500ae4eb686b5c18cff2374a93529e93246319608db80fca50ab148ad41f2",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\reports\\validation\\yolo_epoch03\\validation_search.json"
+    },
+    {
+      "path": "log/phase3/reports/validation/yolo_prior/tracker_selection.json",
+      "bytes": 1494,
+      "sha256": "3630acfc6b1ecce551d591b1b7eb518563c853153432c82b9e5b8d8e58471ed0",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_offline_checks\\tracker_selection.json"
+    },
+    {
+      "path": "log/phase3/reports/validation/yolo_prior/val_tracking_metrics.json",
+      "bytes": 981,
+      "sha256": "99853c3659f91fcd76c7e5931aca33c973a18b874fd5ebbcdcb296766dad29ab",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\yolo2_live_backup\\validation_metrics_final.json"
+    },
+    {
+      "path": "log/phase3/reports/validation/yolo_prior/val_tracking_points.json",
+      "bytes": 904287,
+      "sha256": "c5afbb7e17ea6ecf9c30c075c7e65960378390b3750db6e0c21e1328c99d5c1f",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_offline_checks\\results\\val_tracking_points.json"
+    },
+    {
+      "path": "log/phase3/summary.json",
+      "bytes": 7787,
+      "sha256": "7928b889b9530231b214c59f056a45671756d34936fac26cb1d8ced82b49f28d",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\summary.json"
+    },
+    {
+      "path": "log/phase3/training_history/cnn_balanced_probe_v2_config.json",
+      "bytes": 1115,
+      "sha256": "f9bef2abaab8eb80758199a1ed574eda29a49a50bf48c3c2e391a8af1d6a76e9",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\training_history\\cnn_balanced_probe_v2_config.json"
+    },
+    {
+      "path": "log/phase3/training_history/cnn_balanced_probe_v2_history.json",
+      "bytes": 835,
+      "sha256": "2e0816e7e02b233571051b8432fb7fed0d87f000dad539d969f0406b45ad6b00",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase2_live_backup\\cnn_balanced_probe_v2\\history.json"
+    },
+    {
+      "path": "log/phase3/training_history/cnn_balanced_probe_v2_status.json",
+      "bytes": 348,
+      "sha256": "2ee9ab5985e90ad62a8d1b61b0acb4d1a7ba0d9e133b280101879a00ff6fd480",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase2_live_backup\\cnn_balanced_probe_v2\\status.json"
+    },
+    {
+      "path": "log/phase3/training_history/jobs/008_yolo_preflight.json",
+      "bytes": 425,
+      "sha256": "2c5f07c24bc5314831534d2656d23d4a6c8e4d8732b9442c0d050f38640217b8",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\training_history\\jobs\\008_yolo_preflight.json"
+    },
+    {
+      "path": "log/phase3/training_history/jobs/009_yolo_probe.json",
+      "bytes": 441,
+      "sha256": "2033fecb99f0ab16ca0221196f2d8f58c144eb90d8ed2a87010ffd240ca177e3",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\training_history\\jobs\\009_yolo_probe.json"
+    },
+    {
+      "path": "log/phase3/training_history/jobs/010_validation_image_cache.json",
+      "bytes": 424,
+      "sha256": "7ffa0b8d51bcbadaed7aa19b1f4d79a7befa2d12a27762e8954704f0d63c2541",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\training_history\\jobs\\010_validation_image_cache.json"
+    },
+    {
+      "path": "log/phase3/training_history/jobs/011_common_validation.json",
+      "bytes": 409,
+      "sha256": "f843640f357b64f766abdc2cd2a7bfcbace36de5571ba772bd8d1f747fceb589",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\training_history\\jobs\\011_common_validation.json"
+    },
+    {
+      "path": "log/phase3/training_history/jobs/012_frozen_test.json",
+      "bytes": 464,
+      "sha256": "3d076a058b5027522ca265ee67ebb1d559b8826b8f80a2956276cba6339d5e1a",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\training_history\\jobs\\012_frozen_test.json"
+    },
+    {
+      "path": "log/phase3/training_history/jobs/013_comparison_videos.json",
+      "bytes": 402,
+      "sha256": "0c26020231478bccb097141295e7037625c5d43862fa23877f3aac8202c1197d",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\training_history\\jobs\\013_comparison_videos.json"
+    },
+    {
+      "path": "log/phase3/training_history/logs/030c777a271f44ac811ef027cbd0d0be.log",
+      "bytes": 296,
+      "sha256": "5e210ec7e077542f3381c417d0c306aa22056c914a6d0faa57d87b4955de04e2",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\training_history\\logs\\030c777a271f44ac811ef027cbd0d0be.log"
+    },
+    {
+      "path": "log/phase3/training_history/logs/1c453c777ba049f68f7f1723e49b967f.log",
+      "bytes": 434994,
+      "sha256": "366acfc0f5b1ca31aea0c075807adc4c2853b523fb046a89853771b82485c139",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\training_history\\logs\\1c453c777ba049f68f7f1723e49b967f.log"
+    },
+    {
+      "path": "log/phase3/training_history/logs/25f51fee82c3462bafe85b23355cbf71.log",
+      "bytes": 8043,
+      "sha256": "8f2f82dff8f8e079d1523b71b4e426104b14fc632f56c4655b32066c2ae9d80d",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\training_history\\logs\\25f51fee82c3462bafe85b23355cbf71.log"
+    },
+    {
+      "path": "log/phase3/training_history/logs/4d0e053a52b548a2ba9e9f50f34bb0b1.log",
+      "bytes": 250416,
+      "sha256": "c58052152771d8005dc36653ce0d79de09842eae6cee77d4fa6cba6fa7604c84",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\training_history\\logs\\4d0e053a52b548a2ba9e9f50f34bb0b1.log"
+    },
+    {
+      "path": "log/phase3/training_history/logs/52c694e5cb15459d92d95799a53e37f4.log",
+      "bytes": 450136,
+      "sha256": "a7d454dcd5cd00a769e7cc258c0c10095a246e006ef71007c22e6b2c8713abbe",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\training_history\\logs\\52c694e5cb15459d92d95799a53e37f4.log"
+    },
+    {
+      "path": "log/phase3/training_history/logs/6e96e66e1f8b42baaad9898dacc6196c.log",
+      "bytes": 10577,
+      "sha256": "5115d7445b8c407e51886d24e468f81abce3a3c4501b951d24433005bfc6ad74",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\training_history\\logs\\6e96e66e1f8b42baaad9898dacc6196c.log"
+    },
+    {
+      "path": "log/phase3/training_history/logs/6eb6f059a4d340d6b24b386302c8dc08.log",
+      "bytes": 10534,
+      "sha256": "3abd2e36c851849d269a8e41d6d95b21a540602448fcd1c258d09d5187a051ea",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\training_history\\logs\\6eb6f059a4d340d6b24b386302c8dc08.log"
+    },
+    {
+      "path": "log/phase3/training_history/logs/9655852ffd6e4c2dbbacd86613e09f87.log",
+      "bytes": 1380,
+      "sha256": "4dc87b366d8e2b8ef77ebbb2b3d8ad6fc66ae7df849d7516c70efbd25a09622e",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\training_history\\logs\\9655852ffd6e4c2dbbacd86613e09f87.log"
+    },
+    {
+      "path": "log/phase3/training_history/logs/9f5b4f2370e74c72bb29d49fbbd3ffc9.log",
+      "bytes": 667984,
+      "sha256": "a0250f91d80e8c08a4d2e76bf6bffc4e18979be67da81f4a20a9e8aa5317e14d",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\training_history\\logs\\9f5b4f2370e74c72bb29d49fbbd3ffc9.log"
+    },
+    {
+      "path": "log/phase3/training_history/logs/c8007fa8345445308cae75126430490d.log",
+      "bytes": 10577,
+      "sha256": "2c5ead5301c352c064754d13955052ad2267c1557fc250b5f0ee553626efc9b8",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\training_history\\logs\\c8007fa8345445308cae75126430490d.log"
+    },
+    {
+      "path": "log/phase3/training_history/logs/fb5642e25dd440bb8e3ee0a92fdc85b9.log",
+      "bytes": 4507,
+      "sha256": "2065d3d52167ecd888dab5c1cc34e498a74398d4b9e895b5026e0ab329ec28dd",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\training_history\\logs\\fb5642e25dd440bb8e3ee0a92fdc85b9.log"
+    },
+    {
+      "path": "log/phase3/training_history/tracknet_balanced_probe_v2_config.json",
+      "bytes": 1133,
+      "sha256": "390bf2bcddb36433f2ed8fbfd1b411f1f7757ea37a587c15cf6652e22461e7e9",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\training_history\\tracknet_balanced_probe_v2_config.json"
+    },
+    {
+      "path": "log/phase3/training_history/tracknet_balanced_probe_v2_history.json",
+      "bytes": 905,
+      "sha256": "18e023d200bf3e40a8b6165c76b85d4a244b57e2a3a3380bea11563a2a1acea9",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase2_live_backup\\tracknet_balanced_probe_v2\\history.json"
+    },
+    {
+      "path": "log/phase3/training_history/tracknet_balanced_probe_v2_status.json",
+      "bytes": 363,
+      "sha256": "d1a39650eff0f3f711f9130f4f094fbddffc62575431cbf50b904779f8c49825",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase2_live_backup\\current_status.json"
+    },
+    {
+      "path": "log/phase3/training_history/yolo_blur_scale_v2_config.json",
+      "bytes": 1133,
+      "sha256": "1401ab9b919406b595d743c08984a42ca2781b2d45cc901a85afb2c3f46fca77",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\training_history\\yolo_blur_scale_v2_config.json"
+    },
+    {
+      "path": "log/phase3/training_history/yolo_blur_scale_v2_history.json",
+      "bytes": 2757,
+      "sha256": "35e790bbadbb6f0d584d1f7473941528f5bd2d316f8a671d73526aab70796e56",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\training_history\\yolo_blur_scale_v2_history.json"
+    },
+    {
+      "path": "log/phase3/training_history/yolo_blur_scale_v2_status.json",
+      "bytes": 267,
+      "sha256": "9c179ec33c5edd229cc14db31d168ad0276bb948b1f04de8b102383e36f6bad0",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\training_history\\yolo_blur_scale_v2_status.json"
+    },
+    {
+      "path": "log/phase3/training_history/yolo_native_args.yaml",
+      "bytes": 2230,
+      "sha256": "e0ac43654b23c1b763b51091c6bc4fb7cbbdfe37a0628d9a86eff0dc42b02880",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\training_history\\yolo_native_args.yaml"
+    },
+    {
+      "path": "log/phase3/training_history/yolo_native_results.csv",
+      "bytes": 429,
+      "sha256": "2386bdc011b0520c3453b4d40bed970ced7defae9810673a6e5b8401763305ca",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\training_history\\yolo_native_results.csv"
+    },
+    {
+      "path": "log/phase3/verification.json",
+      "bytes": 1954,
+      "sha256": "409d3757ed1da658a995ef8265559c45e3250dd87b2f60d340ed6de874f0168c",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\verification.json"
+    },
+    {
+      "path": "log/phase3/visual_qa.json",
+      "bytes": 2400,
+      "sha256": "7fe46e5286f4a3100f8021652b4d1bea8081abba2dd27fa247e737a37993fdbc",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\visual_qa.json"
+    },
+    {
+      "path": "log/baselines/cnn_run_01/history_from_last_checkpoint.json",
+      "bytes": 1598,
+      "sha256": "9af26e66aaec5a845fdedeb866db233090395a4172f99b371c0d0feb9732b780",
+      "source": "log/archive/drive_2026-11-26/cnn_run_01/history_from_last_checkpoint.json"
+    },
+    {
+      "path": "log/baselines/cnn_run_01/loss_history.csv",
+      "bytes": 527,
+      "sha256": "0924f7e5db5813370ed0e7bb0790da785729a40228c67ef388df5a1f686488bf",
+      "source": "MyDrive/datasets/tennis_dataset/cnn_run_01/loss_history.csv",
+      "drive_id": "1mH2ggy-A9dpHc_CtouXhTLpWyn1OrCkn",
+      "drive_url": "https://drive.google.com/file/d/1mH2ggy-A9dpHc_CtouXhTLpWyn1OrCkn/view?usp=drivesdk"
+    },
+    {
+      "path": "log/baselines/cnn_run_01/test_raw_epoch05/all_predictions.csv",
+      "bytes": 349913,
+      "sha256": "172f4dea0e14c047ebf0512258edb5471f00e5df324d8eb9871a90babccd4be0",
+      "source": "MyDrive/datasets/tennis_dataset/cnn_run_01/test_raw_epoch05/all_predictions.csv",
+      "drive_id": "1FfnoRpwotfhZ5xSCS3i6mjy7O6xWUOgx",
+      "drive_url": "https://drive.google.com/file/d/1FfnoRpwotfhZ5xSCS3i6mjy7O6xWUOgx/view?usp=drivesdk"
+    },
+    {
+      "path": "log/baselines/cnn_run_01/test_raw_epoch05/all_scored_predictions.csv",
+      "bytes": 499696,
+      "sha256": "7ea7c9b8bc37682e4a65a496d7a7370819000fe53fc8fcfd9b91329ea1f36075",
+      "source": "MyDrive/datasets/tennis_dataset/cnn_run_01/test_raw_epoch05/all_scored_predictions.csv",
+      "drive_id": "15pfGUd3zMOoglT5hra7PMs99q7C8KT2_",
+      "drive_url": "https://drive.google.com/file/d/15pfGUd3zMOoglT5hra7PMs99q7C8KT2_/view?usp=drivesdk"
+    },
+    {
+      "path": "log/baselines/cnn_run_01/test_raw_epoch05/metrics_per_rally.csv",
+      "bytes": 2117,
+      "sha256": "ed8dd9b8c5b48a83f0246dedc9f32f0e5713ddc1a4a07beb7ec00bf89456ed99",
+      "source": "MyDrive/datasets/tennis_dataset/cnn_run_01/test_raw_epoch05/metrics_per_rally.csv",
+      "drive_id": "12K2FWZOntg1r1OXwxeQ5Q8JEFS3FyKuA",
+      "drive_url": "https://drive.google.com/file/d/12K2FWZOntg1r1OXwxeQ5Q8JEFS3FyKuA/view?usp=drivesdk"
+    },
+    {
+      "path": "log/baselines/cnn_run_01/test_raw_epoch05/metrics_summary.json",
+      "bytes": 478,
+      "sha256": "9ab7781a087174e5059e9a278ff13b39cbb39c83829643c717b4a88aeb889eb2",
+      "source": "MyDrive/datasets/tennis_dataset/cnn_run_01/test_raw_epoch05/metrics_summary.json",
+      "drive_id": "1Lo1RAmDQ1HScXVSHdMJMGHARJou1FfxX",
+      "drive_url": "https://drive.google.com/file/d/1Lo1RAmDQ1HScXVSHdMJMGHARJou1FfxX/view?usp=drivesdk"
+    },
+    {
+      "path": "log/baselines/cnn_run_01/test_raw_epoch05/predictions_from_rallies.csv",
+      "bytes": 360684,
+      "sha256": "3042b74b47d87ca98953d001e6fd354e7f80e20c986a358610a412e185dd020f",
+      "source": "Verified project experiment evidence"
+    },
+    {
+      "path": "log/baselines/cnn_run_01/test_raw_epoch05/test_scored_val_threshold.csv",
+      "bytes": 499578,
+      "sha256": "d41b8a67b61afea6be27bf0257887bfe5417a2d5602cdee55d91fab858311b51",
+      "source": "MyDrive/datasets/tennis_dataset/cnn_run_01/test_raw_epoch05/test_scored_val_threshold.csv",
+      "drive_id": "16Geed1OHO_IA5pEA3sV0HZTbD52QowwH",
+      "drive_url": "https://drive.google.com/file/d/16Geed1OHO_IA5pEA3sV0HZTbD52QowwH/view?usp=drivesdk"
+    },
+    {
+      "path": "log/baselines/cnn_run_01/test_raw_epoch05/threshold_comparison.csv",
+      "bytes": 371,
+      "sha256": "1ced9b68a148a37417b730519fa7ac23892f438789f97849bbdd92521c6f262b",
+      "source": "MyDrive/datasets/tennis_dataset/cnn_run_01/test_raw_epoch05/threshold_comparison.csv",
+      "drive_id": "1T8SJR4F04aPQn0sCuCPYB8zohq2j48f5",
+      "drive_url": "https://drive.google.com/file/d/1T8SJR4F04aPQn0sCuCPYB8zohq2j48f5/view?usp=drivesdk"
+    },
+    {
+      "path": "log/baselines/cnn_run_01/val_raw_epoch05/all_predictions.csv",
+      "bytes": 350595,
+      "sha256": "1f306febac40e57e434517574ae7f108b98caa713d2725e43571245e8daf802a",
+      "source": "MyDrive/datasets/tennis_dataset/cnn_run_01/val_raw_epoch05/all_predictions.csv",
+      "drive_id": "1vgOz9P4SSt5j7YnHrK6nc9sKK5jE8HG-",
+      "drive_url": "https://drive.google.com/file/d/1vgOz9P4SSt5j7YnHrK6nc9sKK5jE8HG-/view?usp=drivesdk"
+    },
+    {
+      "path": "log/baselines/cnn_run_01/val_raw_epoch05/predictions_from_rallies.csv",
+      "bytes": 356446,
+      "sha256": "3a09cefa748495589e2b25c0c3e35b0fd670b31d4117649588dd91ebaf3a642a",
+      "source": "Verified project experiment evidence"
+    },
+    {
+      "path": "log/baselines/cnn_run_01/val_raw_epoch05/selected_threshold.json",
+      "bytes": 223,
+      "sha256": "2d64b7b5d45aee091a41f2b7a7e510105f3b861ca99e4cb943be3b0de5259e1e",
+      "source": "MyDrive/datasets/tennis_dataset/cnn_run_01/val_raw_epoch05/selected_threshold.json",
+      "drive_id": "1ThlApCp19V9LlQdKw-_Xg65Zyff4jr7m",
+      "drive_url": "https://drive.google.com/file/d/1ThlApCp19V9LlQdKw-_Xg65Zyff4jr7m/view?usp=drivesdk"
+    },
+    {
+      "path": "log/baselines/cnn_run_01/val_raw_epoch05/threshold_search.csv",
+      "bytes": 135426,
+      "sha256": "11c1178489024822f7d767ccd7486d49392aed80a136e227f589f1478089db42",
+      "source": "MyDrive/datasets/tennis_dataset/cnn_run_01/val_raw_epoch05/threshold_search.csv",
+      "drive_id": "17nWOl16_s1pKZZ0gSvNhNq3hqbI3b5mj",
+      "drive_url": "https://drive.google.com/file/d/17nWOl16_s1pKZZ0gSvNhNq3hqbI3b5mj/view?usp=drivesdk"
+    },
+    {
+      "path": "log/baselines/cnn_run_01/val_raw_epoch08/all_predictions.csv",
+      "bytes": 350412,
+      "sha256": "a0182a6b7b9ac117c1c259628fbe88ffa5be719e666944ae90410aa50aa6c876",
+      "source": "MyDrive/datasets/tennis_dataset/cnn_run_01/val_raw_epoch08/all_predictions.csv",
+      "drive_id": "1hsr2ruGp1Q40X5ALKIy7MdmG-0nUXD3I",
+      "drive_url": "https://drive.google.com/file/d/1hsr2ruGp1Q40X5ALKIy7MdmG-0nUXD3I/view?usp=drivesdk"
+    },
+    {
+      "path": "log/baselines/cnn_run_01/val_raw_epoch08/predictions_from_rallies.csv",
+      "bytes": 356129,
+      "sha256": "393d75d5a60fb0d8a012ef315496cdc4ebcc5647a855318ae2130430459f5270",
+      "source": "Verified project experiment evidence"
+    },
+    {
+      "path": "log/baselines/cnn_run_01/val_raw_epoch08/selected_threshold.json",
+      "bytes": 223,
+      "sha256": "9ab91f37fd323a5044a784089f5d735730a0c2d497aec0d2a9620c33bc083934",
+      "source": "MyDrive/datasets/tennis_dataset/cnn_run_01/val_raw_epoch08/selected_threshold.json",
+      "drive_id": "1EBRGbsIOtFre2irbxQZgvjpKmKbb9xkZ",
+      "drive_url": "https://drive.google.com/file/d/1EBRGbsIOtFre2irbxQZgvjpKmKbb9xkZ/view?usp=drivesdk"
+    },
+    {
+      "path": "log/baselines/cnn_run_01/val_raw_epoch08/threshold_search.csv",
+      "bytes": 136993,
+      "sha256": "5ddff6ad0d57aba058dc4e60abf72c6a30b4079d105f0f93eca682c886a767db",
+      "source": "MyDrive/datasets/tennis_dataset/cnn_run_01/val_raw_epoch08/threshold_search.csv",
+      "drive_id": "1Nlxg7XsZCbNh_1jb-llAUCbuo_YdIdPE",
+      "drive_url": "https://drive.google.com/file/d/1Nlxg7XsZCbNh_1jb-llAUCbuo_YdIdPE/view?usp=drivesdk"
+    },
+    {
+      "path": "log/baselines/cnn_run_01/validation_checkpoint_comparison.csv",
+      "bytes": 215,
+      "sha256": "1627118ba624b8a650a30393fb59a4b840246a8af1640ad0ec00bca26b762117",
+      "source": "MyDrive/datasets/tennis_dataset/cnn_run_01/validation_checkpoint_comparison.csv",
+      "drive_id": "16zOI7lF_2hI2-WT9XBFcxlO2xNUtbF5Q",
+      "drive_url": "https://drive.google.com/file/d/16zOI7lF_2hI2-WT9XBFcxlO2xNUtbF5Q/view?usp=drivesdk"
+    },
+    {
+      "path": "log/baselines/cnn_run_02_aug_ft05/val_ft_epoch01/all_predictions.csv",
+      "bytes": 351349,
+      "sha256": "9ae375802cba308196eb80815ea7dfaffe32ad838afb7c6736829623acd37a32",
+      "source": "MyDrive/datasets/tennis_dataset/cnn_run_02_aug_ft05/val_ft_epoch01/all_predictions.csv",
+      "drive_id": "1WsFAsyWuVjExVCrDv0gQZqCiKL5VXgW8",
+      "drive_url": "https://drive.google.com/file/d/1WsFAsyWuVjExVCrDv0gQZqCiKL5VXgW8/view?usp=drivesdk"
+    },
+    {
+      "path": "log/baselines/cnn_run_02_aug_ft05/val_ft_epoch01/comparison_with_cnn_v1.csv",
+      "bytes": 243,
+      "sha256": "e5fd987b576eb0a4cc038158ea04a16620f356dd2a16a159558f4660dbd8bdac",
+      "source": "MyDrive/datasets/tennis_dataset/cnn_run_02_aug_ft05/val_ft_epoch01/comparison_with_cnn_v1.csv",
+      "drive_id": "1nukRYYGA1-xXmLibVF0szavbvaIbdSc2",
+      "drive_url": "https://drive.google.com/file/d/1nukRYYGA1-xXmLibVF0szavbvaIbdSc2/view?usp=drivesdk"
+    },
+    {
+      "path": "log/baselines/cnn_run_02_aug_ft05/val_ft_epoch01/selected_threshold.json",
+      "bytes": 222,
+      "sha256": "fb529b270cf0ec344834c7f5c2683d3145a8fbe69d830a91595c6053851ea7b8",
+      "source": "MyDrive/datasets/tennis_dataset/cnn_run_02_aug_ft05/val_ft_epoch01/selected_threshold.json",
+      "drive_id": "1x14jEb5Wuj3Rmdfd41t9VX5ovgbK2mfy",
+      "drive_url": "https://drive.google.com/file/d/1x14jEb5Wuj3Rmdfd41t9VX5ovgbK2mfy/view?usp=drivesdk"
+    },
+    {
+      "path": "log/baselines/cnn_run_02_aug_ft05/val_ft_epoch01/threshold_search.csv",
+      "bytes": 135785,
+      "sha256": "06f0dca47a586fef19822ebdcf53a1580185b877c5c7949832e91db40a2230f2",
+      "source": "MyDrive/datasets/tennis_dataset/cnn_run_02_aug_ft05/val_ft_epoch01/threshold_search.csv",
+      "drive_id": "1VkFEwW3qiZd_uI_07Oe8Sm0fO8znMbVZ",
+      "drive_url": "https://drive.google.com/file/d/1VkFEwW3qiZd_uI_07Oe8Sm0fO8znMbVZ/view?usp=drivesdk"
+    },
+    {
+      "path": "log/baselines/tracknetv2_run_01/config.json",
+      "bytes": 471,
+      "sha256": "67c5dc8385ead6ca7551b85f3ea10af50924ba9d6f6ea23fb28aa4cfb9b0735b",
+      "source": "MyDrive/datasets/tennis_dataset/tracknetv2_run_01/config.json",
+      "drive_id": "1Kcc4OZoL23lMImhOtugJvAbIhkxZ_2NB",
+      "drive_url": "https://drive.google.com/file/d/1Kcc4OZoL23lMImhOtugJvAbIhkxZ_2NB/view?usp=drivesdk"
+    },
+    {
+      "path": "log/baselines/tracknetv2_run_01/eval_cv2/protocol.json",
+      "bytes": 1285,
+      "sha256": "9119c1bd0521086058885a80f095ae38b896ad867fa2975bb838e45fa590fb21",
+      "source": "MyDrive/datasets/tennis_dataset/tracknetv2_run_01/eval_cv2/protocol.json",
+      "drive_id": "1z-9BUPswUgOkMtMT99kA8LNuduCUY9Ha",
+      "drive_url": "https://drive.google.com/file/d/1z-9BUPswUgOkMtMT99kA8LNuduCUY9Ha/view?usp=drivesdk"
+    },
+    {
+      "path": "log/baselines/tracknetv2_run_01/eval_cv2/reproducibility_checks.json",
+      "bytes": 165,
+      "sha256": "0bb367f63027b08d29a536feb54aa7d81f8df14eb2730852a88e6877428ef9de",
+      "source": "MyDrive/datasets/tennis_dataset/tracknetv2_run_01/eval_cv2/reproducibility_checks.json",
+      "drive_id": "1-61NpGZR06teSwX5cnjh2HD4qN1dt6my",
+      "drive_url": "https://drive.google.com/file/d/1-61NpGZR06teSwX5cnjh2HD4qN1dt6my/view?usp=drivesdk"
+    },
+    {
+      "path": "log/baselines/tracknetv2_run_01/eval_cv2/selected_model.json",
+      "bytes": 318,
+      "sha256": "9f96c16f76f4d82721485bee31fa2a49d757a66f22d1b918625710fa358132b6",
+      "source": "MyDrive/datasets/tennis_dataset/tracknetv2_run_01/eval_cv2/selected_model.json",
+      "drive_id": "1OzYsgAa-NZwaHQTETIiyHNc5AArk7evn",
+      "drive_url": "https://drive.google.com/file/d/1OzYsgAa-NZwaHQTETIiyHNc5AArk7evn/view?usp=drivesdk"
+    },
+    {
+      "path": "log/baselines/tracknetv2_run_01/eval_cv2/summary.json",
+      "bytes": 3770,
+      "sha256": "3cb4979eb2d0e3fc8b67454496eb5fbd19174540b0c66e3d670cb285dbc1e972",
+      "source": "MyDrive/datasets/tennis_dataset/tracknetv2_run_01/eval_cv2/summary.json",
+      "drive_id": "1hb0xXVYoclxXRSordnFJsygm8Bw6Pkw7",
+      "drive_url": "https://drive.google.com/file/d/1hb0xXVYoclxXRSordnFJsygm8Bw6Pkw7/view?usp=drivesdk"
+    },
+    {
+      "path": "log/baselines/tracknetv2_run_01/eval_cv2/test_diagnostics_by_status.csv",
+      "bytes": 280,
+      "sha256": "c3f727509d7a7b91ad2246bcacfc2ed457b0fcfd956ebb21f9fb016d4bc20c2d",
+      "source": "MyDrive/datasets/tennis_dataset/tracknetv2_run_01/eval_cv2/test_diagnostics_by_status.csv",
+      "drive_id": "1ZfWXVZp4CVC204osg_dC9Yvg53aS8qKS",
+      "drive_url": "https://drive.google.com/file/d/1ZfWXVZp4CVC204osg_dC9Yvg53aS8qKS/view?usp=drivesdk"
+    },
+    {
+      "path": "log/baselines/tracknetv2_run_01/eval_cv2/val_raw_epoch01/predictions_from_rallies.csv",
+      "bytes": 401150,
+      "sha256": "d59351ec2b8686b382adce8363bd2ecf090786cf74df934f371bad5c9ad6f6ce",
+      "source": "Verified project experiment evidence"
+    },
+    {
+      "path": "log/baselines/tracknetv2_run_01/eval_cv2/val_raw_epoch02/predictions_from_rallies.csv",
+      "bytes": 397204,
+      "sha256": "77b3fe7bb37cae3b7658b8d197e15adebcd0e96dab86c68db8fe88159043b23f",
+      "source": "Verified project experiment evidence"
+    },
+    {
+      "path": "log/baselines/tracknetv2_run_01/eval_cv2/val_raw_epoch03/predictions_from_rallies.csv",
+      "bytes": 397399,
+      "sha256": "af6aaacf286d85c1723ccbb7b0d3baf7fae0bd0fdc625505c3309f765ddd577f",
+      "source": "Verified project experiment evidence"
+    },
+    {
+      "path": "log/baselines/tracknetv2_run_01/eval_cv2/val_raw_epoch04/predictions_from_rallies.csv",
+      "bytes": 395275,
+      "sha256": "a2b63ef9f272432162f5ab83d35e11d6dd8d28865df5692c320938bc59dbff20",
+      "source": "Verified project experiment evidence"
+    },
+    {
+      "path": "log/baselines/tracknetv2_run_01/eval_cv2/val_raw_epoch05/predictions_from_rallies.csv",
+      "bytes": 394315,
+      "sha256": "f91c60fccdc4518bfa6d92e07d10ddc2487dca4a8fefb13e68fa4e5017d77c1f",
+      "source": "Verified project experiment evidence"
+    },
+    {
+      "path": "log/baselines/tracknetv2_run_01/eval_cv2/validation_tracking_comparison.csv",
+      "bytes": 218,
+      "sha256": "1a6e8695fc7d756b4c03c7d5f2da7c73caa13e7c2a0f073f0f2513220b81e51d",
+      "source": "MyDrive/datasets/tennis_dataset/tracknetv2_run_01/eval_cv2/validation_tracking_comparison.csv",
+      "drive_id": "1cXejIbLCQb85YjiU-Wrw2KAnDWUVRlLj",
+      "drive_url": "https://drive.google.com/file/d/1cXejIbLCQb85YjiU-Wrw2KAnDWUVRlLj/view?usp=drivesdk"
+    },
+    {
+      "path": "log/baselines/tracknetv2_run_01/eval_cv2/validation_tracking_predictions.csv",
+      "bytes": 864364,
+      "sha256": "750a3352a1ea5ab14f95bbdcfa87b0c4744f6cfac953f44ae41bda55bd0482af",
+      "source": "MyDrive/datasets/tennis_dataset/tracknetv2_run_01/eval_cv2/validation_tracking_predictions.csv",
+      "drive_id": "14GsqZCQvbmtGIC8pJSZi7Wm5CMtdIM90",
+      "drive_url": "https://drive.google.com/file/d/14GsqZCQvbmtGIC8pJSZi7Wm5CMtdIM90/view?usp=drivesdk"
+    },
+    {
+      "path": "log/baselines/tracknetv2_run_01/history.json",
+      "bytes": 695,
+      "sha256": "a6b8ec8eaca69358b1397bbedb1468a0883b9b363d0cd5fe5a872038fc17ca5c",
+      "source": "MyDrive/datasets/tennis_dataset/tracknetv2_run_01/history.json",
+      "drive_id": "1a52FJ-M46oLQhbfEdBS9TfFqQC3MAMuF",
+      "drive_url": "https://drive.google.com/file/d/1a52FJ-M46oLQhbfEdBS9TfFqQC3MAMuF/view?usp=drivesdk"
+    },
+    {
+      "path": "log/baselines/tracknetv2_run_01/test_raw_epoch04/all_predictions.csv",
+      "bytes": 380209,
+      "sha256": "c503486aa2f2df4b5a6d31c1626c917b51d79ca8f8c44d445336733502fce1a4",
+      "source": "MyDrive/datasets/tennis_dataset/tracknetv2_run_01/test_raw_epoch04/all_predictions.csv",
+      "drive_id": "1_mL_6y7rCAHHbFYs7Acfx4dktZkyf79N",
+      "drive_url": "https://drive.google.com/file/d/1_mL_6y7rCAHHbFYs7Acfx4dktZkyf79N/view?usp=drivesdk"
+    },
+    {
+      "path": "log/baselines/tracknetv2_run_01/test_raw_epoch04/all_scored_predictions.csv",
+      "bytes": 776918,
+      "sha256": "ac05beaaba66d9e47994ca0d84614f0906261dbdccb1661af9a0ed11bf30f2e0",
+      "source": "MyDrive/datasets/tennis_dataset/tracknetv2_run_01/test_raw_epoch04/all_scored_predictions.csv",
+      "drive_id": "1xIHZwqlArWAHtXRAk4TORNXbwsxwzy9v",
+      "drive_url": "https://drive.google.com/file/d/1xIHZwqlArWAHtXRAk4TORNXbwsxwzy9v/view?usp=drivesdk"
+    },
+    {
+      "path": "log/baselines/tracknetv2_run_01/test_raw_epoch04/frozen_config.json",
+      "bytes": 388,
+      "sha256": "6122751f2e2fca20e8a2c53bd5a17ab2b3bfe57818b40aaf1066bcafff4c52f8",
+      "source": "MyDrive/datasets/tennis_dataset/tracknetv2_run_01/test_raw_epoch04/frozen_config.json",
+      "drive_id": "1dpqcyrPa5vgyVx96-TsVIe48OvDy84iq",
+      "drive_url": "https://drive.google.com/file/d/1dpqcyrPa5vgyVx96-TsVIe48OvDy84iq/view?usp=drivesdk"
+    },
+    {
+      "path": "log/baselines/tracknetv2_run_01/test_raw_epoch04/predictions_from_rallies.csv",
+      "bytes": 388726,
+      "sha256": "385d69072969d6b752765d51d5c0b83c89fd787617d43999c667368a964e650b",
+      "source": "Verified project experiment evidence"
+    },
+    {
+      "path": "log/baselines/tracknetv2_run_01/test_raw_epoch04/test_comparison.csv",
+      "bytes": 346,
+      "sha256": "b8b2833c8ee869df0a489d1529808790aa27f8203ca0c5651fd4e8d5972d4bd2",
+      "source": "MyDrive/datasets/tennis_dataset/tracknetv2_run_01/test_raw_epoch04/test_comparison.csv",
+      "drive_id": "185_HYT9e4Azwnae4pvb_zrF8qetOsiWm",
+      "drive_url": "https://drive.google.com/file/d/185_HYT9e4Azwnae4pvb_zrF8qetOsiWm/view?usp=drivesdk"
+    },
+    {
+      "path": "log/baselines/tracknetv2_run_01/tracking_val_epoch04/trial_01/comparison.csv",
+      "bytes": 319,
+      "sha256": "3ccdba7e6443ed302732cffa0a85c6bf53b01337de244b2a3c7a9bbe0486cfca",
+      "source": "MyDrive/datasets/tennis_dataset/tracknetv2_run_01/tracking_val_epoch04/trial_01/comparison.csv",
+      "drive_id": "1SNcjAlJJIffUsC8rHWOxM08ILc_AKUA-",
+      "drive_url": "https://drive.google.com/file/d/1SNcjAlJJIffUsC8rHWOxM08ILc_AKUA-/view?usp=drivesdk"
+    },
+    {
+      "path": "log/baselines/tracknetv2_run_01/tracking_val_epoch04/trial_01/config.json",
+      "bytes": 239,
+      "sha256": "83ee3751aee45c216aee832e6b714a72c490097b637409535066a8c1365014c3",
+      "source": "MyDrive/datasets/tennis_dataset/tracknetv2_run_01/tracking_val_epoch04/trial_01/config.json",
+      "drive_id": "1DHFeaclDb821tldh6r_S_PrI8IFymYfn",
+      "drive_url": "https://drive.google.com/file/d/1DHFeaclDb821tldh6r_S_PrI8IFymYfn/view?usp=drivesdk"
+    },
+    {
+      "path": "log/baselines/tracknetv2_run_01/tracking_val_epoch04/trial_01/supported_comparison.csv",
+      "bytes": 225,
+      "sha256": "0ade997c640dc9857f5bd0a060c64a26dded02f00f195bb837a79d22bf1f667e",
+      "source": "MyDrive/datasets/tennis_dataset/tracknetv2_run_01/tracking_val_epoch04/trial_01/supported_comparison.csv",
+      "drive_id": "1kszLqcGhyXdBC64pcp8P0ULW6Frj9bNg",
+      "drive_url": "https://drive.google.com/file/d/1kszLqcGhyXdBC64pcp8P0ULW6Frj9bNg/view?usp=drivesdk"
+    },
+    {
+      "path": "log/baselines/tracknetv2_run_01/tracking_val_epoch04/trial_01/supported_predictions.csv",
+      "bytes": 841343,
+      "sha256": "80dc7c65c1b2183a2c658eec628c2c5082655d085cb5d0604bce10850a9ad2fa",
+      "source": "MyDrive/datasets/tennis_dataset/tracknetv2_run_01/tracking_val_epoch04/trial_01/supported_predictions.csv",
+      "drive_id": "1xNxHRN7OJmwWahhZV0weD4xZz2SX1-i2",
+      "drive_url": "https://drive.google.com/file/d/1xNxHRN7OJmwWahhZV0weD4xZz2SX1-i2/view?usp=drivesdk"
+    },
+    {
+      "path": "log/baselines/tracknetv2_run_01/tracking_val_epoch04/trial_01/tracked_predictions.csv",
+      "bytes": 785185,
+      "sha256": "27e61dd6c9c866ddfc2b6cd0e1ef089ad2b2ba6a586067ca07ec0085d2d661e5",
+      "source": "MyDrive/datasets/tennis_dataset/tracknetv2_run_01/tracking_val_epoch04/trial_01/tracked_predictions.csv",
+      "drive_id": "1MxW3Gl_XFyU46me30lc--uELl4GxUIl7",
+      "drive_url": "https://drive.google.com/file/d/1MxW3Gl_XFyU46me30lc--uELl4GxUIl7/view?usp=drivesdk"
+    },
+    {
+      "path": "log/baselines/tracknetv2_run_01/val_raw_epoch01/all_predictions.csv",
+      "bytes": 396177,
+      "sha256": "03bab58c815f1c48e77749bee350c39a48cac40494a7d39822ee5bc95933952a",
+      "source": "MyDrive/datasets/tennis_dataset/tracknetv2_run_01/val_raw_epoch01/all_predictions.csv",
+      "drive_id": "1TG12nBiUvwvJefN_v6uh9-Nz5DGenRbH",
+      "drive_url": "https://drive.google.com/file/d/1TG12nBiUvwvJefN_v6uh9-Nz5DGenRbH/view?usp=drivesdk"
+    },
+    {
+      "path": "log/baselines/tracknetv2_run_01/val_raw_epoch01/all_scored_predictions.csv",
+      "bytes": 561724,
+      "sha256": "a08ae6f439c13118e6c5170f6c52a0983e475d9fc6578cd1c1854b8cc1efa730",
+      "source": "MyDrive/datasets/tennis_dataset/tracknetv2_run_01/val_raw_epoch01/all_scored_predictions.csv",
+      "drive_id": "1BH1dy0OFfcWpzENXW_31mW5BhShGoYmA",
+      "drive_url": "https://drive.google.com/file/d/1BH1dy0OFfcWpzENXW_31mW5BhShGoYmA/view?usp=drivesdk"
+    },
+    {
+      "path": "log/baselines/tracknetv2_run_01/val_raw_epoch01/metrics_threshold_05.json",
+      "bytes": 383,
+      "sha256": "a2babaa5fb0bb29fba4c318ba1d1b982a4e4c76f64bb0ffce3ad32b8152203d4",
+      "source": "MyDrive/datasets/tennis_dataset/tracknetv2_run_01/val_raw_epoch01/metrics_threshold_05.json",
+      "drive_id": "19OsujawLpnjUuLqLGdecSslWdB9o0asK",
+      "drive_url": "https://drive.google.com/file/d/19OsujawLpnjUuLqLGdecSslWdB9o0asK/view?usp=drivesdk"
+    },
+    {
+      "path": "log/baselines/tracknetv2_run_01/val_raw_epoch01/predictions_from_rallies.csv",
+      "bytes": 402923,
+      "sha256": "50ff02ba79e5cfa1d179a908868a6bf2e2297f3857e5cf32472e436075386cbb",
+      "source": "Verified project experiment evidence"
+    },
+    {
+      "path": "log/baselines/tracknetv2_run_01/val_raw_epoch01/selected_threshold.json",
+      "bytes": 223,
+      "sha256": "30532655ee0aaaae9f98c94c2afc9f31dba6ea71247d95e0ebe37da84029cb1c",
+      "source": "MyDrive/datasets/tennis_dataset/tracknetv2_run_01/val_raw_epoch01/selected_threshold.json",
+      "drive_id": "1ycfJNzfmY_UgDIpZheA2FFhVDLSYEspC",
+      "drive_url": "https://drive.google.com/file/d/1ycfJNzfmY_UgDIpZheA2FFhVDLSYEspC/view?usp=drivesdk"
+    },
+    {
+      "path": "log/baselines/tracknetv2_run_01/val_raw_epoch01/threshold_search.csv",
+      "bytes": 286036,
+      "sha256": "e7f101c42ec64f89f7790a57d93d5ecc947503059cf8b89510f3e05bba0b0a0a",
+      "source": "MyDrive/datasets/tennis_dataset/tracknetv2_run_01/val_raw_epoch01/threshold_search.csv",
+      "drive_id": "190y6XE5twzuW-3wFU0iVYZXrLu-YhQow",
+      "drive_url": "https://drive.google.com/file/d/190y6XE5twzuW-3wFU0iVYZXrLu-YhQow/view?usp=drivesdk"
+    },
+    {
+      "path": "log/baselines/tracknetv2_run_01/val_raw_epoch02/all_predictions.csv",
+      "bytes": 392647,
+      "sha256": "e26fa06a06302b6b271d33dec37ae7db6addca22a2450daaa50f191660c978f7",
+      "source": "MyDrive/datasets/tennis_dataset/tracknetv2_run_01/val_raw_epoch02/all_predictions.csv",
+      "drive_id": "15HbeMNCaDk8LA8TSW6HcVX0NGHkgvgud",
+      "drive_url": "https://drive.google.com/file/d/15HbeMNCaDk8LA8TSW6HcVX0NGHkgvgud/view?usp=drivesdk"
+    },
+    {
+      "path": "log/baselines/tracknetv2_run_01/val_raw_epoch02/all_scored_predictions.csv",
+      "bytes": 674519,
+      "sha256": "c3b9c5c2f9c0b00150a7e8818eb0ff8173ef5d285b5ea66a536b6af29fa2e7a9",
+      "source": "MyDrive/datasets/tennis_dataset/tracknetv2_run_01/val_raw_epoch02/all_scored_predictions.csv",
+      "drive_id": "12ni74qmwPX7X4xzuBAZongvbBHfDmkG8",
+      "drive_url": "https://drive.google.com/file/d/12ni74qmwPX7X4xzuBAZongvbBHfDmkG8/view?usp=drivesdk"
+    },
+    {
+      "path": "log/baselines/tracknetv2_run_01/val_raw_epoch02/metrics_threshold_05.json",
+      "bytes": 158,
+      "sha256": "7b76056d22123c47526bdee8dc7735d3d38fb8909c80ac8a21a852b653cdb23f",
+      "source": "MyDrive/datasets/tennis_dataset/tracknetv2_run_01/val_raw_epoch02/metrics_threshold_05.json",
+      "drive_id": "1fjrucaAQuoErFvon6OA27dXHJUh-gbbw",
+      "drive_url": "https://drive.google.com/file/d/1fjrucaAQuoErFvon6OA27dXHJUh-gbbw/view?usp=drivesdk"
+    },
+    {
+      "path": "log/baselines/tracknetv2_run_01/val_raw_epoch02/selected_threshold.json",
+      "bytes": 223,
+      "sha256": "2a0c7c296a1fa903062ff969d0cd036860bdf12a09a6b7ef96face7c6ffb1012",
+      "source": "MyDrive/datasets/tennis_dataset/tracknetv2_run_01/val_raw_epoch02/selected_threshold.json",
+      "drive_id": "1ziRAU45Z0bNMD5ByXl0Q-vhrjc7gxrGA",
+      "drive_url": "https://drive.google.com/file/d/1ziRAU45Z0bNMD5ByXl0Q-vhrjc7gxrGA/view?usp=drivesdk"
+    },
+    {
+      "path": "log/baselines/tracknetv2_run_01/val_raw_epoch02/threshold_search.csv",
+      "bytes": 254098,
+      "sha256": "3f39c5bb8b8525c3d1fd4ceadbbf43d82963719bd18ac4ce56c89873a3115a95",
+      "source": "MyDrive/datasets/tennis_dataset/tracknetv2_run_01/val_raw_epoch02/threshold_search.csv",
+      "drive_id": "1nwsJTsPVFC1aF0-yeJchO5kRQbzJJFfP",
+      "drive_url": "https://drive.google.com/file/d/1nwsJTsPVFC1aF0-yeJchO5kRQbzJJFfP/view?usp=drivesdk"
+    },
+    {
+      "path": "log/baselines/tracknetv2_run_01/val_raw_epoch03/all_predictions.csv",
+      "bytes": 392432,
+      "sha256": "46840f45c598f5055610f4405d5b5ab759f511e6f7112c8509986d16f81aa43a",
+      "source": "MyDrive/datasets/tennis_dataset/tracknetv2_run_01/val_raw_epoch03/all_predictions.csv",
+      "drive_id": "17EwQDHLg2f2J6r_uh-EIrIUq0G5DGnHs",
+      "drive_url": "https://drive.google.com/file/d/17EwQDHLg2f2J6r_uh-EIrIUq0G5DGnHs/view?usp=drivesdk"
+    },
+    {
+      "path": "log/baselines/tracknetv2_run_01/val_raw_epoch03/all_scored_predictions.csv",
+      "bytes": 674595,
+      "sha256": "009d8ded4441eb65d208ff89fae8fd19c5bccb5e34dc55c393f10849af698bd1",
+      "source": "MyDrive/datasets/tennis_dataset/tracknetv2_run_01/val_raw_epoch03/all_scored_predictions.csv",
+      "drive_id": "1wB6TDkTJfE1zoHntp3CyTmePGvsLhmvq",
+      "drive_url": "https://drive.google.com/file/d/1wB6TDkTJfE1zoHntp3CyTmePGvsLhmvq/view?usp=drivesdk"
+    },
+    {
+      "path": "log/baselines/tracknetv2_run_01/val_raw_epoch03/metrics_threshold_05.json",
+      "bytes": 155,
+      "sha256": "638ffc520955753dab4f336f0f48833ed3cad8662cd1098d292f28ebec7aba3d",
+      "source": "MyDrive/datasets/tennis_dataset/tracknetv2_run_01/val_raw_epoch03/metrics_threshold_05.json",
+      "drive_id": "1OHo9OfkCcoY2fiLFk0xur3onjihpUopN",
+      "drive_url": "https://drive.google.com/file/d/1OHo9OfkCcoY2fiLFk0xur3onjihpUopN/view?usp=drivesdk"
+    },
+    {
+      "path": "log/baselines/tracknetv2_run_01/val_raw_epoch03/selected_threshold.json",
+      "bytes": 222,
+      "sha256": "0310ea4c4a70f46efe5687f5f795b618f5e408b0cf3f5e77588a2b4cada25fd7",
+      "source": "MyDrive/datasets/tennis_dataset/tracknetv2_run_01/val_raw_epoch03/selected_threshold.json",
+      "drive_id": "1RGW24qt1swfff0-HbCSY9Fpu1TCTn3OC",
+      "drive_url": "https://drive.google.com/file/d/1RGW24qt1swfff0-HbCSY9Fpu1TCTn3OC/view?usp=drivesdk"
+    },
+    {
+      "path": "log/baselines/tracknetv2_run_01/val_raw_epoch03/threshold_search.csv",
+      "bytes": 260873,
+      "sha256": "cc563f4a86ecaaaaae71fbb35d022705b5a83e93cd9e5a56c02df3c5079706e2",
+      "source": "MyDrive/datasets/tennis_dataset/tracknetv2_run_01/val_raw_epoch03/threshold_search.csv",
+      "drive_id": "1O_FMzqFnDe5F6d_qnAB-WjTZ65EXNynn",
+      "drive_url": "https://drive.google.com/file/d/1O_FMzqFnDe5F6d_qnAB-WjTZ65EXNynn/view?usp=drivesdk"
+    },
+    {
+      "path": "log/baselines/tracknetv2_run_01/val_raw_epoch04/all_predictions.csv",
+      "bytes": 388803,
+      "sha256": "e464ce642d9ab23506126ab1f742c7135aed8b32d5e1e61b1dd26902c8695277",
+      "source": "MyDrive/datasets/tennis_dataset/tracknetv2_run_01/val_raw_epoch04/all_predictions.csv",
+      "drive_id": "1o570HyN3bR-oQRSL5olYMYNxXan3_d65",
+      "drive_url": "https://drive.google.com/file/d/1o570HyN3bR-oQRSL5olYMYNxXan3_d65/view?usp=drivesdk"
+    },
+    {
+      "path": "log/baselines/tracknetv2_run_01/val_raw_epoch04/all_scored_predictions.csv",
+      "bytes": 671092,
+      "sha256": "133d1acafffee27913b274551206b6f7b27153b47c66f3c4a34d4ddab70fb7ba",
+      "source": "MyDrive/datasets/tennis_dataset/tracknetv2_run_01/val_raw_epoch04/all_scored_predictions.csv",
+      "drive_id": "12I0HgirDtYkS3z43jQ_zMG8T-I5PiQAt",
+      "drive_url": "https://drive.google.com/file/d/12I0HgirDtYkS3z43jQ_zMG8T-I5PiQAt/view?usp=drivesdk"
+    },
+    {
+      "path": "log/baselines/tracknetv2_run_01/val_raw_epoch04/metrics_threshold_05.json",
+      "bytes": 158,
+      "sha256": "6a53ceaba6cbc38a466f67d3851c94b525af8cd656e371e00991d98e8e634d8c",
+      "source": "MyDrive/datasets/tennis_dataset/tracknetv2_run_01/val_raw_epoch04/metrics_threshold_05.json",
+      "drive_id": "10HtR8x9tqvNCtBk0ZwLqEsiJdiZBI-YK",
+      "drive_url": "https://drive.google.com/file/d/10HtR8x9tqvNCtBk0ZwLqEsiJdiZBI-YK/view?usp=drivesdk"
+    },
+    {
+      "path": "log/baselines/tracknetv2_run_01/val_raw_epoch04/predictions_from_rallies.csv",
+      "bytes": 394512,
+      "sha256": "bedd8a7fa2751fe4032238e531aa0a7d05c9c0de35db3be3d8d2151e2783b25a",
+      "source": "Verified project experiment evidence"
+    },
+    {
+      "path": "log/baselines/tracknetv2_run_01/val_raw_epoch04/selected_threshold.json",
+      "bytes": 222,
+      "sha256": "64bcd7785a8ab5193041c4c9c6c513c6f0cc996b1e73ab5f31ae778a6b758497",
+      "source": "MyDrive/datasets/tennis_dataset/tracknetv2_run_01/val_raw_epoch04/selected_threshold.json",
+      "drive_id": "1Mkym48cEkVeoa-sv4kyN_lto4bbAwc1n",
+      "drive_url": "https://drive.google.com/file/d/1Mkym48cEkVeoa-sv4kyN_lto4bbAwc1n/view?usp=drivesdk"
+    },
+    {
+      "path": "log/baselines/tracknetv2_run_01/val_raw_epoch04/threshold_search.csv",
+      "bytes": 267142,
+      "sha256": "bd41600b4fea077f73146df279b1e13c644cd19ee65119478f0c05e519eb7afa",
+      "source": "MyDrive/datasets/tennis_dataset/tracknetv2_run_01/val_raw_epoch04/threshold_search.csv",
+      "drive_id": "1pwx_cu3tOCHCghSQYZxuibut6NgF3zeJ",
+      "drive_url": "https://drive.google.com/file/d/1pwx_cu3tOCHCghSQYZxuibut6NgF3zeJ/view?usp=drivesdk"
+    },
+    {
+      "path": "log/baselines/tracknetv2_run_01/val_raw_epoch05/all_predictions.csv",
+      "bytes": 386911,
+      "sha256": "124e0ddcaa09af2b1bbd0a96b890c9d5bf1449cfd0e0d1c6712e551c4633666f",
+      "source": "MyDrive/datasets/tennis_dataset/tracknetv2_run_01/val_raw_epoch05/all_predictions.csv",
+      "drive_id": "1jCWvCrvXNmzgn_JFpCTgSe3GraKsEfIR",
+      "drive_url": "https://drive.google.com/file/d/1jCWvCrvXNmzgn_JFpCTgSe3GraKsEfIR/view?usp=drivesdk"
+    },
+    {
+      "path": "log/baselines/tracknetv2_run_01/val_raw_epoch05/all_scored_predictions.csv",
+      "bytes": 669208,
+      "sha256": "1958a8cd7824ef41c1eb59b5f7bd71505a5a47922626ed795de83865ff808de4",
+      "source": "MyDrive/datasets/tennis_dataset/tracknetv2_run_01/val_raw_epoch05/all_scored_predictions.csv",
+      "drive_id": "13DDDRYboGOLYC68gz8IfPBr_J4dxAvct",
+      "drive_url": "https://drive.google.com/file/d/13DDDRYboGOLYC68gz8IfPBr_J4dxAvct/view?usp=drivesdk"
+    },
+    {
+      "path": "log/baselines/tracknetv2_run_01/val_raw_epoch05/metrics_threshold_05.json",
+      "bytes": 159,
+      "sha256": "bc0bea5bd09c7f261ea002c1c92e7e885fcd55383ddcba095a92867f5ee0a429",
+      "source": "MyDrive/datasets/tennis_dataset/tracknetv2_run_01/val_raw_epoch05/metrics_threshold_05.json",
+      "drive_id": "1n1CxCCFTog9Z1XTI-xtsguAPY-QIzHVa",
+      "drive_url": "https://drive.google.com/file/d/1n1CxCCFTog9Z1XTI-xtsguAPY-QIzHVa/view?usp=drivesdk"
+    },
+    {
+      "path": "log/baselines/tracknetv2_run_01/val_raw_epoch05/predictions_from_rallies.csv",
+      "bytes": 392322,
+      "sha256": "8e6a1a7fa7544e0ca788fe8fb085345e8944e9b86f30447cf846773dd11834a9",
+      "source": "Verified project experiment evidence"
+    },
+    {
+      "path": "log/baselines/tracknetv2_run_01/val_raw_epoch05/selected_threshold.json",
+      "bytes": 222,
+      "sha256": "240425791976fb47467f5534be835243e2ada9cb2382ab7df1e8830c94a3d016",
+      "source": "MyDrive/datasets/tennis_dataset/tracknetv2_run_01/val_raw_epoch05/selected_threshold.json",
+      "drive_id": "1K2DcnoRlIvrw9COoVq9ZhnoHFG-_5z-H",
+      "drive_url": "https://drive.google.com/file/d/1K2DcnoRlIvrw9COoVq9ZhnoHFG-_5z-H/view?usp=drivesdk"
+    },
+    {
+      "path": "log/baselines/tracknetv2_run_01/val_raw_epoch05/threshold_search.csv",
+      "bytes": 244345,
+      "sha256": "cb86329834a9c112b75c4765ace8d69399e4aa2c12cddee58aded978c03b4aec",
+      "source": "MyDrive/datasets/tennis_dataset/tracknetv2_run_01/val_raw_epoch05/threshold_search.csv",
+      "drive_id": "1fMUyzwU1uNfNUktqMxJvJhk4bQJlzamJ",
+      "drive_url": "https://drive.google.com/file/d/1fMUyzwU1uNfNUktqMxJvJhk4bQJlzamJ/view?usp=drivesdk"
+    },
+    {
+      "path": "log/baselines/tracknetv2_run_01/validation_checkpoint_comparison.csv",
+      "bytes": 553,
+      "sha256": "e81f1d792df0b742b9aefeee2edac5e999dd6e03cecbd169f1fb01bef74d119b",
+      "source": "MyDrive/datasets/tennis_dataset/tracknetv2_run_01/validation_checkpoint_comparison.csv",
+      "drive_id": "1wxxwMB-tIdZFiRPuvhPI0OwjT4mcQ6YZ",
+      "drive_url": "https://drive.google.com/file/d/1wxxwMB-tIdZFiRPuvhPI0OwjT4mcQ6YZ/view?usp=drivesdk"
+    },
+    {
+      "path": "log/baselines/yolo_run_01/args.yaml",
+      "bytes": 1740,
+      "sha256": "69efc2af82732903116b228d2ee3e3da8bc8404f342964c4bedb13c30f849df4",
+      "source": "MyDrive/datasets/tennis_dataset/yolo_run_01/args.yaml",
+      "drive_id": "1Gdov5EIyELekqRxe08-8mPHcUUS2-Hwh",
+      "drive_url": "https://drive.google.com/file/d/1Gdov5EIyELekqRxe08-8mPHcUUS2-Hwh/view?usp=drivesdk"
+    },
+    {
+      "path": "log/baselines/yolo_run_01/best_val_points.csv",
+      "bytes": 671296,
+      "sha256": "9100332abc91792cf28d5e676ccd7f6d223b1911685d12f2b46eeb16b4317b37",
+      "source": "MyDrive/datasets/tennis_dataset/yolo_run_01/best_val_points.csv",
+      "drive_id": "1nn-8s6YHY7dxGjhBwV8kMuDPROsmbSPO",
+      "drive_url": "https://drive.google.com/file/d/1nn-8s6YHY7dxGjhBwV8kMuDPROsmbSPO/view?usp=drivesdk"
+    },
+    {
+      "path": "log/baselines/yolo_run_01/experiments/baseline_test_tracking_metrics.json",
+      "bytes": 1039,
+      "sha256": "73e995338bf88c200282d77b2888aef92609fe3231f6092208501e8d6a7d2822",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\yolo_tracking_test\\test_tracking_metrics.json"
+    },
+    {
+      "path": "log/baselines/yolo_run_01/experiments/baseline_tracker_selection.json",
+      "bytes": 1392,
+      "sha256": "2af1857d24df6f953cb52d360f9efdad6580548a6eb0927ab6a90d6ffcce75bb",
+      "source": "MyDrive/datasets/tennis_dataset/yolo_run_01/tennis_visualizer/tracker_selection.json",
+      "drive_id": "1NuUGvuy6IdD3NdUCfig-4YqUWRa5LODN",
+      "drive_url": "https://drive.google.com/file/d/1NuUGvuy6IdD3NdUCfig-4YqUWRa5LODN/view?usp=drivesdk"
+    },
+    {
+      "path": "log/baselines/yolo_run_01/experiments/baseline_val_tracking_metrics.json",
+      "bytes": 1030,
+      "sha256": "7cdceca89dc5c40a1b00f54891310a053188edde147a07ab99306568e9a7d9f4",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\yolo_tracking_validation\\val_tracking_metrics.json"
+    },
+    {
+      "path": "log/baselines/yolo_run_01/phase_transition.json",
+      "bytes": 367,
+      "sha256": "7c59cb3536207018aada0ab85f9e8db46cfd725b563a0ec9f64ca9f6c8e4d51d",
+      "source": "MyDrive/datasets/tennis_dataset/yolo_run_01/phase_transition.json",
+      "drive_id": "13EoA6_Tci9Px5KUs6C-ixB39DuXflvL6",
+      "drive_url": "https://drive.google.com/file/d/13EoA6_Tci9Px5KUs6C-ixB39DuXflvL6/view?usp=drivesdk"
+    },
+    {
+      "path": "log/baselines/yolo_run_01/point_history.json",
+      "bytes": 6892,
+      "sha256": "83c56323c6eddb8ffa05233fd47bb07c31aad4df48caabef09b0339ae3b5f554",
+      "source": "MyDrive/datasets/tennis_dataset/yolo_run_01/point_history.json",
+      "drive_id": "1hDTkqP9k7_wJcwtfbS7QRA2JFOpzwM7x",
+      "drive_url": "https://drive.google.com/file/d/1hDTkqP9k7_wJcwtfbS7QRA2JFOpzwM7x/view?usp=drivesdk"
+    },
+    {
+      "path": "log/baselines/yolo_run_01/refine_low_lr/args.yaml",
+      "bytes": 1758,
+      "sha256": "d1406c01f3c5e1c1e2f18aacaf0a31cdec65edf71c70572f1abc6f63bbc65b46",
+      "source": "MyDrive/datasets/tennis_dataset/yolo_run_01/refine_low_lr/args.yaml",
+      "drive_id": "1dNVlk3DXE-YjqXe2ah-w4qnzALaKuScv",
+      "drive_url": "https://drive.google.com/file/d/1dNVlk3DXE-YjqXe2ah-w4qnzALaKuScv/view?usp=drivesdk"
+    },
+    {
+      "path": "log/baselines/yolo_run_01/refine_low_lr/best_val_points.csv",
+      "bytes": 670072,
+      "sha256": "d05a4a860a1515f8fd7469e207f8140c6f184e75015b0debccb5b6ef68e6a567",
+      "source": "MyDrive/datasets/tennis_dataset/yolo_run_01/refine_low_lr/best_val_points.csv",
+      "drive_id": "1EYB8d6Kz7RPX1JTutcVdXcfnMr0hCCHb",
+      "drive_url": "https://drive.google.com/file/d/1EYB8d6Kz7RPX1JTutcVdXcfnMr0hCCHb/view?usp=drivesdk"
+    },
+    {
+      "path": "log/baselines/yolo_run_01/refine_low_lr/point_history.json",
+      "bytes": 2371,
+      "sha256": "aad5675608a4457849977135d64f21d007ed47e99da55f16c41e9934f1a46d75",
+      "source": "MyDrive/datasets/tennis_dataset/yolo_run_01/refine_low_lr/point_history.json",
+      "drive_id": "19mL1RqfIx9Jf7mwh1sHHUE5EcdlR6ioo",
+      "drive_url": "https://drive.google.com/file/d/19mL1RqfIx9Jf7mwh1sHHUE5EcdlR6ioo/view?usp=drivesdk"
+    },
+    {
+      "path": "log/baselines/yolo_run_01/refine_low_lr/results.csv",
+      "bytes": 425,
+      "sha256": "bccfcbf860d7a4650a4aa6b67d3f82439c8fdd253928207cfb43fa0263723e4b",
+      "source": "MyDrive/datasets/tennis_dataset/yolo_run_01/refine_low_lr/results.csv",
+      "drive_id": "1Y1SWQ7LZIAgCme7gp13-swt5saNJxfiU",
+      "drive_url": "https://drive.google.com/file/d/1Y1SWQ7LZIAgCme7gp13-swt5saNJxfiU/view?usp=drivesdk"
+    },
+    {
+      "path": "log/baselines/yolo_run_01/refine_low_lr/selected_validation.json",
+      "bytes": 1094,
+      "sha256": "d47bbfbaab2e303c33326dd5aa6ddffe3626800071a6b534299993dbb78fe4b9",
+      "source": "MyDrive/datasets/tennis_dataset/yolo_run_01/refine_low_lr/selected_validation.json",
+      "drive_id": "19En5xiJ3z0mIXEneY_CLgQB0RGEAyVmO",
+      "drive_url": "https://drive.google.com/file/d/19En5xiJ3z0mIXEneY_CLgQB0RGEAyVmO/view?usp=drivesdk"
+    },
+    {
+      "path": "log/baselines/yolo_run_01/refinement_history_complete.json",
+      "bytes": 4740,
+      "sha256": "845ad30e282d5970cd9854c22480c163b9dde6628e25d9efe21fb832bbcccb20",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\yolo2_live_backup\\refine_low_lr_point_history.json"
+    },
+    {
+      "path": "log/baselines/yolo_run_01/reports/controlled_model_comparison.csv",
+      "bytes": 778,
+      "sha256": "9444762f96ad73d3fd4a9e5a5bcf4cf186794ac27aa207a078a52ef8d8ad8b5b",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\TennisVisualizer_final\\reports\\controlled_model_comparison.csv"
+    },
+    {
+      "path": "log/baselines/yolo_run_01/reports/final_summary.json",
+      "bytes": 4593,
+      "sha256": "4a6214cd0f89a8b60301bd3b67593be6c800d4fece657263b24c467c2f9b4d7a",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\TennisVisualizer_final\\reports\\final_summary.json"
+    },
+    {
+      "path": "log/baselines/yolo_run_01/reports/model_selection_decision.json",
+      "bytes": 364,
+      "sha256": "4703ac21d23e38254f3e7c3f160136e6a62abb4729d640da246489555c6c48c5",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\yolo2_live_backup\\model_selection_decision.json"
+    },
+    {
+      "path": "log/baselines/yolo_run_01/reports/results_summary.json",
+      "bytes": 5449,
+      "sha256": "ececa69e202847f7ad4ecbcc6d127845e26fb6856954716c96b0225e7d71c3b4",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\TennisVisualizer_final\\reports\\results_summary.json"
+    },
+    {
+      "path": "log/baselines/yolo_run_01/reports/RESULTS_VI.txt",
+      "bytes": 1337,
+      "sha256": "a89e9e609b0c14e94d8daf57a1988232b887f4dd6e44377e6a186ae55ae22dfa",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\TennisVisualizer_final\\reports\\RESULTS_VI.txt"
+    },
+    {
+      "path": "log/baselines/yolo_run_01/reports/test_per_rally.csv",
+      "bytes": 1582,
+      "sha256": "bd9849247c36fee027b36116da1daf8069ef7f35146a5f1429dbf64948bd63f6",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\TennisVisualizer_final\\reports\\test_per_rally.csv"
+    },
+    {
+      "path": "log/baselines/yolo_run_01/reports/test_scored_points.csv",
+      "bytes": 780743,
+      "sha256": "89ad74f45b4b5aadba94f0609d5a7c84f05eb81bfc30ef55d8b7d16ea4a8859f",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\yolo2_live_backup\\test_scored_points_final.csv"
+    },
+    {
+      "path": "log/baselines/yolo_run_01/reports/test_tracking_metrics.json",
+      "bytes": 986,
+      "sha256": "567404b5bbb1787c04b8b0a958c07cceffd55ee4b6919d8377e1bc51c865d7e6",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\TennisVisualizer_final\\reports\\test_tracking_metrics.json"
+    },
+    {
+      "path": "log/baselines/yolo_run_01/reports/tracker_selection.json",
+      "bytes": 1494,
+      "sha256": "3630acfc6b1ecce551d591b1b7eb518563c853153432c82b9e5b8d8e58471ed0",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_offline_checks\\tracker_selection.json"
+    },
+    {
+      "path": "log/baselines/yolo_run_01/reports/tracking_bootstrap.json",
+      "bytes": 352,
+      "sha256": "261243630901d636ce23b04bd59081eddffadfcb399cb27d7305bf2524ade837",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\TennisVisualizer_final\\reports\\tracking_bootstrap.json"
+    },
+    {
+      "path": "log/baselines/yolo_run_01/reports/val_scored_points.csv",
+      "bytes": 787186,
+      "sha256": "727d756df9ad24530a5a2f11e3d3f57ac5c6fcee9330b610b1c91d8fec3db6db",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\TennisVisualizer_final\\reports\\val_scored_points.csv"
+    },
+    {
+      "path": "log/baselines/yolo_run_01/reports/val_tracking_metrics.json",
+      "bytes": 981,
+      "sha256": "99853c3659f91fcd76c7e5931aca33c973a18b874fd5ebbcdcb296766dad29ab",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\yolo2_live_backup\\validation_metrics_final.json"
+    },
+    {
+      "path": "log/baselines/yolo_run_01/results.csv",
+      "bytes": 930,
+      "sha256": "651e07a8e97ee02c7c3e79889fb4a00f81ccc8efa8b05a2543c643f6bc9ea1bf",
+      "source": "MyDrive/datasets/tennis_dataset/yolo_run_01/results.csv",
+      "drive_id": "10f0JEC0L4frhC9Ya18zL9CSSUETX2Agi",
+      "drive_url": "https://drive.google.com/file/d/10f0JEC0L4frhC9Ya18zL9CSSUETX2Agi/view?usp=drivesdk"
+    },
+    {
+      "path": "log/baselines/yolo_run_01/selected_validation.json",
+      "bytes": 1065,
+      "sha256": "e08945827036c25cef5f0eafa3909157abcb5f545d88efaa0ea528d29250595c",
+      "source": "MyDrive/datasets/tennis_dataset/yolo_run_01/selected_validation.json",
+      "drive_id": "1npezGjiEbWGJbq_98qptR8UG2dm1Dtdr",
+      "drive_url": "https://drive.google.com/file/d/1npezGjiEbWGJbq_98qptR8UG2dm1Dtdr/view?usp=drivesdk"
+    },
+    {
+      "path": "log/baselines/yolo_run_01/test_error_breakdown.json",
+      "bytes": 355,
+      "sha256": "06395bf2f7f4d37078126204f0f1a5840ede5d02a3d9783492f80bcb2e230390",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\yolo2_live_backup\\test_error_breakdown.json"
+    },
+    {
+      "path": "log/data_audit/annotation_repairs/new_boxes.json",
+      "bytes": 516,
+      "sha256": "7d16cd259bc55badde5a6b72a487fffdb1d8b0c75f10d840934aec8764d5e290",
+      "source": "D:\\IT4-K63\\Computer Vision\\BTL\\tennis-ball-tracking\\outputs\\annotation_repairs\\new_boxes.json"
+    },
+    {
+      "path": "log/data_audit/annotation_repairs/planned_repairs.json",
+      "bytes": 103226,
+      "sha256": "023f282b290c5e6321531cfc55f75e3638104676a7645b370952099aed8c2369",
+      "source": "D:\\IT4-K63\\Computer Vision\\BTL\\tennis-ball-tracking\\outputs\\annotation_repairs\\planned_repairs.json"
+    },
+    {
+      "path": "log/data_audit/annotation_repairs/repair_log.json",
+      "bytes": 103370,
+      "sha256": "469e8478f9655dab772518b5818006a5791221c89b48e63e33e0759dc22682b7",
+      "source": "D:\\IT4-K63\\Computer Vision\\BTL\\tennis-ball-tracking\\outputs\\annotation_repairs\\repair_log.json"
+    },
+    {
+      "path": "log/data_audit/annotation_repairs/uncertain_review.csv",
+      "bytes": 19791,
+      "sha256": "9c63e4b07b11aba6b5cea4e577d6bc16de2f24561f3d0b39c798481edf3fd975",
+      "source": "D:\\IT4-K63\\Computer Vision\\BTL\\tennis-ball-tracking\\outputs\\annotation_repairs\\uncertain_review.csv"
+    },
+    {
+      "path": "log/data_audit/annotation_repairs/validation.json",
+      "bytes": 68847,
+      "sha256": "d628a7fec2d6b9be52491a0add37662a9af411b6451d25f8f138fbb46956d882",
+      "source": "D:\\IT4-K63\\Computer Vision\\BTL\\tennis-ball-tracking\\outputs\\annotation_repairs\\validation.json"
+    },
+    {
+      "path": "log/data_audit/audit_video_001/export_check.json",
+      "bytes": 1340,
+      "sha256": "625801348eddf632d40521232dd1fe59069b03e529f6a8d819b43f5032f65e62",
+      "source": "D:\\IT4-K63\\Computer Vision\\BTL\\tennis-ball-tracking\\outputs\\audit_video_001\\export_check.json"
+    },
+    {
+      "path": "log/data_audit/audit_video_001/report.json",
+      "bytes": 963780,
+      "sha256": "51afdb6fc9158ccb0bea7f79e22100462fb822e23e16d51b211d121cf35a22ab",
+      "source": "D:\\IT4-K63\\Computer Vision\\BTL\\tennis-ball-tracking\\outputs\\audit_video_001\\report.json"
+    },
+    {
+      "path": "log/data_audit/audit_video_001/summary.csv",
+      "bytes": 940,
+      "sha256": "f74611a1f11c726d69beb9f70e78553e6320a6010c1a77b72cd8d5cf34adb917",
+      "source": "D:\\IT4-K63\\Computer Vision\\BTL\\tennis-ball-tracking\\outputs\\audit_video_001\\summary.csv"
+    },
+    {
+      "path": "log/data_audit/recheck_video_001/changes.json",
+      "bytes": 2264,
+      "sha256": "07a346631dd43642be1b33b8337755c5d1d1cde36658dcccc64564c4714320fe",
+      "source": "D:\\IT4-K63\\Computer Vision\\BTL\\tennis-ball-tracking\\outputs\\recheck_video_001\\changes.json"
+    },
+    {
+      "path": "log/data_audit/recheck_video_001/report.json",
+      "bytes": 961570,
+      "sha256": "96fe5954ff7bffc442e4e3bc023c3775ff69d44266e596055a03c6957f287d44",
+      "source": "D:\\IT4-K63\\Computer Vision\\BTL\\tennis-ball-tracking\\outputs\\recheck_video_001\\report.json"
+    },
+    {
+      "path": "log/data_audit/split_research/analysis.json",
+      "bytes": 8792988,
+      "sha256": "ff958bbada090bb916b6fda3555d698ec41347e9fc442abfc61d707a39844c65",
+      "source": "D:\\IT4-K63\\Computer Vision\\BTL\\tennis-ball-tracking\\outputs\\split_research\\analysis.json"
+    },
+    {
+      "path": "log/data_audit/split_research/rallies.csv",
+      "bytes": 17925,
+      "sha256": "04606d4620605f343a20d4b82e2a9d8b059369c96ea2da19f99df567591b2b83",
+      "source": "D:\\IT4-K63\\Computer Vision\\BTL\\tennis-ball-tracking\\outputs\\split_research\\rallies.csv"
+    },
+    {
+      "path": "log/data_audit/split_research/relocation_log.json",
+      "bytes": 44504,
+      "sha256": "44c6b8131bbdf052d5c4b8b498de2aafb3528af58c47ad92ed6bc49d39f3e75b",
+      "source": "D:\\IT4-K63\\Computer Vision\\BTL\\tennis-ball-tracking\\outputs\\split_research\\relocation_log.json"
+    },
+    {
+      "path": "log/data_audit/split_research/split_A.json",
+      "bytes": 38875,
+      "sha256": "d4439e2fa0c0c52f1cb92baf41d7e25c70e5dbe2286eeed83c61c4b5b840f191",
+      "source": "D:\\IT4-K63\\Computer Vision\\BTL\\tennis-ball-tracking\\outputs\\split_research\\split_A.json"
+    },
+    {
+      "path": "log/data_audit/split_research/videos.csv",
+      "bytes": 431,
+      "sha256": "86f75d92a102b01613a08c5353e9cb8f1a38676c1ace0802bb867739dd833603",
+      "source": "D:\\IT4-K63\\Computer Vision\\BTL\\tennis-ball-tracking\\outputs\\split_research\\videos.csv"
+    },
+    {
+      "path": "log/data_audit/yolo_dataset_audit.json",
+      "bytes": 1379,
+      "sha256": "ac7d0eed1dc220a5c1a57f415a766f461a30349d2212903097e130ea7054bb46",
+      "source": "MyDrive/datasets/tennis_dataset/yolo_run_01/audit.json",
+      "drive_id": "1an_uKEJh_qxoHrZdC-gT_aNVfIjJV0tA",
+      "drive_url": "https://drive.google.com/file/d/1an_uKEJh_qxoHrZdC-gT_aNVfIjJV0tA/view?usp=drivesdk"
+    },
+    {
+      "path": "log/checkpoint_metadata/cnn_epoch01.json",
+      "bytes": 1403,
+      "sha256": "e82248ee370827afd474b093f62f4c59e709f9e89335c7c98d6d85229c8153ec",
+      "source": "Verified project experiment evidence"
+    },
+    {
+      "path": "log/checkpoint_metadata/cnn_epoch02.json",
+      "bytes": 1687,
+      "sha256": "f183e2e27714cba64100117ebe8c286564564de0b64809d0cbd7786d6d3fa443",
+      "source": "Verified project experiment evidence"
+    },
+    {
+      "path": "log/checkpoint_metadata/cnn_finetuned.json",
+      "bytes": 2265,
+      "sha256": "965201a56ea245b07265b418b9a972d8ce582474b35e79cb8236522001fccc42",
+      "source": "Verified project experiment evidence"
+    },
+    {
+      "path": "log/checkpoint_metadata/drive_2026-11-26/84f82afb8e1782f2d9ab00f6e3886961e690089c74ff854062000a7ea84626e9.json",
+      "bytes": 1991,
+      "sha256": "c59f15425f6d0c8e9170f88fbd7ca3366d5c13253f31b90678bdc019e2ae8b23",
+      "source": "Verified project experiment evidence"
+    },
+    {
+      "path": "log/checkpoint_metadata/drive_2026-11-26/91d18c44db4a3980bae4ff66df30b62865cfcdf35268889aa889944dd2ef2984.json",
+      "bytes": 1290,
+      "sha256": "d0faf930b13380ba4744302a8c200bf2f6ca657d36e9d8a2bbcbdffe3ddc3721",
+      "source": "Verified project experiment evidence"
+    },
+    {
+      "path": "log/checkpoint_metadata/drive_2026-11-26/f4c4b59ec5d9fe267acaf749b578927734eea1a11b08fd31dabb184016992347.json",
+      "bytes": 1492,
+      "sha256": "b2479da85d9dcd4e12ed4863e6c000b651b015a1f16e192be9c6cfac993138a9",
+      "source": "Verified project experiment evidence"
+    },
+    {
+      "path": "log/checkpoint_metadata/drive_2026-11-26/source_index.json",
+      "bytes": 836,
+      "sha256": "8724658568902f73d1facc381fc3fedc0859d19c8fad8982e70c994bd4be698a",
+      "source": "Verified project experiment evidence"
+    },
+    {
+      "path": "log/checkpoint_metadata/native_backups/0a1784e70384be99ee1fffab7311875dede690369b87e1a77dc50d66a9684d1f.json",
+      "bytes": 4022,
+      "sha256": "541eb978a7d4355324057a34c67a51e98139dfabf92d8b80921bb4342f2a621f",
+      "source": "Verified project experiment evidence"
+    },
+    {
+      "path": "log/checkpoint_metadata/native_backups/19913768772822ae948d1e7d840e46ddc7dbbfdf0914c901baf06cbbd486cd66.json",
+      "bytes": 4295,
+      "sha256": "dc36fca76145c4a32f0ff64ce95a7670ecc1489239c6a047b52be4361b3f22fe",
+      "source": "Verified project experiment evidence"
+    },
+    {
+      "path": "log/checkpoint_metadata/native_backups/2c9a866a02fa74ad2ed73f6822a9db3b1b34147cd76c2ccb86baadec0fd01ee4.json",
+      "bytes": 4073,
+      "sha256": "27f7f85fd8acf33440b53e582fee2502beb8d00b05c0836798b10e6f63ee942e",
+      "source": "Verified project experiment evidence"
+    },
+    {
+      "path": "log/checkpoint_metadata/native_backups/44ccce8c1fb9d2d64ab2fe2163e0b0a9b88f0073a51fc342463f1bd8588a48f3.json",
+      "bytes": 2512,
+      "sha256": "b94ba8361c9f7e2a3197255b76caf9cd1470c1556317d98c89b67fa87e653ef8",
+      "source": "Verified project experiment evidence"
+    },
+    {
+      "path": "log/checkpoint_metadata/native_backups/541cb5651fdf2251b75f2c19326dc6b317c81d672e1df79437aa85b52be9518d.json",
+      "bytes": 2343,
+      "sha256": "61e4ac3cde11764a314a390e4800cabf2ae665a87fe15f42e874115c9da44f5c",
+      "source": "Verified project experiment evidence"
+    },
+    {
+      "path": "log/checkpoint_metadata/native_backups/6e64ef62ecfaf02ee15a9dabb6cd490bee6c1a6948aa793469c809c466e5ccbf.json",
+      "bytes": 2583,
+      "sha256": "e38b92fd2f634bb803f44e3430765938f0b3d98a583106fd90115e3aee7bed6f",
+      "source": "Verified project experiment evidence"
+    },
+    {
+      "path": "log/checkpoint_metadata/native_backups/6ff2132ae99dbbf97f296dde2e5bacc4f1a035554003e09dd5389600e09bfc96.json",
+      "bytes": 4926,
+      "sha256": "740b4fa9adc09812eb62904a7f9dc074b9ee075244554f8368aea7dc3a25594f",
+      "source": "Verified project experiment evidence"
+    },
+    {
+      "path": "log/checkpoint_metadata/native_backups/70498d5e78390c7e0a254bd1166bb0721d51980452186cfb9fe530b04b2e61d3.json",
+      "bytes": 4863,
+      "sha256": "8a605480e1e52787f6951927e66e8b8f7c806427fb1b64321d20126be05701ba",
+      "source": "Verified project experiment evidence"
+    },
+    {
+      "path": "log/checkpoint_metadata/native_backups/7929644b06f72ad69416189a490ba3bbfab955405ae0a548bce08acca14fc05e.json",
+      "bytes": 5195,
+      "sha256": "f54ecd4a5142e036a274f0e7358b226773ab84471e2ca445a6719b1e7b0037c0",
+      "source": "Verified project experiment evidence"
+    },
+    {
+      "path": "log/checkpoint_metadata/native_backups/81772ae28a0ded44d774a4a13a8d418662bf9f3dce4f35e2894d2a25c738bb4e.json",
+      "bytes": 1978,
+      "sha256": "ef26d7fdcbb6447eab9d3ab7d04dae89e3c2ae79d13f2d54297cfe8e4eed8382",
+      "source": "Verified project experiment evidence"
+    },
+    {
+      "path": "log/checkpoint_metadata/native_backups/85a76fe86dd8afe384648546b56a7a78580c7cb7b404fc595f97969322d502d5.json",
+      "bytes": 157174,
+      "sha256": "debdeb008058ac4a155ac282b4deeab0cbb7d5db5c6544443a1cd58ebc1fee6d",
+      "source": "Verified project experiment evidence"
+    },
+    {
+      "path": "log/checkpoint_metadata/native_backups/a0f665bc727146595ea47fe4c931655ae9a0a36e65cb4418460f017e2457d35f.json",
+      "bytes": 1551,
+      "sha256": "50038c964a408cd468b887dde73b8870b732229e8d533fe8ddf234f3be00f6fc",
+      "source": "Verified project experiment evidence"
+    },
+    {
+      "path": "log/checkpoint_metadata/native_backups/a184cf6d1188c252e4b6f64bb0199107fa801d6d64e8ad275bd72a83b2c1f581.json",
+      "bytes": 3959,
+      "sha256": "88d6f8cf94e66e355b82d5013ee6548829007d3711a4f9712fcda3eb7858f524",
+      "source": "Verified project experiment evidence"
+    },
+    {
+      "path": "log/checkpoint_metadata/native_backups/a973efe3a58f7a9ad0946247fae0011af2674a4c7926d5e7e603f07644fa3d29.json",
+      "bytes": 1676,
+      "sha256": "e84688c378c3ca1db6f39b075769c05ab0578c195bf8cf4c7fccdc26b5af9b7f",
+      "source": "Verified project experiment evidence"
+    },
+    {
+      "path": "log/checkpoint_metadata/native_backups/b3ddf4422ed898fa13aa8e649b365ba206baa1d12e3d8865442aaa372d89629b.json",
+      "bytes": 1831,
+      "sha256": "3bd9acdec9ce0ccf13e9a3d170be80619a7ddab01ebab1b230b26457cadc153b",
+      "source": "Verified project experiment evidence"
+    },
+    {
+      "path": "log/checkpoint_metadata/native_backups/ba0eef41555625c86d2621e3104127fe4df8531e6558ffb03a8b7f59de34cd34.json",
+      "bytes": 2410,
+      "sha256": "13382105af5d01435642592e390c6b9529344ab104e9c2c38831347e07a2afdd",
+      "source": "Verified project experiment evidence"
+    },
+    {
+      "path": "log/checkpoint_metadata/native_backups/ca75a5b12a01f21cbd69a820d505b65599a310782d5f0bb280297b5f682040ae.json",
+      "bytes": 4608,
+      "sha256": "4983982f7d60803dce3aabce08cd1b90d6676f293f8286f48c61d2d1c27f5ee4",
+      "source": "Verified project experiment evidence"
+    },
+    {
+      "path": "log/checkpoint_metadata/native_backups/e2d3b90939e73cb514867666bd6468039638ff61d11ac0bd284128a3a4c590c8.json",
+      "bytes": 4642,
+      "sha256": "42020d1e1b5dd72f21bd3dc856dc72db6ce11d5e57a76d03819383f2100f03ba",
+      "source": "Verified project experiment evidence"
+    },
+    {
+      "path": "log/checkpoint_metadata/native_backups/ef4431d3a01e5836bcab43fe1daf53f0289c44ae009505ee7c303886f59c7ea6.json",
+      "bytes": 4911,
+      "sha256": "ca91a3d95034d5ae428f4796f09b47cb8f30abe50665c65cf1a64e1e67a67b54",
+      "source": "Verified project experiment evidence"
+    },
+    {
+      "path": "log/checkpoint_metadata/native_backups/f16451aeb57c7c396a5bd899e9100c628c164791bb55b87a4ec7bfdd7568e0f1.json",
+      "bytes": 2171,
+      "sha256": "d0b115aada211a582c9433715d9adee37f345ca6fd70fb8e57f0acd3f2ab026b",
+      "source": "Verified project experiment evidence"
+    },
+    {
+      "path": "log/checkpoint_metadata/native_backups/source_index.json",
+      "bytes": 6015,
+      "sha256": "359af8405919e7bc8cf11264ef37750e224cf273eb95872360d190bb411f8630",
+      "source": "Verified project experiment evidence"
+    },
+    {
+      "path": "log/checkpoint_metadata/tracknet_epoch03.json",
+      "bytes": 2190,
+      "sha256": "d883e9c4f045d1aa6910ac7a6b4b6d59255fb40aafd7a0629f50aae256c5322d",
+      "source": "Verified project experiment evidence"
+    },
+    {
+      "path": "log/checkpoint_metadata/tracknet_finetuned.json",
+      "bytes": 2036,
+      "sha256": "645bbc237b5e52fbf7b7318adc5b56478397c78c353aed4b773f15af610f3587",
+      "source": "Verified project experiment evidence"
+    },
+    {
+      "path": "log/checkpoint_metadata/tracknet_prior.json",
+      "bytes": 1274,
+      "sha256": "67415fc77f7d3d498e5240aecef04bbac7903d483ecffbf0708202755a876828",
+      "source": "Verified project experiment evidence"
+    },
+    {
+      "path": "log/checkpoint_metadata/yolo_epoch02.json",
+      "bytes": 4354,
+      "sha256": "7c3f71688732ddb21b5c0d486f8c6760805c6ab88efe7a64e3c420d635dabf2a",
+      "source": "Verified project experiment evidence"
+    },
+    {
+      "path": "log/checkpoint_metadata/yolo_epoch03.json",
+      "bytes": 4593,
+      "sha256": "ab5ad38ebca75e0c0b39e9e4d54f056c1ce9a4d7f906a1b422cc186ea5f180cd",
+      "source": "Verified project experiment evidence"
+    },
+    {
+      "path": "log/checkpoint_metadata/yolo_prior.json",
+      "bytes": 4081,
+      "sha256": "c029f2ab8728d7132d245ceae03346df4fa613a9c10d807f10e15800638452f0",
+      "source": "Verified project experiment evidence"
+    },
+    {
+      "path": "docs/figures/cnn/loss_curves.png",
+      "bytes": 214838,
+      "sha256": "2987508eccd663c92e6076cd9d74b2bdf3f2741096d8de3253ecda04905449d1",
+      "source": "MyDrive/datasets/tennis_dataset/cnn_run_01/loss_curves.png",
+      "drive_id": "1Sedr6Mx-pfXh4uVjQTziqZircYUFI5BP",
+      "drive_url": "https://drive.google.com/file/d/1Sedr6Mx-pfXh4uVjQTziqZircYUFI5BP/view?usp=drivesdk"
+    },
+    {
+      "path": "docs/figures/cnn/threshold_search.png",
+      "bytes": 121375,
+      "sha256": "e6c25077afcb96486b6815b9eb61e3df9f1ef620dd95b3039a8cac6ebb18aeef",
+      "source": "MyDrive/datasets/tennis_dataset/cnn_run_01/val_raw_epoch05/threshold_search.png",
+      "drive_id": "1GSUnfmyg2aEy1bpCS0FH_5LikEiFKJcS",
+      "drive_url": "https://drive.google.com/file/d/1GSUnfmyg2aEy1bpCS0FH_5LikEiFKJcS/view?usp=drivesdk"
+    },
+    {
+      "path": "docs/figures/comparison/raw_validation_history.png",
+      "bytes": 65063,
+      "sha256": "852a2d8782274ba70e2e8beb8318c666ba760484fa6ff10d6d71d92dc3cbd35d",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\figures\\raw_validation_history.png"
+    },
+    {
+      "path": "docs/figures/comparison/tracking_comparison.png",
+      "bytes": 63281,
+      "sha256": "eec0e1c3167cbf93f00da896bada3973ff5eae94872a1b0faaab739409c1dafd",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\figures\\tracking_comparison.png"
+    },
+    {
+      "path": "docs/figures/data/annotation_example.png",
+      "bytes": 1500204,
+      "sha256": "d44b4483e47ca1f67800f799af20fff682e5a5e94c7781c47c96bae8a9f60631",
+      "source": "D:\\IT4-K63\\Computer Vision\\BTL\\tennis-ball-tracking\\outputs\\annotation_preview\\ytb_001_r001\\000043.png"
+    },
+    {
+      "path": "docs/figures/data/augmentation_preview.jpg",
+      "bytes": 445889,
+      "sha256": "a4f7008aa5b8e0b712e6723dbdafb3c653877a0793176c4e19e8a5f277e58326",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase2_augmentation_preview.jpg"
+    },
+    {
+      "path": "docs/figures/data/heatmap_example.jpg",
+      "bytes": 44665,
+      "sha256": "f27f86407b61d0e83437960c8c4d240c63d75379813791bfed5171fbaf015265",
+      "source": "D:\\IT4-K63\\Computer Vision\\BTL\\tennis-ball-tracking\\outputs\\tracknet\\ytb_001_r001\\preview\\000097_heatmap.jpg"
+    },
+    {
+      "path": "docs/figures/data/yolo_label_example.png",
+      "bytes": 1490034,
+      "sha256": "ade1a4660cc74c4c9794547a4eb06d3cb551cc509fe23b260176b71b1eeacaa8",
+      "source": "D:\\IT4-K63\\Computer Vision\\BTL\\tennis-ball-tracking\\outputs\\yolo_preview\\ytb_001_r001\\000043.png"
+    },
+    {
+      "path": "docs/figures/examples/heatmap_demo.jpg",
+      "bytes": 208464,
+      "sha256": "70e5f402e6b1a9e660e3bcf76c9061386b81cdb7ea955cdcf91380b6802c81ec",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_live_backup\\previews\\cnn_test.jpg"
+    },
+    {
+      "path": "docs/figures/examples/yolo_test.jpg",
+      "bytes": 208697,
+      "sha256": "ace7c9a68c7b6ad41532bd34fc4f9d594e0258d074136dc9c16a70156208c6ee",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_live_backup\\previews\\yolo_test.jpg"
+    },
+    {
+      "path": "docs/figures/tracknet/loss_curves.png",
+      "bytes": 82786,
+      "sha256": "c0ad1e9b768ab2b7c4ba14fe2057cff360a899cae6849fa4441499c38781dde8",
+      "source": "MyDrive/datasets/tennis_dataset/tracknetv2_run_01/eval_cv2/loss_curves.png",
+      "drive_id": "1YyqPwVNzvZuBhMYPiyX6-XG8IGrDEYRl",
+      "drive_url": "https://drive.google.com/file/d/1YyqPwVNzvZuBhMYPiyX6-XG8IGrDEYRl/view?usp=drivesdk"
+    },
+    {
+      "path": "docs/figures/tracknet/test_examples.png",
+      "bytes": 1890713,
+      "sha256": "e5e150e0db60929def5891d68cdff7d3767123e2b54ca76bae100eb600f5cd05",
+      "source": "MyDrive/datasets/tennis_dataset/tracknetv2_run_01/eval_cv2/test_examples.png",
+      "drive_id": "1pT6aMJ_HI6_uwbJhMEegspHxLzbrEEBh",
+      "drive_url": "https://drive.google.com/file/d/1pT6aMJ_HI6_uwbJhMEegspHxLzbrEEBh/view?usp=drivesdk"
+    },
+    {
+      "path": "docs/figures/tracknet/test_metrics.png",
+      "bytes": 42956,
+      "sha256": "cc12c3d850983c91bd6decb403bbb45e5d5c0e5f1f95f234a77e60a0f6a230e5",
+      "source": "MyDrive/datasets/tennis_dataset/tracknetv2_run_01/eval_cv2/test_metrics.png",
+      "drive_id": "1ehQUUtk57AiMuh1vfBIaEqZL3-2V6cPU",
+      "drive_url": "https://drive.google.com/file/d/1ehQUUtk57AiMuh1vfBIaEqZL3-2V6cPU/view?usp=drivesdk"
+    },
+    {
+      "path": "docs/figures/tracknet/validation_f1.png",
+      "bytes": 54618,
+      "sha256": "d9b39ec29513d4e29c139a1c12ec75d46e445848b6f29a3fc0d9d9f28bdfb336",
+      "source": "MyDrive/datasets/tennis_dataset/tracknetv2_run_01/eval_cv2/validation_f1.png",
+      "drive_id": "1BTtMcw9Q-RvwP26Vt9W_IVRgsqUJkUF5",
+      "drive_url": "https://drive.google.com/file/d/1BTtMcw9Q-RvwP26Vt9W_IVRgsqUJkUF5/view?usp=drivesdk"
+    },
+    {
+      "path": "docs/figures/yolo/controlled_model_comparison.png",
+      "bytes": 79281,
+      "sha256": "f9e4f3312dff47df7b1cb130e8225bef8ec43e35182fd7215dd040c6f341c049",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\controlled_model_comparison.png"
+    },
+    {
+      "path": "docs/figures/yolo/refinement_learning_curve.png",
+      "bytes": 78493,
+      "sha256": "5b1ce5225f021d1ddbaa3506905116843dc2774308dadc628b533bf8a8d0ce17",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\refinement_learning_curve.png"
+    },
+    {
+      "path": "docs/figures/yolo/training_results.png",
+      "bytes": 280079,
+      "sha256": "e17548f7e8ade112dcf211667d0bd9fdc329cb78d448844a94e3183cf68c5c30",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\final_run_backup\\YOLO_final_run_state.zip!yolo_workspace/runs/refine_low_lr/results.png"
+    },
+    {
+      "path": "demo/videos/cnn_test.mp4",
+      "bytes": 5801579,
+      "sha256": "d12b95ace36cbe11b826daab65cdb291fd138470ef520552c3c4f2b9b25d47f1",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\previews\\cnn_test.mp4"
+    },
+    {
+      "path": "demo/videos/tracknet_test.mp4",
+      "bytes": 5827782,
+      "sha256": "77cd4e914789c3fe7f50eb0830ad2567c6f2918b9db127425cf69c2ade16d71c",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\previews\\tracknet_test.mp4"
+    },
+    {
+      "path": "demo/videos/yolo_baseline_demo.mp4",
+      "bytes": 1537768,
+      "sha256": "6406e9d4d3b4e5bdd10ee693d47d9b9b0fb6807a5f072a7e19c49161faae0d0e",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\TennisVisualizer_final\\end_to_end_demo.mp4"
+    },
+    {
+      "path": "demo/videos/yolo_test.mp4",
+      "bytes": 5879667,
+      "sha256": "7bec5fbc4c8595480fd8288aa3005f8e129bcf8f14060e9a69d5ed32037c18a7",
+      "source": "D:\\Codex\\2026-11-23\\b-n\\outputs\\phase3_delivery\\TennisCV_Phase3\\previews\\yolo_test.mp4"
+    }
+  ]
+}

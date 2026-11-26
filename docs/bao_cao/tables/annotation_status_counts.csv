@@ -1,0 +1,4 @@
+,fully_occluded,visible,uncertain,blurred_visible,out_of_frame
+test,318,2494,302,1522,368
+train,1032,17623,3062,501,782
+val,272,2486,498,1842,31

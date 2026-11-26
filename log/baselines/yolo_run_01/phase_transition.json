@@ -1,0 +1,9 @@
+{
+  "stage": "baseline_review_complete",
+  "timestamp": 1795511734.0711846,
+  "completed_epochs": 6,
+  "selected_epoch": 1,
+  "selected_f1": 0.7394424185389954,
+  "resumable_checkpoint": "/content/drive/MyDrive/datasets/tennis_dataset/yolo_run_01/weights/last.pt",
+  "reason": "Preserve validation best; refine transfer learning and build evaluated tracking output"
+}

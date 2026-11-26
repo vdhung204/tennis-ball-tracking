@@ -1,0 +1,14 @@
+{
+  "title": "T\u1ea1o cache RGB cho validation/test \u0111\u1ec3 so s\u00e1nh ba m\u00f4 h\u00ecnh",
+  "started": 1795586910.4474926,
+  "command": [
+    "python3",
+    "/content/phase2_tools/prepare_heatmap_cache.py",
+    "--splits",
+    "val",
+    "test"
+  ],
+  "stage": "complete",
+  "seconds": 472.1392819881439,
+  "log_path": "/content/drive/MyDrive/tennis_cv_experiments_v3/logs/fb5642e25dd440bb8e3ee0a92fdc85b9.log"
+}

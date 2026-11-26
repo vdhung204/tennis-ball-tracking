@@ -1,0 +1,10 @@
+{
+  "archive_entries_verified": 283,
+  "checkpoints_verified": {
+    "cnn": 3,
+    "tracknet": 3,
+    "yolo": 3
+  },
+  "selection_split": "val",
+  "missing_checkpoint_tags": []
+}

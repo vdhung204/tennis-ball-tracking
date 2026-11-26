@@ -1,0 +1,55 @@
+{
+  "source": "phase3_delivery/TennisCV_Phase3/models/tracknet_selected.pt",
+  "sha256": "a0f665bc727146595ea47fe4c931655ae9a0a36e65cb4418460f017e2457d35f",
+  "metadata": {
+    "epoch": 4,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.002609631946862741,
+        "val_loss": 0.00016845463914539298,
+        "minutes": 74.23305570378334
+      },
+      {
+        "epoch": 2,
+        "train_loss": 7.926801338133215e-05,
+        "val_loss": 0.00014587145155531796,
+        "minutes": 71.74302429483333
+      },
+      {
+        "epoch": 3,
+        "train_loss": 5.5932880629726516e-05,
+        "val_loss": 0.0001117912600417243,
+        "minutes": 71.51038453193333
+      },
+      {
+        "epoch": 4,
+        "train_loss": 4.4362515970691594e-05,
+        "val_loss": 9.932734321123986e-05,
+        "minutes": 71.70091352401667
+      }
+    ],
+    "config": {
+      "model_name": "TrackNetV2",
+      "conv_layers": 18,
+      "block_order": "Conv-ReLU-BN",
+      "initialization": "PyTorch defaults",
+      "input_width": 512,
+      "input_height": 288,
+      "sequence_length": 3,
+      "heatmap_radius": 2.5,
+      "batch_size": 4,
+      "loss": "binary focal loss, gamma=2, mean reduction",
+      "optimizer": "Adadelta",
+      "learning_rate": 1.0,
+      "rho": 0.95,
+      "eps": 1e-07,
+      "mixed_precision": true,
+      "train_sequences": 18400,
+      "val_sequences": 4319,
+      "seed": 42
+    },
+    "best_epoch": 4,
+    "best_val_loss": 9.932734321123986e-05
+  }
+}

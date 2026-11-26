@@ -1,0 +1,13 @@
+{
+  "title": "Xu\u1ea5t b\u1ea3ng so s\u00e1nh v\u00e0 video c\u1ee7a ba m\u00f4 h\u00ecnh",
+  "started": 1795591307.0408928,
+  "command": [
+    "python3",
+    "/content/phase2_tools/phase3_evaluation.py",
+    "--stage",
+    "report"
+  ],
+  "stage": "complete",
+  "seconds": 136.69814443588257,
+  "log_path": "/content/drive/MyDrive/tennis_cv_experiments_v3/logs/25f51fee82c3462bafe85b23355cbf71.log"
+}

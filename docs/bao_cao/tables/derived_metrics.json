@@ -1,0 +1,27 @@
+{
+  "cnn_val_increase_e5_e8_pct": 41.36471206323211,
+  "cnn_train_decrease_e5_e8_pct": 25.692070063860008,
+  "cnn_e5_e8_val_f1_drop_pp": 3.911939920099239,
+  "blurred_positive_pct": {
+    "train": 2.764290443610682,
+    "val": 42.56007393715342,
+    "test": 37.89840637450199
+  },
+  "correlations": [
+    {
+      "model": "CNN weighted BCE",
+      "n": 8,
+      "pearson_r": 0.8648312734091822
+    },
+    {
+      "model": "TrackNetV2 focal",
+      "n": 5,
+      "pearson_r": 0.7893542527376272
+    },
+    {
+      "model": "YOLO classification",
+      "n": 6,
+      "pearson_r": -0.6465222903542359
+    }
+  ]
+}

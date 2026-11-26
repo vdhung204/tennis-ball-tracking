@@ -1,0 +1,43 @@
+{
+  "split": "val",
+  "raw": {
+    "threshold": 0.9886682629585266,
+    "tolerance_px": 5.0,
+    "tp": 3768,
+    "fp": 355,
+    "fn": 537,
+    "tn": 207,
+    "precision": 0.9138976473441669,
+    "recall": 0.8752613240418119,
+    "f1": 0.8941623160892264,
+    "frames": 4602
+  },
+  "tracked": {
+    "threshold": 0.9886682629585266,
+    "tolerance_px": 5.0,
+    "tp": 3768,
+    "fp": 355,
+    "fn": 537,
+    "tn": 207,
+    "precision": 0.9138976473441669,
+    "recall": 0.8752613240418119,
+    "f1": 0.8941623160892264,
+    "frames": 4602
+  },
+  "tracked_measured_only": {
+    "threshold": 0.0,
+    "tolerance_px": 5.0,
+    "tp": 3768,
+    "fp": 355,
+    "fn": 537,
+    "tn": 207,
+    "precision": 0.9138976473441669,
+    "recall": 0.8752613240418119,
+    "f1": 0.8941623160892264,
+    "frames": 4602
+  },
+  "interpolated_frames": 0,
+  "method": "raw",
+  "parameters": null,
+  "max_gap": 0
+}

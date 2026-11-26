@@ -1,0 +1,16 @@
+{
+  "title": "YOLO: fine-tune 3 epoch v\u1edbi motion blur nh\u1eb9 v\u00e0 scale augmentation",
+  "started": 1795581958.4995117,
+  "command": [
+    "python3",
+    "/content/phase2_tools/train_yolo_phase2.py",
+    "--epochs",
+    "3",
+    "--batch",
+    "16",
+    "--resume"
+  ],
+  "stage": "complete",
+  "seconds": 4951.92467045784,
+  "log_path": "/content/drive/MyDrive/tennis_cv_experiments_v3/logs/9f5b4f2370e74c72bb29d49fbbd3ffc9.log"
+}

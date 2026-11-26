@@ -1,0 +1,20 @@
+{
+  "fully_occluded": {
+    "false_alarm": 105,
+    "correct_absence": 201
+  },
+  "visible": {
+    "correct": 1901,
+    "missing": 287,
+    "wrong_location": 293
+  },
+  "blurred_visible": {
+    "correct": 1180,
+    "missing": 266,
+    "wrong_location": 72
+  },
+  "out_of_frame": {
+    "correct_absence": 270,
+    "false_alarm": 98
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "title": "Xuất bảng so sánh và video của ba mô hình",
+  "command": [
+    "python3",
+    "/content/phase2_tools/phase3_evaluation.py",
+    "--stage",
+    "report"
+  ],
+  "artifacts": [
+    {
+      "kind": "csv",
+      "path": "/content/phase3_evaluation/comparison.csv"
+    },
+    {
+      "kind": "image",
+      "path": "/content/phase3_evaluation/previews/cnn_test.jpg"
+    },
+    {
+      "kind": "image",
+      "path": "/content/phase3_evaluation/previews/tracknet_test.jpg"
+    },
+    {
+      "kind": "image",
+      "path": "/content/phase3_evaluation/previews/yolo_test.jpg"
+    }
+  ],
+  "cwd": "/content/phase2_tools"
+}

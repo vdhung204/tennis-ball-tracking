@@ -1,0 +1,5 @@
+﻿video,rallies,frames,xml_images,visible,blurred_visible,uncertain,fully_occluded,out_of_frame,unreviewed,invalid_tags,error_frames,error_rallies,usable_triplets_before_label_fixes
+video_001,19,5004,5004,2490,1522,301,321,368,2,0,6,3,4414
+video_002,49,12399,12399,9519,190,2186,317,123,61,3,68,13,9310
+video_005,38,10129,10129,4840,3722,1079,424,63,0,1,1,1,8437
+video_008,51,10601,10602,8089,307,784,715,663,41,3,52,23,9031

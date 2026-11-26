@@ -1,0 +1,3569 @@
+{
+  "status": "planned",
+  "files": 37,
+  "changed_image_entries": 124,
+  "changes": [
+    {
+      "rally": "ytb_002_r001",
+      "frame": "000029.png",
+      "kind": "multiple_boxes",
+      "review_id": 0,
+      "action": "deduplicate_boxes",
+      "reason": "Duplicate boxes have identical coordinates; retain the first box.",
+      "xml_path": "data/train/video_002/annotations/ytb_002_r001/annotations.xml",
+      "before": {
+        "id": 29,
+        "status": "visible",
+        "tags": [],
+        "boxes": [
+          [
+            1411.79,
+            311.4,
+            1425.89,
+            323.42
+          ],
+          [
+            1411.79,
+            311.4,
+            1425.89,
+            323.42
+          ]
+        ]
+      },
+      "after": {
+        "id": 29,
+        "status": "visible",
+        "tags": [],
+        "boxes": [
+          [
+            1411.79,
+            311.4,
+            1425.89,
+            323.42
+          ]
+        ]
+      }
+    },
+    {
+      "rally": "ytb_002_r001",
+      "frame": "000078.png",
+      "kind": "multiple_boxes",
+      "review_id": 1,
+      "action": "deduplicate_boxes",
+      "reason": "Duplicate boxes have identical coordinates; retain the first box.",
+      "xml_path": "data/train/video_002/annotations/ytb_002_r001/annotations.xml",
+      "before": {
+        "id": 78,
+        "status": "visible",
+        "tags": [],
+        "boxes": [
+          [
+            768.97,
+            455.88,
+            773.49,
+            460.92
+          ],
+          [
+            768.97,
+            455.88,
+            773.49,
+            460.92
+          ]
+        ]
+      },
+      "after": {
+        "id": 78,
+        "status": "visible",
+        "tags": [],
+        "boxes": [
+          [
+            768.97,
+            455.88,
+            773.49,
+            460.92
+          ]
+        ]
+      }
+    },
+    {
+      "rally": "ytb_002_r003",
+      "frame": "000041.png",
+      "kind": "multiple_boxes",
+      "review_id": 2,
+      "action": "deduplicate_boxes",
+      "reason": "Duplicate boxes have identical coordinates; retain the first box.",
+      "xml_path": "data/train/video_002/annotations/ytb_002_r003/annotations.xml",
+      "before": {
+        "id": 41,
+        "status": "visible",
+        "tags": [],
+        "boxes": [
+          [
+            1427.52,
+            383.31,
+            1439.73,
+            397.74
+          ],
+          [
+            1427.52,
+            383.31,
+            1439.73,
+            397.74
+          ]
+        ]
+      },
+      "after": {
+        "id": 41,
+        "status": "visible",
+        "tags": [],
+        "boxes": [
+          [
+            1427.52,
+            383.31,
+            1439.73,
+            397.74
+          ]
+        ]
+      }
+    },
+    {
+      "rally": "ytb_002_r004",
+      "frame": "000213.png",
+      "kind": "unreviewed",
+      "review_id": 3,
+      "action": "set_status",
+      "status": "blurred_visible",
+      "new_box": [
+        1012,
+        540,
+        1021,
+        553
+      ],
+      "reason": "Ball visible in reviewed source crop; box measured on source pixels.",
+      "xml_path": "data/train/video_002/annotations/ytb_002_r004/annotations.xml",
+      "before": {
+        "id": 213,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 213,
+        "status": "blurred_visible",
+        "tags": [
+          "blurred_visible"
+        ],
+        "boxes": [
+          [
+            1012.0,
+            540.0,
+            1021.0,
+            553.0
+          ]
+        ]
+      }
+    },
+    {
+      "rally": "ytb_002_r005",
+      "frame": "000002.png",
+      "kind": "invalid_tags",
+      "review_id": 4,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Conflicting states and no reliable visible location; retain conservative uncertain tag.",
+      "xml_path": "data/train/video_002/annotations/ytb_002_r005/annotations.xml",
+      "before": {
+        "id": 2,
+        "status": "fully_occluded",
+        "tags": [
+          "fully_occluded",
+          "uncertain"
+        ],
+        "boxes": []
+      },
+      "after": {
+        "id": 2,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_002_r005",
+      "frame": "000003.png",
+      "kind": "invalid_tags",
+      "review_id": 5,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Conflicting states and no reliable visible location; retain conservative uncertain tag.",
+      "xml_path": "data/train/video_002/annotations/ytb_002_r005/annotations.xml",
+      "before": {
+        "id": 3,
+        "status": "fully_occluded",
+        "tags": [
+          "fully_occluded",
+          "uncertain"
+        ],
+        "boxes": []
+      },
+      "after": {
+        "id": 3,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_002_r005",
+      "frame": "000009.png",
+      "kind": "multiple_boxes",
+      "review_id": 6,
+      "action": "deduplicate_boxes",
+      "reason": "Duplicate boxes have identical coordinates; retain the first box.",
+      "xml_path": "data/train/video_002/annotations/ytb_002_r005/annotations.xml",
+      "before": {
+        "id": 9,
+        "status": "visible",
+        "tags": [],
+        "boxes": [
+          [
+            1125.23,
+            775.44,
+            1134.86,
+            786.68
+          ],
+          [
+            1125.23,
+            775.44,
+            1134.86,
+            786.68
+          ]
+        ]
+      },
+      "after": {
+        "id": 9,
+        "status": "visible",
+        "tags": [],
+        "boxes": [
+          [
+            1125.23,
+            775.44,
+            1134.86,
+            786.68
+          ]
+        ]
+      }
+    },
+    {
+      "rally": "ytb_002_r007",
+      "frame": "000086.png",
+      "kind": "unreviewed",
+      "review_id": 7,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_002/annotations/ytb_002_r007/annotations.xml",
+      "before": {
+        "id": 86,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 86,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_002_r007",
+      "frame": "000087.png",
+      "kind": "unreviewed",
+      "review_id": 8,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_002/annotations/ytb_002_r007/annotations.xml",
+      "before": {
+        "id": 87,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 87,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_002_r007",
+      "frame": "000091.png",
+      "kind": "unreviewed",
+      "review_id": 9,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_002/annotations/ytb_002_r007/annotations.xml",
+      "before": {
+        "id": 91,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 91,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_002_r007",
+      "frame": "000141.png",
+      "kind": "unreviewed",
+      "review_id": 10,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_002/annotations/ytb_002_r007/annotations.xml",
+      "before": {
+        "id": 141,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 141,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_002_r007",
+      "frame": "000142.png",
+      "kind": "unreviewed",
+      "review_id": 11,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_002/annotations/ytb_002_r007/annotations.xml",
+      "before": {
+        "id": 142,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 142,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_002_r007",
+      "frame": "000143.png",
+      "kind": "unreviewed",
+      "review_id": 12,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_002/annotations/ytb_002_r007/annotations.xml",
+      "before": {
+        "id": 143,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 143,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_002_r007",
+      "frame": "000144.png",
+      "kind": "unreviewed",
+      "review_id": 13,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_002/annotations/ytb_002_r007/annotations.xml",
+      "before": {
+        "id": 144,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 144,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_002_r007",
+      "frame": "000150.png",
+      "kind": "unreviewed",
+      "review_id": 14,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_002/annotations/ytb_002_r007/annotations.xml",
+      "before": {
+        "id": 150,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 150,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_002_r007",
+      "frame": "000151.png",
+      "kind": "unreviewed",
+      "review_id": 15,
+      "action": "set_status",
+      "status": "visible",
+      "new_box": [
+        990,
+        606,
+        998,
+        616
+      ],
+      "reason": "Ball visible in reviewed source crop; box measured on source pixels.",
+      "xml_path": "data/train/video_002/annotations/ytb_002_r007/annotations.xml",
+      "before": {
+        "id": 151,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 151,
+        "status": "visible",
+        "tags": [],
+        "boxes": [
+          [
+            990.0,
+            606.0,
+            998.0,
+            616.0
+          ]
+        ]
+      }
+    },
+    {
+      "rally": "ytb_002_r007",
+      "frame": "000168.png",
+      "kind": "unreviewed",
+      "review_id": 16,
+      "action": "set_status",
+      "status": "blurred_visible",
+      "new_box": [
+        1050,
+        631,
+        1059,
+        642
+      ],
+      "reason": "Ball visible in reviewed source crop; box measured on source pixels.",
+      "xml_path": "data/train/video_002/annotations/ytb_002_r007/annotations.xml",
+      "before": {
+        "id": 168,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 168,
+        "status": "blurred_visible",
+        "tags": [
+          "blurred_visible"
+        ],
+        "boxes": [
+          [
+            1050.0,
+            631.0,
+            1059.0,
+            642.0
+          ]
+        ]
+      }
+    },
+    {
+      "rally": "ytb_002_r007",
+      "frame": "000172.png",
+      "kind": "unreviewed",
+      "review_id": 17,
+      "action": "set_status",
+      "status": "visible",
+      "new_box": [
+        1074,
+        543,
+        1082,
+        552
+      ],
+      "reason": "Ball visible in reviewed source crop; box measured on source pixels.",
+      "xml_path": "data/train/video_002/annotations/ytb_002_r007/annotations.xml",
+      "before": {
+        "id": 172,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 172,
+        "status": "visible",
+        "tags": [],
+        "boxes": [
+          [
+            1074.0,
+            543.0,
+            1082.0,
+            552.0
+          ]
+        ]
+      }
+    },
+    {
+      "rally": "ytb_002_r007",
+      "frame": "000194.png",
+      "kind": "unreviewed",
+      "review_id": 18,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_002/annotations/ytb_002_r007/annotations.xml",
+      "before": {
+        "id": 194,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 194,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_002_r007",
+      "frame": "000195.png",
+      "kind": "unreviewed",
+      "review_id": 19,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_002/annotations/ytb_002_r007/annotations.xml",
+      "before": {
+        "id": 195,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 195,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_002_r007",
+      "frame": "000196.png",
+      "kind": "unreviewed",
+      "review_id": 20,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_002/annotations/ytb_002_r007/annotations.xml",
+      "before": {
+        "id": 196,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 196,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_002_r007",
+      "frame": "000291.png",
+      "kind": "unreviewed",
+      "review_id": 21,
+      "action": "set_status",
+      "status": "blurred_visible",
+      "new_box": [
+        961,
+        603,
+        970,
+        615
+      ],
+      "reason": "Ball visible in reviewed source crop; box measured on source pixels.",
+      "xml_path": "data/train/video_002/annotations/ytb_002_r007/annotations.xml",
+      "before": {
+        "id": 291,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 291,
+        "status": "blurred_visible",
+        "tags": [
+          "blurred_visible"
+        ],
+        "boxes": [
+          [
+            961.0,
+            603.0,
+            970.0,
+            615.0
+          ]
+        ]
+      }
+    },
+    {
+      "rally": "ytb_002_r007",
+      "frame": "000292.png",
+      "kind": "unreviewed",
+      "review_id": 22,
+      "action": "set_status",
+      "status": "visible",
+      "new_box": [
+        953,
+        589,
+        963,
+        599
+      ],
+      "reason": "Ball visible in reviewed source crop; box measured on source pixels.",
+      "xml_path": "data/train/video_002/annotations/ytb_002_r007/annotations.xml",
+      "before": {
+        "id": 292,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 292,
+        "status": "visible",
+        "tags": [],
+        "boxes": [
+          [
+            953.0,
+            589.0,
+            963.0,
+            599.0
+          ]
+        ]
+      }
+    },
+    {
+      "rally": "ytb_002_r007",
+      "frame": "000298.png",
+      "kind": "unreviewed",
+      "review_id": 23,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_002/annotations/ytb_002_r007/annotations.xml",
+      "before": {
+        "id": 298,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 298,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_002_r007",
+      "frame": "000299.png",
+      "kind": "unreviewed",
+      "review_id": 24,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_002/annotations/ytb_002_r007/annotations.xml",
+      "before": {
+        "id": 299,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 299,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_002_r007",
+      "frame": "000300.png",
+      "kind": "unreviewed",
+      "review_id": 25,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_002/annotations/ytb_002_r007/annotations.xml",
+      "before": {
+        "id": 300,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 300,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_002_r007",
+      "frame": "000301.png",
+      "kind": "unreviewed",
+      "review_id": 26,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_002/annotations/ytb_002_r007/annotations.xml",
+      "before": {
+        "id": 301,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 301,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_002_r007",
+      "frame": "000302.png",
+      "kind": "unreviewed",
+      "review_id": 27,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_002/annotations/ytb_002_r007/annotations.xml",
+      "before": {
+        "id": 302,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 302,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_002_r007",
+      "frame": "000303.png",
+      "kind": "unreviewed",
+      "review_id": 28,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_002/annotations/ytb_002_r007/annotations.xml",
+      "before": {
+        "id": 303,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 303,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_002_r007",
+      "frame": "000304.png",
+      "kind": "unreviewed",
+      "review_id": 29,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_002/annotations/ytb_002_r007/annotations.xml",
+      "before": {
+        "id": 304,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 304,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_002_r007",
+      "frame": "000305.png",
+      "kind": "unreviewed",
+      "review_id": 30,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_002/annotations/ytb_002_r007/annotations.xml",
+      "before": {
+        "id": 305,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 305,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_002_r007",
+      "frame": "000306.png",
+      "kind": "unreviewed",
+      "review_id": 31,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_002/annotations/ytb_002_r007/annotations.xml",
+      "before": {
+        "id": 306,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 306,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_002_r007",
+      "frame": "000307.png",
+      "kind": "unreviewed",
+      "review_id": 32,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_002/annotations/ytb_002_r007/annotations.xml",
+      "before": {
+        "id": 307,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 307,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_002_r007",
+      "frame": "000308.png",
+      "kind": "unreviewed",
+      "review_id": 33,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_002/annotations/ytb_002_r007/annotations.xml",
+      "before": {
+        "id": 308,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 308,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_002_r007",
+      "frame": "000309.png",
+      "kind": "unreviewed",
+      "review_id": 34,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_002/annotations/ytb_002_r007/annotations.xml",
+      "before": {
+        "id": 309,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 309,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_002_r007",
+      "frame": "000310.png",
+      "kind": "unreviewed",
+      "review_id": 35,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_002/annotations/ytb_002_r007/annotations.xml",
+      "before": {
+        "id": 310,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 310,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_002_r007",
+      "frame": "000311.png",
+      "kind": "unreviewed",
+      "review_id": 36,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_002/annotations/ytb_002_r007/annotations.xml",
+      "before": {
+        "id": 311,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 311,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_002_r007",
+      "frame": "000312.png",
+      "kind": "unreviewed",
+      "review_id": 37,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_002/annotations/ytb_002_r007/annotations.xml",
+      "before": {
+        "id": 312,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 312,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_002_r007",
+      "frame": "000313.png",
+      "kind": "unreviewed",
+      "review_id": 38,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_002/annotations/ytb_002_r007/annotations.xml",
+      "before": {
+        "id": 313,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 313,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_002_r007",
+      "frame": "000314.png",
+      "kind": "unreviewed",
+      "review_id": 39,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_002/annotations/ytb_002_r007/annotations.xml",
+      "before": {
+        "id": 314,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 314,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_002_r007",
+      "frame": "000315.png",
+      "kind": "unreviewed",
+      "review_id": 40,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_002/annotations/ytb_002_r007/annotations.xml",
+      "before": {
+        "id": 315,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 315,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_002_r007",
+      "frame": "000316.png",
+      "kind": "unreviewed",
+      "review_id": 41,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_002/annotations/ytb_002_r007/annotations.xml",
+      "before": {
+        "id": 316,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 316,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_002_r007",
+      "frame": "000317.png",
+      "kind": "unreviewed",
+      "review_id": 42,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_002/annotations/ytb_002_r007/annotations.xml",
+      "before": {
+        "id": 317,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 317,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_002_r007",
+      "frame": "000318.png",
+      "kind": "unreviewed",
+      "review_id": 43,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_002/annotations/ytb_002_r007/annotations.xml",
+      "before": {
+        "id": 318,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 318,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_002_r007",
+      "frame": "000328.png",
+      "kind": "unreviewed",
+      "review_id": 44,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_002/annotations/ytb_002_r007/annotations.xml",
+      "before": {
+        "id": 328,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 328,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_002_r007",
+      "frame": "000329.png",
+      "kind": "unreviewed",
+      "review_id": 45,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_002/annotations/ytb_002_r007/annotations.xml",
+      "before": {
+        "id": 329,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 329,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_002_r007",
+      "frame": "000330.png",
+      "kind": "unreviewed",
+      "review_id": 46,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_002/annotations/ytb_002_r007/annotations.xml",
+      "before": {
+        "id": 330,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 330,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_002_r007",
+      "frame": "000331.png",
+      "kind": "unreviewed",
+      "review_id": 47,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_002/annotations/ytb_002_r007/annotations.xml",
+      "before": {
+        "id": 331,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 331,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_002_r007",
+      "frame": "000332.png",
+      "kind": "unreviewed",
+      "review_id": 48,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_002/annotations/ytb_002_r007/annotations.xml",
+      "before": {
+        "id": 332,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 332,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_002_r007",
+      "frame": "000333.png",
+      "kind": "unreviewed",
+      "review_id": 49,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_002/annotations/ytb_002_r007/annotations.xml",
+      "before": {
+        "id": 333,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 333,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_002_r007",
+      "frame": "000334.png",
+      "kind": "unreviewed",
+      "review_id": 50,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_002/annotations/ytb_002_r007/annotations.xml",
+      "before": {
+        "id": 334,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 334,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_002_r007",
+      "frame": "000346.png",
+      "kind": "unreviewed",
+      "review_id": 51,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_002/annotations/ytb_002_r007/annotations.xml",
+      "before": {
+        "id": 346,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 346,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_002_r007",
+      "frame": "000347.png",
+      "kind": "unreviewed",
+      "review_id": 52,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_002/annotations/ytb_002_r007/annotations.xml",
+      "before": {
+        "id": 347,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 347,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_002_r007",
+      "frame": "000348.png",
+      "kind": "unreviewed",
+      "review_id": 53,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_002/annotations/ytb_002_r007/annotations.xml",
+      "before": {
+        "id": 348,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 348,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_002_r007",
+      "frame": "000349.png",
+      "kind": "unreviewed",
+      "review_id": 54,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_002/annotations/ytb_002_r007/annotations.xml",
+      "before": {
+        "id": 349,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 349,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_002_r007",
+      "frame": "000350.png",
+      "kind": "unreviewed",
+      "review_id": 55,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_002/annotations/ytb_002_r007/annotations.xml",
+      "before": {
+        "id": 350,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 350,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_002_r007",
+      "frame": "000351.png",
+      "kind": "unreviewed",
+      "review_id": 56,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_002/annotations/ytb_002_r007/annotations.xml",
+      "before": {
+        "id": 351,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 351,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_002_r007",
+      "frame": "000352.png",
+      "kind": "unreviewed",
+      "review_id": 57,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_002/annotations/ytb_002_r007/annotations.xml",
+      "before": {
+        "id": 352,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 352,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_002_r007",
+      "frame": "000353.png",
+      "kind": "unreviewed",
+      "review_id": 58,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_002/annotations/ytb_002_r007/annotations.xml",
+      "before": {
+        "id": 353,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 353,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_002_r009",
+      "frame": "000312.png",
+      "kind": "unreviewed",
+      "review_id": 59,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_002/annotations/ytb_002_r009/annotations.xml",
+      "before": {
+        "id": 312,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 312,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_002_r022",
+      "frame": "000248.png",
+      "kind": "unreviewed",
+      "review_id": 60,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_002/annotations/ytb_002_r022/annotations.xml",
+      "before": {
+        "id": 248,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 248,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_002_r022",
+      "frame": "000249.png",
+      "kind": "unreviewed",
+      "review_id": 61,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_002/annotations/ytb_002_r022/annotations.xml",
+      "before": {
+        "id": 249,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 249,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_002_r035",
+      "frame": "000073.png",
+      "kind": "unreviewed",
+      "review_id": 62,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_002/annotations/ytb_002_r035/annotations.xml",
+      "before": {
+        "id": 73,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 73,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_002_r037",
+      "frame": "000288.png",
+      "kind": "unreviewed",
+      "review_id": 63,
+      "action": "set_status",
+      "status": "visible",
+      "new_box": [
+        972,
+        508,
+        978,
+        514
+      ],
+      "reason": "Ball visible in reviewed source crop; box measured on source pixels.",
+      "xml_path": "data/train/video_002/annotations/ytb_002_r037/annotations.xml",
+      "before": {
+        "id": 288,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 288,
+        "status": "visible",
+        "tags": [],
+        "boxes": [
+          [
+            972.0,
+            508.0,
+            978.0,
+            514.0
+          ]
+        ]
+      }
+    },
+    {
+      "rally": "ytb_002_r038",
+      "frame": "000067.png",
+      "kind": "unreviewed",
+      "review_id": 64,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_002/annotations/ytb_002_r038/annotations.xml",
+      "before": {
+        "id": 67,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 67,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_002_r040",
+      "frame": "000158.png",
+      "kind": "invalid_tags",
+      "review_id": 65,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Conflicting states and no reliable visible location; retain conservative uncertain tag.",
+      "xml_path": "data/train/video_002/annotations/ytb_002_r040/annotations.xml",
+      "before": {
+        "id": 158,
+        "status": "fully_occluded",
+        "tags": [
+          "fully_occluded",
+          "uncertain"
+        ],
+        "boxes": []
+      },
+      "after": {
+        "id": 158,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_002_r043",
+      "frame": "000218.png",
+      "kind": "unreviewed",
+      "review_id": 66,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_002/annotations/ytb_002_r043/annotations.xml",
+      "before": {
+        "id": 218,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 218,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_002_r048",
+      "frame": "000047.png",
+      "kind": "unreviewed",
+      "review_id": 67,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_002/annotations/ytb_002_r048/annotations.xml",
+      "before": {
+        "id": 47,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 47,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_008_r001",
+      "frame": "000000.jpg",
+      "kind": "missing_image",
+      "review_id": 69,
+      "action": "remove_missing_image_entry",
+      "reason": "Source image absent; ZIP contains XML only; no original video in workspace. Preserve all remaining frame IDs.",
+      "xml_path": "data/train/video_008/annotations/ytb_008_r001/annotations.xml",
+      "before": {
+        "id": 0,
+        "status": "out_of_frame",
+        "tags": [
+          "out_of_frame"
+        ],
+        "boxes": []
+      },
+      "after": null
+    },
+    {
+      "rally": "ytb_008_r001",
+      "frame": "000119.jpg",
+      "kind": "unreviewed",
+      "review_id": 70,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_008/annotations/ytb_008_r001/annotations.xml",
+      "before": {
+        "id": 119,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 119,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_008_r002",
+      "frame": "000094.jpg",
+      "kind": "unreviewed",
+      "review_id": 71,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_008/annotations/ytb_008_r002/annotations.xml",
+      "before": {
+        "id": 94,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 94,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_008_r002",
+      "frame": "000219.jpg",
+      "kind": "unreviewed",
+      "review_id": 72,
+      "action": "set_status",
+      "status": "visible",
+      "new_box": [
+        0,
+        595,
+        13,
+        616
+      ],
+      "reason": "Ball visible in reviewed source crop; box measured on source pixels.",
+      "xml_path": "data/train/video_008/annotations/ytb_008_r002/annotations.xml",
+      "before": {
+        "id": 219,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 219,
+        "status": "visible",
+        "tags": [],
+        "boxes": [
+          [
+            0.0,
+            595.0,
+            13.0,
+            616.0
+          ]
+        ]
+      }
+    },
+    {
+      "rally": "ytb_008_r002",
+      "frame": "000220.jpg",
+      "kind": "unreviewed",
+      "review_id": 73,
+      "action": "set_status",
+      "status": "out_of_frame",
+      "reason": "Reviewed image border and adjacent ball trajectory confirm ball has left the image.",
+      "xml_path": "data/train/video_008/annotations/ytb_008_r002/annotations.xml",
+      "before": {
+        "id": 220,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 220,
+        "status": "out_of_frame",
+        "tags": [
+          "out_of_frame"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_008_r002",
+      "frame": "000221.jpg",
+      "kind": "unreviewed",
+      "review_id": 74,
+      "action": "set_status",
+      "status": "out_of_frame",
+      "reason": "Reviewed image border and adjacent ball trajectory confirm ball has left the image.",
+      "xml_path": "data/train/video_008/annotations/ytb_008_r002/annotations.xml",
+      "before": {
+        "id": 221,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 221,
+        "status": "out_of_frame",
+        "tags": [
+          "out_of_frame"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_008_r002",
+      "frame": "000222.jpg",
+      "kind": "unreviewed",
+      "review_id": 75,
+      "action": "set_status",
+      "status": "out_of_frame",
+      "reason": "Reviewed image border and adjacent ball trajectory confirm ball has left the image.",
+      "xml_path": "data/train/video_008/annotations/ytb_008_r002/annotations.xml",
+      "before": {
+        "id": 222,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 222,
+        "status": "out_of_frame",
+        "tags": [
+          "out_of_frame"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_008_r002",
+      "frame": "000223.jpg",
+      "kind": "unreviewed",
+      "review_id": 76,
+      "action": "set_status",
+      "status": "out_of_frame",
+      "reason": "Reviewed image border and adjacent ball trajectory confirm ball has left the image.",
+      "xml_path": "data/train/video_008/annotations/ytb_008_r002/annotations.xml",
+      "before": {
+        "id": 223,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 223,
+        "status": "out_of_frame",
+        "tags": [
+          "out_of_frame"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_008_r002",
+      "frame": "000224.jpg",
+      "kind": "unreviewed",
+      "review_id": 77,
+      "action": "set_status",
+      "status": "out_of_frame",
+      "reason": "Reviewed image border and adjacent ball trajectory confirm ball has left the image.",
+      "xml_path": "data/train/video_008/annotations/ytb_008_r002/annotations.xml",
+      "before": {
+        "id": 224,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 224,
+        "status": "out_of_frame",
+        "tags": [
+          "out_of_frame"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_008_r003",
+      "frame": "000071.jpg",
+      "kind": "status_box_conflict",
+      "review_id": 78,
+      "action": "set_status",
+      "status": "visible",
+      "reason": "Ball clearly visible inside existing box; remove incorrect out_of_frame tag.",
+      "xml_path": "data/train/video_008/annotations/ytb_008_r003/annotations.xml",
+      "before": {
+        "id": 71,
+        "status": "out_of_frame",
+        "tags": [
+          "out_of_frame"
+        ],
+        "boxes": [
+          [
+            662.47,
+            15.39,
+            683.19,
+            42.12
+          ]
+        ]
+      },
+      "after": {
+        "id": 71,
+        "status": "visible",
+        "tags": [],
+        "boxes": [
+          [
+            662.47,
+            15.39,
+            683.19,
+            42.12
+          ]
+        ]
+      }
+    },
+    {
+      "rally": "ytb_008_r003",
+      "frame": "000091.jpg",
+      "kind": "status_box_conflict",
+      "review_id": 79,
+      "action": "set_status",
+      "status": "visible",
+      "reason": "Ball clearly visible inside existing box; remove incorrect out_of_frame tag.",
+      "xml_path": "data/train/video_008/annotations/ytb_008_r003/annotations.xml",
+      "before": {
+        "id": 91,
+        "status": "out_of_frame",
+        "tags": [
+          "out_of_frame"
+        ],
+        "boxes": [
+          [
+            567.28,
+            16.29,
+            590.55,
+            45.82
+          ]
+        ]
+      },
+      "after": {
+        "id": 91,
+        "status": "visible",
+        "tags": [],
+        "boxes": [
+          [
+            567.28,
+            16.29,
+            590.55,
+            45.82
+          ]
+        ]
+      }
+    },
+    {
+      "rally": "ytb_008_r003",
+      "frame": "000072.jpg",
+      "kind": "additional_visible_edge",
+      "action": "set_status",
+      "status": "visible",
+      "new_box": [
+        656,
+        0,
+        678,
+        13
+      ],
+      "reason": "Visible ball cap at top boundary in adjacent-frame review; clipped box measured on source pixels.",
+      "xml_path": "data/train/video_008/annotations/ytb_008_r003/annotations.xml",
+      "before": {
+        "id": 72,
+        "status": "out_of_frame",
+        "tags": [
+          "out_of_frame"
+        ],
+        "boxes": []
+      },
+      "after": {
+        "id": 72,
+        "status": "visible",
+        "tags": [],
+        "boxes": [
+          [
+            656.0,
+            0.0,
+            678.0,
+            13.0
+          ]
+        ]
+      }
+    },
+    {
+      "rally": "ytb_008_r003",
+      "frame": "000090.jpg",
+      "kind": "additional_visible_edge",
+      "action": "set_status",
+      "status": "visible",
+      "new_box": [
+        570,
+        0,
+        592,
+        17
+      ],
+      "reason": "Visible ball cap at top boundary in adjacent-frame review; clipped box measured on source pixels.",
+      "xml_path": "data/train/video_008/annotations/ytb_008_r003/annotations.xml",
+      "before": {
+        "id": 90,
+        "status": "out_of_frame",
+        "tags": [
+          "out_of_frame"
+        ],
+        "boxes": []
+      },
+      "after": {
+        "id": 90,
+        "status": "visible",
+        "tags": [],
+        "boxes": [
+          [
+            570.0,
+            0.0,
+            592.0,
+            17.0
+          ]
+        ]
+      }
+    },
+    {
+      "rally": "ytb_008_r004",
+      "frame": "000088.jpg",
+      "kind": "unreviewed",
+      "review_id": 80,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_008/annotations/ytb_008_r004/annotations.xml",
+      "before": {
+        "id": 88,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 88,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_008_r004",
+      "frame": "000095.jpg",
+      "kind": "unreviewed",
+      "review_id": 81,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_008/annotations/ytb_008_r004/annotations.xml",
+      "before": {
+        "id": 95,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 95,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_008_r005",
+      "frame": "000039.jpg",
+      "kind": "unreviewed",
+      "review_id": 82,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_008/annotations/ytb_008_r005/annotations.xml",
+      "before": {
+        "id": 39,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 39,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_008_r005",
+      "frame": "000040.jpg",
+      "kind": "invalid_tags",
+      "review_id": 83,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Conflicting states and no reliable visible location; retain conservative uncertain tag.",
+      "xml_path": "data/train/video_008/annotations/ytb_008_r005/annotations.xml",
+      "before": {
+        "id": 40,
+        "status": "fully_occluded",
+        "tags": [
+          "fully_occluded",
+          "uncertain"
+        ],
+        "boxes": []
+      },
+      "after": {
+        "id": 40,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_008_r005",
+      "frame": "000041.jpg",
+      "kind": "invalid_tags",
+      "review_id": 84,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Conflicting states and no reliable visible location; retain conservative uncertain tag.",
+      "xml_path": "data/train/video_008/annotations/ytb_008_r005/annotations.xml",
+      "before": {
+        "id": 41,
+        "status": "fully_occluded",
+        "tags": [
+          "fully_occluded",
+          "uncertain"
+        ],
+        "boxes": []
+      },
+      "after": {
+        "id": 41,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_008_r005",
+      "frame": "000055.jpg",
+      "kind": "status_box_conflict",
+      "review_id": 85,
+      "action": "set_status",
+      "status": "visible",
+      "reason": "Ball clearly visible inside existing box; remove incorrect out_of_frame tag.",
+      "xml_path": "data/train/video_008/annotations/ytb_008_r005/annotations.xml",
+      "before": {
+        "id": 55,
+        "status": "out_of_frame",
+        "tags": [
+          "out_of_frame"
+        ],
+        "boxes": [
+          [
+            1157.78,
+            119.09,
+            1179.7,
+            147.46
+          ]
+        ]
+      },
+      "after": {
+        "id": 55,
+        "status": "visible",
+        "tags": [],
+        "boxes": [
+          [
+            1157.78,
+            119.09,
+            1179.7,
+            147.46
+          ]
+        ]
+      }
+    },
+    {
+      "rally": "ytb_008_r005",
+      "frame": "000056.jpg",
+      "kind": "status_box_conflict",
+      "review_id": 86,
+      "action": "set_status",
+      "status": "visible",
+      "reason": "Ball clearly visible inside existing box; remove incorrect out_of_frame tag.",
+      "xml_path": "data/train/video_008/annotations/ytb_008_r005/annotations.xml",
+      "before": {
+        "id": 56,
+        "status": "out_of_frame",
+        "tags": [
+          "out_of_frame"
+        ],
+        "boxes": [
+          [
+            1152.0,
+            78.62,
+            1172.47,
+            108.24
+          ]
+        ]
+      },
+      "after": {
+        "id": 56,
+        "status": "visible",
+        "tags": [],
+        "boxes": [
+          [
+            1152.0,
+            78.62,
+            1172.47,
+            108.24
+          ]
+        ]
+      }
+    },
+    {
+      "rally": "ytb_008_r005",
+      "frame": "000057.jpg",
+      "kind": "status_box_conflict",
+      "review_id": 87,
+      "action": "set_status",
+      "status": "visible",
+      "reason": "Ball clearly visible inside existing box; remove incorrect out_of_frame tag.",
+      "xml_path": "data/train/video_008/annotations/ytb_008_r005/annotations.xml",
+      "before": {
+        "id": 57,
+        "status": "out_of_frame",
+        "tags": [
+          "out_of_frame"
+        ],
+        "boxes": [
+          [
+            1145.02,
+            41.54,
+            1166.69,
+            71.16
+          ]
+        ]
+      },
+      "after": {
+        "id": 57,
+        "status": "visible",
+        "tags": [],
+        "boxes": [
+          [
+            1145.02,
+            41.54,
+            1166.69,
+            71.16
+          ]
+        ]
+      }
+    },
+    {
+      "rally": "ytb_008_r005",
+      "frame": "000058.jpg",
+      "kind": "status_box_conflict",
+      "review_id": 88,
+      "action": "set_status",
+      "status": "visible",
+      "reason": "Ball clearly visible inside existing box; remove incorrect out_of_frame tag.",
+      "xml_path": "data/train/video_008/annotations/ytb_008_r005/annotations.xml",
+      "before": {
+        "id": 58,
+        "status": "out_of_frame",
+        "tags": [
+          "out_of_frame"
+        ],
+        "boxes": [
+          [
+            1138.3,
+            7.1,
+            1160.7,
+            36.5
+          ]
+        ]
+      },
+      "after": {
+        "id": 58,
+        "status": "visible",
+        "tags": [],
+        "boxes": [
+          [
+            1138.3,
+            7.1,
+            1160.7,
+            36.5
+          ]
+        ]
+      }
+    },
+    {
+      "rally": "ytb_008_r005",
+      "frame": "000298.jpg",
+      "kind": "unreviewed",
+      "review_id": 89,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_008/annotations/ytb_008_r005/annotations.xml",
+      "before": {
+        "id": 298,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 298,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_008_r005",
+      "frame": "000299.jpg",
+      "kind": "unreviewed",
+      "review_id": 90,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_008/annotations/ytb_008_r005/annotations.xml",
+      "before": {
+        "id": 299,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 299,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_008_r005",
+      "frame": "000059.jpg",
+      "kind": "additional_ambiguous_edge",
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Only a two-pixel sliver remains at the top boundary; location not reliable enough for supervised localization, not certainly absent.",
+      "xml_path": "data/train/video_008/annotations/ytb_008_r005/annotations.xml",
+      "before": {
+        "id": 59,
+        "status": "out_of_frame",
+        "tags": [
+          "out_of_frame"
+        ],
+        "boxes": []
+      },
+      "after": {
+        "id": 59,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_008_r006",
+      "frame": "000087.jpg",
+      "kind": "unreviewed",
+      "review_id": 91,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_008/annotations/ytb_008_r006/annotations.xml",
+      "before": {
+        "id": 87,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 87,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_008_r008",
+      "frame": "000068.jpg",
+      "kind": "unreviewed",
+      "review_id": 92,
+      "action": "set_status",
+      "status": "out_of_frame",
+      "reason": "Reviewed image border and adjacent ball trajectory confirm ball has left the image.",
+      "xml_path": "data/train/video_008/annotations/ytb_008_r008/annotations.xml",
+      "before": {
+        "id": 68,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 68,
+        "status": "out_of_frame",
+        "tags": [
+          "out_of_frame"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_008_r009",
+      "frame": "000071.jpg",
+      "kind": "unreviewed",
+      "review_id": 93,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_008/annotations/ytb_008_r009/annotations.xml",
+      "before": {
+        "id": 71,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 71,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_008_r009",
+      "frame": "000085.jpg",
+      "kind": "unreviewed",
+      "review_id": 94,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_008/annotations/ytb_008_r009/annotations.xml",
+      "before": {
+        "id": 85,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 85,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_008_r009",
+      "frame": "000153.jpg",
+      "kind": "unreviewed",
+      "review_id": 95,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_008/annotations/ytb_008_r009/annotations.xml",
+      "before": {
+        "id": 153,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 153,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_008_r009",
+      "frame": "000156.jpg",
+      "kind": "unreviewed",
+      "review_id": 96,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_008/annotations/ytb_008_r009/annotations.xml",
+      "before": {
+        "id": 156,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 156,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_008_r011",
+      "frame": "000126.jpg",
+      "kind": "unreviewed",
+      "review_id": 97,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_008/annotations/ytb_008_r011/annotations.xml",
+      "before": {
+        "id": 126,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 126,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_008_r012",
+      "frame": "000090.jpg",
+      "kind": "unreviewed",
+      "review_id": 98,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_008/annotations/ytb_008_r012/annotations.xml",
+      "before": {
+        "id": 90,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 90,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_008_r014",
+      "frame": "000153.jpg",
+      "kind": "unreviewed",
+      "review_id": 99,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_008/annotations/ytb_008_r014/annotations.xml",
+      "before": {
+        "id": 153,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 153,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_008_r018",
+      "frame": "000163.jpg",
+      "kind": "unreviewed",
+      "review_id": 100,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_008/annotations/ytb_008_r018/annotations.xml",
+      "before": {
+        "id": 163,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 163,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_008_r019",
+      "frame": "000214.jpg",
+      "kind": "unreviewed",
+      "review_id": 101,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_008/annotations/ytb_008_r019/annotations.xml",
+      "before": {
+        "id": 214,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 214,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_008_r020",
+      "frame": "000400.jpg",
+      "kind": "unreviewed",
+      "review_id": 102,
+      "action": "set_status",
+      "status": "visible",
+      "new_box": [
+        1118,
+        503,
+        1131,
+        515
+      ],
+      "reason": "Ball visible in reviewed source crop; box measured on source pixels.",
+      "xml_path": "data/train/video_008/annotations/ytb_008_r020/annotations.xml",
+      "before": {
+        "id": 400,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 400,
+        "status": "visible",
+        "tags": [],
+        "boxes": [
+          [
+            1118.0,
+            503.0,
+            1131.0,
+            515.0
+          ]
+        ]
+      }
+    },
+    {
+      "rally": "ytb_008_r020",
+      "frame": "000421.jpg",
+      "kind": "unreviewed",
+      "review_id": 103,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_008/annotations/ytb_008_r020/annotations.xml",
+      "before": {
+        "id": 421,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 421,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_008_r020",
+      "frame": "000455.jpg",
+      "kind": "unreviewed",
+      "review_id": 104,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_008/annotations/ytb_008_r020/annotations.xml",
+      "before": {
+        "id": 455,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 455,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_008_r022",
+      "frame": "000074.jpg",
+      "kind": "unreviewed",
+      "review_id": 105,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_008/annotations/ytb_008_r022/annotations.xml",
+      "before": {
+        "id": 74,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 74,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_008_r022",
+      "frame": "000108.jpg",
+      "kind": "status_box_conflict",
+      "review_id": 106,
+      "action": "set_status",
+      "status": "fully_occluded",
+      "reason": "No reliably visible ball in recorded box at net/player; neighboring frames also fully_occluded. Remove conflicting box.",
+      "xml_path": "data/train/video_008/annotations/ytb_008_r022/annotations.xml",
+      "before": {
+        "id": 108,
+        "status": "fully_occluded",
+        "tags": [
+          "fully_occluded"
+        ],
+        "boxes": [
+          [
+            1016.21,
+            520.33,
+            1023.1,
+            527.0
+          ]
+        ]
+      },
+      "after": {
+        "id": 108,
+        "status": "fully_occluded",
+        "tags": [
+          "fully_occluded"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_008_r022",
+      "frame": "000156.jpg",
+      "kind": "unreviewed",
+      "review_id": 107,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_008/annotations/ytb_008_r022/annotations.xml",
+      "before": {
+        "id": 156,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 156,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_008_r022",
+      "frame": "000157.jpg",
+      "kind": "unreviewed",
+      "review_id": 108,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_008/annotations/ytb_008_r022/annotations.xml",
+      "before": {
+        "id": 157,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 157,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_008_r022",
+      "frame": "000158.jpg",
+      "kind": "unreviewed",
+      "review_id": 109,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_008/annotations/ytb_008_r022/annotations.xml",
+      "before": {
+        "id": 158,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 158,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_008_r024",
+      "frame": "000076.jpg",
+      "kind": "unreviewed",
+      "review_id": 110,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_008/annotations/ytb_008_r024/annotations.xml",
+      "before": {
+        "id": 76,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 76,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_008_r024",
+      "frame": "000104.jpg",
+      "kind": "unreviewed",
+      "review_id": 111,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_008/annotations/ytb_008_r024/annotations.xml",
+      "before": {
+        "id": 104,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 104,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_008_r029",
+      "frame": "000482.jpg",
+      "kind": "unreviewed",
+      "review_id": 112,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_008/annotations/ytb_008_r029/annotations.xml",
+      "before": {
+        "id": 482,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 482,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_008_r030",
+      "frame": "000168.jpg",
+      "kind": "unreviewed",
+      "review_id": 113,
+      "action": "set_status",
+      "status": "blurred_visible",
+      "new_box": [
+        676,
+        506,
+        689,
+        517
+      ],
+      "reason": "Ball visible in reviewed source crop; box measured on source pixels.",
+      "xml_path": "data/train/video_008/annotations/ytb_008_r030/annotations.xml",
+      "before": {
+        "id": 168,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 168,
+        "status": "blurred_visible",
+        "tags": [
+          "blurred_visible"
+        ],
+        "boxes": [
+          [
+            676.0,
+            506.0,
+            689.0,
+            517.0
+          ]
+        ]
+      }
+    },
+    {
+      "rally": "ytb_008_r060",
+      "frame": "000038.jpg",
+      "kind": "unreviewed",
+      "review_id": 114,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_008/annotations/ytb_008_r060/annotations.xml",
+      "before": {
+        "id": 38,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 38,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_008_r060",
+      "frame": "000039.jpg",
+      "kind": "unreviewed",
+      "review_id": 115,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_008/annotations/ytb_008_r060/annotations.xml",
+      "before": {
+        "id": 39,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 39,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_008_r061",
+      "frame": "000009.jpg",
+      "kind": "unreviewed",
+      "review_id": 116,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_008/annotations/ytb_008_r061/annotations.xml",
+      "before": {
+        "id": 9,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 9,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_008_r062",
+      "frame": "000043.jpg",
+      "kind": "invalid_tags",
+      "review_id": 117,
+      "action": "set_status",
+      "status": "visible",
+      "new_box": [
+        468,
+        0,
+        488,
+        8
+      ],
+      "reason": "Visible part of ball at top boundary; measured clipped box on pixels, remove out_of_frame/uncertain.",
+      "xml_path": "data/train/video_008/annotations/ytb_008_r062/annotations.xml",
+      "before": {
+        "id": 43,
+        "status": "out_of_frame",
+        "tags": [
+          "out_of_frame",
+          "uncertain"
+        ],
+        "boxes": []
+      },
+      "after": {
+        "id": 43,
+        "status": "visible",
+        "tags": [],
+        "boxes": [
+          [
+            468.0,
+            0.0,
+            488.0,
+            8.0
+          ]
+        ]
+      }
+    },
+    {
+      "rally": "ytb_008_r074",
+      "frame": "000146.jpg",
+      "kind": "unreviewed",
+      "review_id": 118,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_008/annotations/ytb_008_r074/annotations.xml",
+      "before": {
+        "id": 146,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 146,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_008_r074",
+      "frame": "000147.jpg",
+      "kind": "unreviewed",
+      "review_id": 119,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_008/annotations/ytb_008_r074/annotations.xml",
+      "before": {
+        "id": 147,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 147,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_008_r076",
+      "frame": "000153.jpg",
+      "kind": "unreviewed",
+      "review_id": 120,
+      "action": "set_status",
+      "status": "uncertain",
+      "reason": "Reviewed source crop/context; no sufficiently reliable ball location. Ignore for supervised localization; not a negative example.",
+      "xml_path": "data/train/video_008/annotations/ytb_008_r076/annotations.xml",
+      "before": {
+        "id": 153,
+        "status": "unreviewed",
+        "tags": [],
+        "boxes": []
+      },
+      "after": {
+        "id": 153,
+        "status": "uncertain",
+        "tags": [
+          "uncertain"
+        ],
+        "boxes": []
+      }
+    },
+    {
+      "rally": "ytb_005_r027",
+      "frame": "000146.png",
+      "kind": "invalid_tags",
+      "review_id": 68,
+      "action": "set_status",
+      "status": "blurred_visible",
+      "reason": "Existing box matches visible ball streak; keep blurred_visible, remove uncertain.",
+      "xml_path": "data/val/video_005/annotations/ytb_005_r027/annotations_v1.0.1.xml",
+      "before": {
+        "id": 146,
+        "status": "blurred_visible",
+        "tags": [
+          "blurred_visible",
+          "uncertain"
+        ],
+        "boxes": [
+          [
+            905.24,
+            443.44,
+            912.64,
+            448.54
+          ]
+        ]
+      },
+      "after": {
+        "id": 146,
+        "status": "blurred_visible",
+        "tags": [
+          "blurred_visible"
+        ],
+        "boxes": [
+          [
+            905.24,
+            443.44,
+            912.64,
+            448.54
+          ]
+        ]
+      }
+    }
+  ],
+  "file_checksums": [
+    {
+      "path": "data/train/video_002/annotations/ytb_002_r001/annotations.xml",
+      "before_sha256": "8d64130680ee9f8ed251828fe642af558a8772f814a31863b569805ea2bf4385",
+      "after_sha256": "7490fdb6e4e361c8a958a603f0ea334c9457fdcbde3b46a458e36adb9791e94c",
+      "metadata_changes": []
+    },
+    {
+      "path": "data/train/video_002/annotations/ytb_002_r003/annotations.xml",
+      "before_sha256": "8e78d4ff3865f1e6667889e6f142ddb7e378378e0f5da1459e90866794252544",
+      "after_sha256": "647c3f76cbe9438d25ce04481d22dd9bbbce12ac99100600ae4f6e3480b94f9c",
+      "metadata_changes": []
+    },
+    {
+      "path": "data/train/video_002/annotations/ytb_002_r004/annotations.xml",
+      "before_sha256": "ee38c76a1083c1e926f88faddaf25c7451c58764ac098d00b5b2fa8e9ced4019",
+      "after_sha256": "861912a6bb48c0cbc1328ec8b18e965c6e48c6a730ad832004748505d1bb0ded",
+      "metadata_changes": []
+    },
+    {
+      "path": "data/train/video_002/annotations/ytb_002_r005/annotations.xml",
+      "before_sha256": "4e548ae49e0ec4adcf5daa4acaaf0618e3af906873a299aad1a7e5974c0ad9d8",
+      "after_sha256": "4c851b7d01747bd553aa88ced9d2a951929cf1f37def4a356ebcb07bcaa9fe69",
+      "metadata_changes": []
+    },
+    {
+      "path": "data/train/video_002/annotations/ytb_002_r007/annotations.xml",
+      "before_sha256": "e5acb6d9adaf634a22160cb0e2bcee86afb0feff609c7a25f814c4a60ff8ee41",
+      "after_sha256": "5edd09b8b928b316235bbce51202eedc60e2210276d0c35826ecdceff62c245d",
+      "metadata_changes": []
+    },
+    {
+      "path": "data/train/video_002/annotations/ytb_002_r009/annotations.xml",
+      "before_sha256": "da72ca93d08ea395a3119b5b505740c1f45dc5db61e0f40fc15e0c416478c8d4",
+      "after_sha256": "49230291cc6e0a51c624c6641f19990919879f699055fdd8efe57e97db26697c",
+      "metadata_changes": []
+    },
+    {
+      "path": "data/train/video_002/annotations/ytb_002_r022/annotations.xml",
+      "before_sha256": "cf39fbc5ddcbee7d6574651ddc0c14c1983e584d3bb0dd208afd1eaafdc226ed",
+      "after_sha256": "e8315eb7b74412393a61a4ad159f74b0c570435e53a80550701aab124f15e336",
+      "metadata_changes": []
+    },
+    {
+      "path": "data/train/video_002/annotations/ytb_002_r035/annotations.xml",
+      "before_sha256": "703441ecc607b5f9cb70dc297a1cb99436413f105cdb82d8509638397c573743",
+      "after_sha256": "7e4830786ffaf26d1c31fafbc13b2b149db27df300737d65ab4bdf6f1fbf372f",
+      "metadata_changes": []
+    },
+    {
+      "path": "data/train/video_002/annotations/ytb_002_r037/annotations.xml",
+      "before_sha256": "a513c7007d3aaefcf08597463a4651d0f88a52fdac6860edafb3cc4bab7805b0",
+      "after_sha256": "938c2c63cc453c8e34e0e31a274ce351dbf1b94e108799d3462b2da51344cb61",
+      "metadata_changes": []
+    },
+    {
+      "path": "data/train/video_002/annotations/ytb_002_r038/annotations.xml",
+      "before_sha256": "73d5000fc3c7cf6608386676cfbecd13f6e115a209875f2e86ab215fb23db460",
+      "after_sha256": "467917ee6f295b3af2d327759ff9a3148038a9b6bf773b6c3816fd848eeda691",
+      "metadata_changes": []
+    },
+    {
+      "path": "data/train/video_002/annotations/ytb_002_r040/annotations.xml",
+      "before_sha256": "301ac928796e1ea604bda46973755bd61c9aa7e93befcacdcbc05214d262f69e",
+      "after_sha256": "e5f790b87be22125f82795cdf1c1c1a9901b0b9cb852f9e89c08e577783ae6cc",
+      "metadata_changes": []
+    },
+    {
+      "path": "data/train/video_002/annotations/ytb_002_r043/annotations.xml",
+      "before_sha256": "048a74cc79966c9dc98e6c3944247ec79a4d36c73ee1568e3c0a0dc290ecea9d",
+      "after_sha256": "e75eadd7a2eebbc94f70d6f9e6a8a072797436cd75de91fa516f750fa4cb4caf",
+      "metadata_changes": []
+    },
+    {
+      "path": "data/train/video_002/annotations/ytb_002_r048/annotations.xml",
+      "before_sha256": "c853155a4d41c1e61a530502da87039c471807184c548690cf43977bb01e8382",
+      "after_sha256": "25314dce5a90a3c8ce97bbfae2779de96927658bcd7283e84a5d3c8cd0c8af3e",
+      "metadata_changes": []
+    },
+    {
+      "path": "data/train/video_008/annotations/ytb_008_r001/annotations.xml",
+      "before_sha256": "8d41cc0f7aba62f1f2d8d2db6d0ca47738d0210bfc560dca4d9db555898577f4",
+      "after_sha256": "658eb05720e5c67a8f8e9708030e9104d436caf5cedc49e6a18e763a4d115ed0",
+      "metadata_changes": [
+        {
+          "tag": "size",
+          "before": "120",
+          "after": "119"
+        },
+        {
+          "tag": "start_frame",
+          "before": "0",
+          "after": "1"
+        },
+        {
+          "tag": "segments/segment/start",
+          "before": "0",
+          "after": "1",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "path": "data/train/video_008/annotations/ytb_008_r002/annotations.xml",
+      "before_sha256": "03a926275152bcd9db5e1f6b16d99603544ce6d7aec23c191f36391f59edece0",
+      "after_sha256": "91251f24add760197314d2ab45b840006ccb14efb1b543a001afc0ead41e36e0",
+      "metadata_changes": []
+    },
+    {
+      "path": "data/train/video_008/annotations/ytb_008_r003/annotations.xml",
+      "before_sha256": "9b3acf9298d325a84967d6f44da0ddadd34b20a3455fb0edeabc610b2cd6f26b",
+      "after_sha256": "188a860b80a953cf4ee83c9bd45602baa80eb49717f7ebbdcc098227dd175c37",
+      "metadata_changes": []
+    },
+    {
+      "path": "data/train/video_008/annotations/ytb_008_r004/annotations.xml",
+      "before_sha256": "3509389759bbb14b73662d5177d0b4d23665b9caf8d3c0ab9184f475aaefd344",
+      "after_sha256": "b95b671b06f0687acdf6e46cac972281042d11f8162cfc18c433ad6d62fd7d6d",
+      "metadata_changes": []
+    },
+    {
+      "path": "data/train/video_008/annotations/ytb_008_r005/annotations.xml",
+      "before_sha256": "ace97281f66c1552bd361b334fa68867443cd1e45e1dfd6b4917d7372504b6a0",
+      "after_sha256": "f750a7f4b15f32de53c84ec89aff4627da062d9b3c64e86522d02bd27bb1e336",
+      "metadata_changes": []
+    },
+    {
+      "path": "data/train/video_008/annotations/ytb_008_r006/annotations.xml",
+      "before_sha256": "f9e60ed7160fa2f1a360988d90a0588ef9de121575ab5a83e58a3aa141d8646d",
+      "after_sha256": "76cef23a3ba17812ba13c82006124e3b32ad0d4aefac66503ae0b412b2afb78d",
+      "metadata_changes": []
+    },
+    {
+      "path": "data/train/video_008/annotations/ytb_008_r008/annotations.xml",
+      "before_sha256": "ef8f2c57515cab3c3c39a6f925f63bee49d09b2abf1e66f8cd7b91c47e7c04b4",
+      "after_sha256": "ec7db364d279fc78be6c871e6f41bdbef1771237d59362cf81568e9bf85350b1",
+      "metadata_changes": []
+    },
+    {
+      "path": "data/train/video_008/annotations/ytb_008_r009/annotations.xml",
+      "before_sha256": "a8a5e639f4f54ba505dbf2556a5202c1b6cc844d5a54de40e14896a64ccfd66c",
+      "after_sha256": "385df39a12f0824fb222424c100b81ad4c074132cbe368731c081189bc62234f",
+      "metadata_changes": []
+    },
+    {
+      "path": "data/train/video_008/annotations/ytb_008_r011/annotations.xml",
+      "before_sha256": "fe0b20670a1f797d6cc1fdf3948d7f35367c7a526c4f05adfc86ac82e0b0782e",
+      "after_sha256": "98160ea0557094e9ac7f3a7ed550d0c8bd60237a6a8409459baf26494272e409",
+      "metadata_changes": []
+    },
+    {
+      "path": "data/train/video_008/annotations/ytb_008_r012/annotations.xml",
+      "before_sha256": "0ef601d978102ddc9964740ae9a17c5cfbf4ca421669023f14a3998e6fd3ebb0",
+      "after_sha256": "fec6099cafec9e3985257407d9fbe1ee98256a47cf07c5cb1c5d07c13a7f7b37",
+      "metadata_changes": []
+    },
+    {
+      "path": "data/train/video_008/annotations/ytb_008_r014/annotations.xml",
+      "before_sha256": "4d744e07d104e4df822af72b9d3fa52292e9c404f3c6ae33aaa686623a2d0fae",
+      "after_sha256": "0e143340eb452f655d97d809b62ff76f242abd2b28a034679d3ae926f297bccd",
+      "metadata_changes": []
+    },
+    {
+      "path": "data/train/video_008/annotations/ytb_008_r018/annotations.xml",
+      "before_sha256": "afec68a07368ec1d8374d7649977b66bba423f5b32d468cf148e46acf693d993",
+      "after_sha256": "9be73dedc468df68b08a45221cacd11bb4df57f872e24fa5ddd19826a1f1200c",
+      "metadata_changes": []
+    },
+    {
+      "path": "data/train/video_008/annotations/ytb_008_r019/annotations.xml",
+      "before_sha256": "e3393e08c6c0c94804cca663e6d4e9c877ced04d1f70fe8bf3b82d66e0964630",
+      "after_sha256": "26e3caae7ece6640683db74d3c20f67b943f7214d2411347d31464984549dc65",
+      "metadata_changes": []
+    },
+    {
+      "path": "data/train/video_008/annotations/ytb_008_r020/annotations.xml",
+      "before_sha256": "c669f66c64164c949b80e323dcea427a5c98f8e1750702b9bb21807d6301bf81",
+      "after_sha256": "deee4e66bf23ba36b3b0133e04d58d9d90f274cf41da8baa47da6bc245763bc5",
+      "metadata_changes": []
+    },
+    {
+      "path": "data/train/video_008/annotations/ytb_008_r022/annotations.xml",
+      "before_sha256": "147fcac9a1802b2284376184c6b2c50ff216a19340abc27aca28e9b6d6087ef4",
+      "after_sha256": "9765dfb61aa26068904fb3d8f98d1277b5e0c5fab1155a080eda95302e9c3167",
+      "metadata_changes": []
+    },
+    {
+      "path": "data/train/video_008/annotations/ytb_008_r024/annotations.xml",
+      "before_sha256": "c53f8fc08ee8c284f730bbb61089568e44b3bc5c311832f3de52962a629a3551",
+      "after_sha256": "b074b82d4680280cae4402394a162c3f7a0780872c5a67074cba6f58c31e666b",
+      "metadata_changes": []
+    },
+    {
+      "path": "data/train/video_008/annotations/ytb_008_r029/annotations.xml",
+      "before_sha256": "b6c4d335f91c951530a95b7e7a17f349b894ad24b4c64b6a9a2765efbada0751",
+      "after_sha256": "9b9c7717c97077da91c7b3cbf24a93b71dd7ab0b7f854e2ba9da2015b356b625",
+      "metadata_changes": []
+    },
+    {
+      "path": "data/train/video_008/annotations/ytb_008_r030/annotations.xml",
+      "before_sha256": "cb6fddbf134b88671dc52ab1f3b2622994c9cd9efbaaa3aae025ebf77f270cb3",
+      "after_sha256": "180ac417e74a3beea0eaa4769c3afd96e05f08703fbc6a86cd89fccd43b61ebb",
+      "metadata_changes": []
+    },
+    {
+      "path": "data/train/video_008/annotations/ytb_008_r060/annotations.xml",
+      "before_sha256": "9122a9173d4a4c7dea20f91ae598aa1f0421f9fbef58bfe40a9c2b56f8efffe3",
+      "after_sha256": "5d224a12fa4fc4eee6abb5e8c0dc129275755f1d6f845fe366f576c8ffaaa3ae",
+      "metadata_changes": []
+    },
+    {
+      "path": "data/train/video_008/annotations/ytb_008_r061/annotations.xml",
+      "before_sha256": "34be255ca336d2cfc5fd6e17c7d6f0a28340c69a2a00ab45dd230262b8250b7c",
+      "after_sha256": "b777eccf8b60f05e79ed40d823a607b829f7271028860aafdf8ebe192abd14dc",
+      "metadata_changes": []
+    },
+    {
+      "path": "data/train/video_008/annotations/ytb_008_r062/annotations.xml",
+      "before_sha256": "96e02f61aaf47af589dd9c3e311f81588547305d01a6465d99a1c24e4f47a895",
+      "after_sha256": "658322c88482ad9429ed57ef67e5f274fb7b955fc7f9f7b260ecfb3f93387415",
+      "metadata_changes": []
+    },
+    {
+      "path": "data/train/video_008/annotations/ytb_008_r074/annotations.xml",
+      "before_sha256": "4c06d02f4c0ef887303bb44504baa47fb5528b547ad6c3e2bb4d0d6341a9ed82",
+      "after_sha256": "6a564618d8f959ff30b4826a7238cf013962f36b8a624ec34e7663edb5c227bc",
+      "metadata_changes": []
+    },
+    {
+      "path": "data/train/video_008/annotations/ytb_008_r076/annotations.xml",
+      "before_sha256": "7c268a450d4c5e38bad48e7fc8d4644f8e52f93f7805a4ff40b8a528f9487e96",
+      "after_sha256": "eca39979d528a0b015725761adafe1286f1acc27f7263f71bc2c9ce496efe886",
+      "metadata_changes": []
+    },
+    {
+      "path": "data/val/video_005/annotations/ytb_005_r027/annotations_v1.0.1.xml",
+      "before_sha256": "c563e56ca4555efa8afd08d1a46b31e5ef45eb972bdd32df389965b0343d0d9f",
+      "after_sha256": "0706cada9fd83b52717c80b69cf3bc381c65492c902fb5d1a2db6b5247b3cf0c",
+      "metadata_changes": []
+    }
+  ],
+  "policy": "No interpolation used as ground truth. All new boxes visually inspected. Uncertain entries remain excluded from localization supervision."
+}

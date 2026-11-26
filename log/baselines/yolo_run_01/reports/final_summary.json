@@ -1,0 +1,161 @@
+{
+  "selection": {
+    "selected_phase": "refine_low_lr",
+    "selection_split": "val",
+    "test_used_for_model_or_parameter_selection": false,
+    "minimum_validation_gain": 0.002,
+    "baseline_val_f1": 0.8970693352394568,
+    "refined_val_f1": 0.9426781704290274,
+    "native_resolution_val_f1": 0.8991306418959152,
+    "refinement_failure": null,
+    "selection_timestamp": 1795528601.9158134
+  },
+  "validation": {
+    "split": "val",
+    "raw": {
+      "threshold": 0.021942138671875,
+      "tolerance_px": 5.0,
+      "tp": 3605,
+      "fp": 997,
+      "fn": 700,
+      "tn": 0,
+      "precision": 0.7833550630160799,
+      "recall": 0.8373983739837398,
+      "f1": 0.8094756932749523,
+      "frames": 4602
+    },
+    "tracked": {
+      "threshold": 0.0,
+      "tolerance_px": 5.0,
+      "tp": 3988,
+      "fp": 168,
+      "fn": 317,
+      "tn": 214,
+      "precision": 0.9595765158806545,
+      "recall": 0.9263646922183507,
+      "f1": 0.9426781704290274,
+      "frames": 4602
+    },
+    "tracked_measured_only": {
+      "threshold": 0.0,
+      "tolerance_px": 5.0,
+      "tp": 3988,
+      "fp": 168,
+      "fn": 317,
+      "tn": 214,
+      "precision": 0.9595765158806545,
+      "recall": 0.9263646922183507,
+      "f1": 0.9426781704290274,
+      "frames": 4602
+    },
+    "interpolated_frames": 0,
+    "method": "temporal",
+    "parameters": {
+      "min_conf": 0.06,
+      "acceleration_weight": 0.6,
+      "motion_weight": 1.6,
+      "color_weight": 0.4
+    },
+    "max_gap": 0
+  },
+  "test": {
+    "split": "test",
+    "raw": {
+      "threshold": 0.021942138671875,
+      "tolerance_px": 5.0,
+      "tp": 2477,
+      "fp": 1820,
+      "fn": 1522,
+      "tn": 240,
+      "precision": 0.5764486851291599,
+      "recall": 0.6194048512128032,
+      "f1": 0.5971552555448408,
+      "frames": 4673
+    },
+    "tracked": {
+      "threshold": 0.0,
+      "tolerance_px": 5.0,
+      "tp": 3081,
+      "fp": 568,
+      "fn": 918,
+      "tn": 471,
+      "precision": 0.8443409153192656,
+      "recall": 0.7704426106526632,
+      "f1": 0.8057008368200836,
+      "frames": 4673
+    },
+    "tracked_measured_only": {
+      "threshold": 0.0,
+      "tolerance_px": 5.0,
+      "tp": 3081,
+      "fp": 568,
+      "fn": 918,
+      "tn": 471,
+      "precision": 0.8443409153192656,
+      "recall": 0.7704426106526632,
+      "f1": 0.8057008368200836,
+      "frames": 4673
+    },
+    "interpolated_frames": 0,
+    "method": "temporal",
+    "parameters": {
+      "min_conf": 0.06,
+      "acceleration_weight": 0.6,
+      "motion_weight": 1.6,
+      "color_weight": 0.4
+    },
+    "max_gap": 0
+  },
+  "deployment": {
+    "created_utc_epoch": 1795529051.8266122,
+    "source_checkpoint_sha256": "e2d3b90939e73cb514867666bd6468039638ff61d11ac0bd284128a3a4c590c8",
+    "deploy_checkpoint_sha256": "ca75a5b12a01f21cbd69a820d505b65599a310782d5f0bb280297b5f682040ae",
+    "all_state_tensors_equal": true,
+    "compared_tensors": 499,
+    "selected_model": "YOLO11s COCO transfer; checkpoint and association selected on validation",
+    "source_checkpoint": "/content/yolo_workspace/refine_low_lr_best_point_f1.pt",
+    "tracker_selection_split": "val",
+    "test_used_for_selection": false,
+    "court_method": "manual calibration for fixed camera",
+    "offline_association": true,
+    "quantize": 16,
+    "imgsz": 1280,
+    "batch": 16,
+    "source_checkpoint_bytes": 94915683,
+    "deployment_checkpoint_bytes": 19265730,
+    "runtime": {
+      "python": "3.13.16",
+      "torch": "2.14.1+cu130",
+      "ultralytics": "8.4.218",
+      "numpy": "2.4.6"
+    }
+  },
+  "end_to_end": {
+    "frames": 177,
+    "render_fps": 30.0,
+    "source_fps_metadata_available": true,
+    "timing_basis": "input_video_metadata",
+    "measured_ball_frames": 130,
+    "interpolated_ball_frames": 0,
+    "missing_ball_frames": 47,
+    "court_calibration": "manual fixed-camera correspondences",
+    "minicourt_ball": "ground-plane homography projection of image location, not 3-D position or bounce estimate",
+    "player_detection": "COCO pretrained YOLO person detections associated by court half and motion",
+    "rallies": [
+      [
+        "video_001",
+        "input_video"
+      ]
+    ],
+    "source_video": "demo_input.mp4",
+    "source_fps": 30.0,
+    "output_fps": 30.0,
+    "inference_fps": 10.858412432855614,
+    "end_to_end_fps": 6.826138207892204,
+    "inference_seconds": 16.30072546005249,
+    "total_seconds": 25.929741621017456,
+    "offline_association": true,
+    "ball_checkpoint_sha256": "ca75a5b12a01f21cbd69a820d505b65599a310782d5f0bb280297b5f682040ae",
+    "annotations_used_for_inference": false
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "stage": "visual_qa_complete",
+  "rendering_spot_checks_passed": true,
+  "full_video_watched": false,
+  "technical_checks": {
+    "manifest_files_verified": 214,
+    "videos": [
+      {
+        "path": "previews/cnn_test.mp4",
+        "codec_name": "h264",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "30/1",
+        "duration": "25.766667",
+        "nb_frames": "773",
+        "inspected_frame_indexes": [
+          100,
+          600
+        ]
+      },
+      {
+        "path": "previews/tracknet_test.mp4",
+        "codec_name": "h264",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "30/1",
+        "duration": "25.766667",
+        "nb_frames": "773",
+        "inspected_frame_indexes": [
+          100,
+          600
+        ]
+      },
+      {
+        "path": "previews/yolo_test.mp4",
+        "codec_name": "h264",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "30/1",
+        "duration": "25.766667",
+        "nb_frames": "773",
+        "inspected_frame_indexes": [
+          60,
+          200,
+          400,
+          600
+        ]
+      },
+      {
+        "path": "visualizer/end_to_end_demo.mp4",
+        "codec_name": "h264",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "30/1",
+        "duration": "5.900000",
+        "nb_frames": "177",
+        "inspected_frame_indexes": [
+          30,
+          120
+        ]
+      }
+    ]
+  },
+  "inspected_additional_artifacts": [
+    "cnn_test.jpg",
+    "tracknet_test.jpg",
+    "yolo_test.jpg",
+    "tracking_comparison.png",
+    "raw_validation_history.png",
+    "end_to_end_demo.jpg"
+  ],
+  "observations": [
+    "Court lines and minicourt are visible and aligned with the fixed-camera calibration.",
+    "Player boxes and ball trails are rendered without duplicated overlays across models.",
+    "Missing detections and false or sharply turning ball associations remain; rendering QA does not certify tracking accuracy.",
+    "Player boxes can clip at the image edge when a player leaves the camera view."
+  ],
+  "test_policy": "Frozen experiment unchanged; previous YOLO release preserved separately; no test parameter tuning.",
+  "source_checks": {
+    "targeted_recovery_tests_passed": 4,
+    "targeted_visualizer_tests_passed": 8
+  },
+  "documentation_fix": "Baseline README Drive path refreshed to the current account delivery folder."
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Đóng gói model/code, kiểm tra export và chạy thử video MP4 thực tế",
+  "command": [
+    "python3",
+    "/content/phase2_tools/finalize_phase3.py"
+  ],
+  "artifacts": [
+    {
+      "kind": "json",
+      "path": "/content/phase2_control/artifacts_ready.json"
+    },
+    {
+      "kind": "image",
+      "path": "/content/TennisCV_Phase3/visualizer/end_to_end_demo.jpg"
+    }
+  ],
+  "cwd": "/content/phase2_tools"
+}

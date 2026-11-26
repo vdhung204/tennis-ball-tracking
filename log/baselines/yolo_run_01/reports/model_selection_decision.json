@@ -1,0 +1,11 @@
+{
+  "selected_phase": "refine_low_lr",
+  "selection_split": "val",
+  "test_used_for_model_or_parameter_selection": false,
+  "minimum_validation_gain": 0.002,
+  "baseline_val_f1": 0.8970693352394568,
+  "refined_val_f1": 0.9426781704290274,
+  "native_resolution_val_f1": 0.8991306418959152,
+  "refinement_failure": null,
+  "selection_timestamp": 1795528601.9158134
+}

@@ -1,0 +1,14 @@
+{
+  "unit": "rally",
+  "paired": true,
+  "replicates": 10000,
+  "seed": 42,
+  "f1_delta": 0.2085455812752428,
+  "f1_delta_95_percent_interval": [
+    0.07427211689597651,
+    0.3447123417328995
+  ],
+  "rallies": 19,
+  "improved_rallies": 18,
+  "limitation": "One test source video; this does not establish population-wide cross-camera generalization"
+}

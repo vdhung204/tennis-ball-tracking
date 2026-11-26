@@ -1,0 +1,86 @@
+[
+  {
+    "tag": "cnn_prior",
+    "model": "cnn",
+    "baseline": true,
+    "checkpoint": "/content/drive/MyDrive/datasets/tennis_dataset/cnn_run_02_aug_ft05/epoch01_after_train.pt",
+    "sha256": "91d18c44db4a3980bae4ff66df30b62865cfcdf35268889aa889944dd2ef2984"
+  },
+  {
+    "tag": "cnn_finetuned",
+    "model": "cnn",
+    "baseline": false,
+    "checkpoint": "/content/phase2_runs/cnn_balanced_probe_v2/weights/best.pt",
+    "sha256": "6e64ef62ecfaf02ee15a9dabb6cd490bee6c1a6948aa793469c809c466e5ccbf"
+  },
+  {
+    "tag": "tracknet_prior",
+    "model": "tracknet",
+    "baseline": true,
+    "checkpoint": "/content/drive/MyDrive/datasets/tennis_dataset/tracknetv2_run_01/epoch04.pt",
+    "sha256": "a0f665bc727146595ea47fe4c931655ae9a0a36e65cb4418460f017e2457d35f"
+  },
+  {
+    "tag": "tracknet_finetuned",
+    "model": "tracknet",
+    "baseline": false,
+    "checkpoint": "/content/phase2_runs/tracknet_balanced_probe_v2/weights/best.pt",
+    "sha256": "541cb5651fdf2251b75f2c19326dc6b317c81d672e1df79437aa85b52be9518d"
+  },
+  {
+    "tag": "yolo_prior",
+    "model": "yolo",
+    "baseline": true,
+    "checkpoint": "/content/yolo_workspace/refine_low_lr_best_point_f1.pt",
+    "sha256": "e2d3b90939e73cb514867666bd6468039638ff61d11ac0bd284128a3a4c590c8"
+  },
+  {
+    "tag": "yolo_epoch01",
+    "model": "yolo",
+    "baseline": false,
+    "checkpoint": "/content/phase2_runs/yolo_blur_scale_v2/weights/epoch01.pt",
+    "sha256": "70498d5e78390c7e0a254bd1166bb0721d51980452186cfb9fe530b04b2e61d3"
+  },
+  {
+    "tag": "yolo_epoch02",
+    "model": "yolo",
+    "baseline": false,
+    "checkpoint": "/content/phase2_runs/yolo_blur_scale_v2/weights/epoch02.pt",
+    "sha256": "6ff2132ae99dbbf97f296dde2e5bacc4f1a035554003e09dd5389600e09bfc96"
+  },
+  {
+    "tag": "yolo_epoch03",
+    "model": "yolo",
+    "baseline": false,
+    "checkpoint": "/content/phase2_runs/yolo_blur_scale_v2/weights/epoch03.pt",
+    "sha256": "7929644b06f72ad69416189a490ba3bbfab955405ae0a548bce08acca14fc05e"
+  },
+  {
+    "tag": "cnn_epoch01",
+    "model": "cnn",
+    "baseline": false,
+    "checkpoint": "/content/phase2_runs/cnn_balanced_probe_v2/weights/epoch01.pt",
+    "sha256": "a973efe3a58f7a9ad0946247fae0011af2674a4c7926d5e7e603f07644fa3d29"
+  },
+  {
+    "tag": "cnn_epoch02",
+    "model": "cnn",
+    "baseline": false,
+    "checkpoint": "/content/phase2_runs/cnn_balanced_probe_v2/weights/epoch02.pt",
+    "sha256": "81772ae28a0ded44d774a4a13a8d418662bf9f3dce4f35e2894d2a25c738bb4e"
+  },
+  {
+    "tag": "tracknet_epoch01",
+    "model": "tracknet",
+    "baseline": false,
+    "checkpoint": "/content/phase2_runs/tracknet_balanced_probe_v2/weights/epoch01.pt",
+    "sha256": "b3ddf4422ed898fa13aa8e649b365ba206baa1d12e3d8865442aaa372d89629b"
+  },
+  {
+    "tag": "tracknet_epoch03",
+    "model": "tracknet",
+    "baseline": false,
+    "checkpoint": "/content/phase2_runs/tracknet_balanced_probe_v2/weights/epoch03.pt",
+    "sha256": "44ccce8c1fb9d2d64ab2fe2163e0b0a9b88f0073a51fc342463f1bd8588a48f3"
+  }
+]

@@ -1,0 +1,5 @@
+# Native checkpoints use the exact recovered architectures in model/.
+torch>=2.0
+numpy
+opencv-python
+ultralytics==8.4.218

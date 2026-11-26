@@ -1,0 +1,49 @@
+{
+  "run_name": "yolo_blur_scale_v2",
+  "initial_checkpoint": "/content/yolo_workspace/refine_low_lr_best_point_f1.pt",
+  "initial_sha256": "e2d3b90939e73cb514867666bd6468039638ff61d11ac0bd284128a3a4c590c8",
+  "initial_phase1_epoch": 3,
+  "epochs": 3,
+  "batch": 16,
+  "imgsz": 1280,
+  "optimizer": "AdamW",
+  "lr0": 5e-05,
+  "warmup_epochs": 0.5,
+  "scale": 0.2,
+  "augmentations": [
+    {
+      "__version__": "2.0.8",
+      "transform": {
+        "__class_fullname__": "MotionBlur",
+        "p": 0.15,
+        "allow_shifted": true,
+        "angle_range": [
+          0.0,
+          360.0
+        ],
+        "blur_limit": [
+          3,
+          3
+        ],
+        "direction_range": [
+          -1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "__version__": "2.0.8",
+      "transform": {
+        "__class_fullname__": "ImageCompression",
+        "p": 0.1,
+        "compression_type": "jpeg",
+        "quality_range": [
+          75,
+          100
+        ]
+      }
+    }
+  ],
+  "selection": "validation point F1; retain original if none improves; archive all epochs for association comparison",
+  "test_used": false
+}

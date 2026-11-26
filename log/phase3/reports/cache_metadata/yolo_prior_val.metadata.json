@@ -1,0 +1,10 @@
+{
+  "checkpoint": "/content/yolo_workspace/refine_low_lr_best_point_f1.pt",
+  "sha256": "e2d3b90939e73cb514867666bd6468039638ff61d11ac0bd284128a3a4c590c8",
+  "frames": 5129,
+  "split": "val",
+  "imgsz": 1280,
+  "batch": 16,
+  "players": false,
+  "annotation_sha256": "6458d9b767f1d0029d48a341db654dd8913b189ddea2f0aeccddd0530d9b2445"
+}

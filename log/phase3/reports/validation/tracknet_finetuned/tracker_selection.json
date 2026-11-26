@@ -1,0 +1,63 @@
+{
+  "method": "temporal",
+  "raw_threshold": 0.5463750958442688,
+  "parameters": {
+    "min_conf": 0.5463750958442688,
+    "acceleration_weight": 0.6,
+    "motion_weight": 0.8,
+    "color_weight": 0.4
+  },
+  "max_gap": 0,
+  "validation_selected": {
+    "threshold": 0.0,
+    "tolerance_px": 5.0,
+    "tp": 3517,
+    "fp": 633,
+    "fn": 788,
+    "tn": 150,
+    "precision": 0.8474698795180723,
+    "recall": 0.8169570267131243,
+    "f1": 0.8319337670017741,
+    "frames": 4602
+  },
+  "validation_raw": {
+    "threshold": 0.5463750958442688,
+    "tolerance_px": 5.0,
+    "tp": 3232,
+    "fp": 510,
+    "fn": 1073,
+    "tn": 219,
+    "precision": 0.8637092463923036,
+    "recall": 0.7507549361207898,
+    "f1": 0.8032807257362993,
+    "frames": 4602
+  },
+  "selection_split": "val",
+  "input_cache": "/content/phase3_evaluation/caches/tracknet_finetuned_val.jsonl",
+  "cache_metadata": {
+    "checkpoint": "/content/phase2_runs/tracknet_balanced_probe_v2/weights/best.pt",
+    "sha256": "541cb5651fdf2251b75f2c19326dc6b317c81d672e1df79437aa85b52be9518d",
+    "frames": 5129,
+    "split": "val",
+    "imgsz": 512,
+    "batch": 8,
+    "players": false,
+    "model": "tracknet",
+    "preprocessing": "cached OpenCV RGB INTER_LINEAR 512x288",
+    "annotation_sha256": "6458d9b767f1d0029d48a341db654dd8913b189ddea2f0aeccddd0530d9b2445"
+  },
+  "confidence_grid": [
+    0.02,
+    0.06,
+    0.12,
+    0.2731875479221344,
+    0.43710007667541506,
+    0.5463750958442688
+  ],
+  "confidence_calibration": "shared floors [.02,.06,.12] plus validation raw threshold times [.5,.8,1.]",
+  "search_version": "shared_floors_and_raw_threshold_anchors_v2",
+  "interpolation_policy": {
+    "minimum_validation_examples": 20,
+    "minimum_validation_precision": 0.8
+  }
+}

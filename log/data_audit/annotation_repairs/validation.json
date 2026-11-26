@@ -1,0 +1,2734 @@
+{
+  "status": "passed",
+  "scope": "All train/val/test XML entries and frame names; all repaired source images decoded; current export functions tested with isolated input/output paths. This does not certify every unreviewed semantic ball location in the whole dataset.",
+  "rallies": [
+    {
+      "split": "test",
+      "video": "video_001",
+      "rally": "ytb_001_r001",
+      "frames": 177,
+      "xml_images": 177,
+      "statuses": {
+        "fully_occluded": 32,
+        "visible": 108,
+        "uncertain": 19,
+        "blurred_visible": 18
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 126,
+      "valid_tracknet_triplets": 141,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "test",
+      "video": "video_001",
+      "rally": "ytb_001_r002",
+      "frames": 396,
+      "xml_images": 396,
+      "statuses": {
+        "fully_occluded": 32,
+        "visible": 204,
+        "blurred_visible": 117,
+        "uncertain": 22,
+        "out_of_frame": 21
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 321,
+      "valid_tracknet_triplets": 352,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "test",
+      "video": "video_001",
+      "rally": "ytb_001_r003",
+      "frames": 191,
+      "xml_images": 191,
+      "statuses": {
+        "uncertain": 15,
+        "fully_occluded": 32,
+        "blurred_visible": 124,
+        "visible": 18,
+        "out_of_frame": 2
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 142,
+      "valid_tracknet_triplets": 166,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "test",
+      "video": "video_001",
+      "rally": "ytb_001_r004",
+      "frames": 161,
+      "xml_images": 161,
+      "statuses": {
+        "uncertain": 25,
+        "fully_occluded": 18,
+        "visible": 107,
+        "out_of_frame": 9,
+        "blurred_visible": 2
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 109,
+      "valid_tracknet_triplets": 120,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "test",
+      "video": "video_001",
+      "rally": "ytb_001_r005",
+      "frames": 168,
+      "xml_images": 168,
+      "statuses": {
+        "visible": 142,
+        "blurred_visible": 16,
+        "uncertain": 5,
+        "fully_occluded": 5
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 158,
+      "valid_tracknet_triplets": 152,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "test",
+      "video": "video_001",
+      "rally": "ytb_001_r006",
+      "frames": 191,
+      "xml_images": 191,
+      "statuses": {
+        "uncertain": 11,
+        "blurred_visible": 135,
+        "fully_occluded": 2,
+        "out_of_frame": 9,
+        "visible": 34
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 169,
+      "valid_tracknet_triplets": 173,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "test",
+      "video": "video_001",
+      "rally": "ytb_001_r008",
+      "frames": 363,
+      "xml_images": 363,
+      "statuses": {
+        "blurred_visible": 268,
+        "uncertain": 19,
+        "visible": 60,
+        "fully_occluded": 4,
+        "out_of_frame": 12
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 328,
+      "valid_tracknet_triplets": 321,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "test",
+      "video": "video_001",
+      "rally": "ytb_001_r009",
+      "frames": 770,
+      "xml_images": 770,
+      "statuses": {
+        "fully_occluded": 63,
+        "uncertain": 28,
+        "visible": 584,
+        "blurred_visible": 75,
+        "out_of_frame": 20
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 659,
+      "valid_tracknet_triplets": 706,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "test",
+      "video": "video_001",
+      "rally": "ytb_001_r010",
+      "frames": 152,
+      "xml_images": 152,
+      "statuses": {
+        "blurred_visible": 113,
+        "uncertain": 12,
+        "fully_occluded": 3,
+        "visible": 15,
+        "out_of_frame": 9
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 128,
+      "valid_tracknet_triplets": 132,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "test",
+      "video": "video_001",
+      "rally": "ytb_001_r011",
+      "frames": 302,
+      "xml_images": 302,
+      "statuses": {
+        "fully_occluded": 31,
+        "uncertain": 19,
+        "blurred_visible": 162,
+        "visible": 82,
+        "out_of_frame": 8
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 244,
+      "valid_tracknet_triplets": 269,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "test",
+      "video": "video_001",
+      "rally": "ytb_001_r012",
+      "frames": 293,
+      "xml_images": 293,
+      "statuses": {
+        "fully_occluded": 30,
+        "uncertain": 16,
+        "visible": 196,
+        "blurred_visible": 42,
+        "out_of_frame": 9
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 238,
+      "valid_tracknet_triplets": 251,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "test",
+      "video": "video_001",
+      "rally": "ytb_001_r015",
+      "frames": 201,
+      "xml_images": 201,
+      "statuses": {
+        "visible": 96,
+        "blurred_visible": 32,
+        "uncertain": 10,
+        "out_of_frame": 63
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 128,
+      "valid_tracknet_triplets": 177,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "test",
+      "video": "video_001",
+      "rally": "ytb_001_r016",
+      "frames": 278,
+      "xml_images": 278,
+      "statuses": {
+        "uncertain": 18,
+        "blurred_visible": 209,
+        "visible": 30,
+        "out_of_frame": 18,
+        "fully_occluded": 3
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 239,
+      "valid_tracknet_triplets": 237,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "test",
+      "video": "video_001",
+      "rally": "ytb_001_r017",
+      "frames": 287,
+      "xml_images": 287,
+      "statuses": {
+        "visible": 192,
+        "uncertain": 19,
+        "fully_occluded": 26,
+        "blurred_visible": 22,
+        "out_of_frame": 28
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 214,
+      "valid_tracknet_triplets": 257,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "test",
+      "video": "video_001",
+      "rally": "ytb_001_r018",
+      "frames": 167,
+      "xml_images": 167,
+      "statuses": {
+        "fully_occluded": 20,
+        "visible": 89,
+        "uncertain": 3,
+        "blurred_visible": 24,
+        "out_of_frame": 31
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 113,
+      "valid_tracknet_triplets": 156,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "test",
+      "video": "video_001",
+      "rally": "ytb_001_r019",
+      "frames": 174,
+      "xml_images": 174,
+      "statuses": {
+        "visible": 98,
+        "blurred_visible": 39,
+        "uncertain": 2,
+        "out_of_frame": 29,
+        "fully_occluded": 6
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 137,
+      "valid_tracknet_triplets": 166,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "test",
+      "video": "video_001",
+      "rally": "ytb_001_r020",
+      "frames": 206,
+      "xml_images": 206,
+      "statuses": {
+        "visible": 150,
+        "blurred_visible": 15,
+        "out_of_frame": 31,
+        "uncertain": 2,
+        "fully_occluded": 8
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 165,
+      "valid_tracknet_triplets": 198,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "test",
+      "video": "video_001",
+      "rally": "ytb_001_r021",
+      "frames": 233,
+      "xml_images": 233,
+      "statuses": {
+        "visible": 144,
+        "blurred_visible": 39,
+        "uncertain": 6,
+        "out_of_frame": 44
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 183,
+      "valid_tracknet_triplets": 219,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "test",
+      "video": "video_001",
+      "rally": "ytb_001_r022",
+      "frames": 294,
+      "xml_images": 294,
+      "statuses": {
+        "visible": 145,
+        "uncertain": 51,
+        "blurred_visible": 70,
+        "out_of_frame": 25,
+        "fully_occluded": 3
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 215,
+      "valid_tracknet_triplets": 228,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r001",
+      "frames": 210,
+      "xml_images": 210,
+      "statuses": {
+        "fully_occluded": 7,
+        "uncertain": 21,
+        "visible": 160,
+        "blurred_visible": 22
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 182,
+      "valid_tracknet_triplets": 173,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r002",
+      "frames": 120,
+      "xml_images": 120,
+      "statuses": {
+        "blurred_visible": 10,
+        "visible": 83,
+        "uncertain": 27
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 93,
+      "valid_tracknet_triplets": 83,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r003",
+      "frames": 180,
+      "xml_images": 180,
+      "statuses": {
+        "fully_occluded": 34,
+        "blurred_visible": 15,
+        "visible": 105,
+        "uncertain": 26
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 120,
+      "valid_tracknet_triplets": 140,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r004",
+      "frames": 330,
+      "xml_images": 330,
+      "statuses": {
+        "visible": 234,
+        "uncertain": 58,
+        "fully_occluded": 10,
+        "blurred_visible": 11,
+        "out_of_frame": 17
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 245,
+      "valid_tracknet_triplets": 238,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r005",
+      "frames": 150,
+      "xml_images": 150,
+      "statuses": {
+        "fully_occluded": 9,
+        "uncertain": 30,
+        "visible": 110,
+        "blurred_visible": 1
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 111,
+      "valid_tracknet_triplets": 98,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r006",
+      "frames": 210,
+      "xml_images": 210,
+      "statuses": {
+        "out_of_frame": 10,
+        "uncertain": 41,
+        "visible": 155,
+        "blurred_visible": 3,
+        "fully_occluded": 1
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 158,
+      "valid_tracknet_triplets": 154,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r007",
+      "frames": 354,
+      "xml_images": 354,
+      "statuses": {
+        "visible": 273,
+        "uncertain": 74,
+        "fully_occluded": 5,
+        "blurred_visible": 2
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 275,
+      "valid_tracknet_triplets": 258,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r008",
+      "frames": 420,
+      "xml_images": 420,
+      "statuses": {
+        "uncertain": 52,
+        "visible": 355,
+        "blurred_visible": 9,
+        "fully_occluded": 4
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 364,
+      "valid_tracknet_triplets": 338,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r009",
+      "frames": 360,
+      "xml_images": 360,
+      "statuses": {
+        "visible": 265,
+        "uncertain": 66,
+        "fully_occluded": 21,
+        "blurred_visible": 8
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 273,
+      "valid_tracknet_triplets": 253,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r010",
+      "frames": 570,
+      "xml_images": 570,
+      "statuses": {
+        "blurred_visible": 12,
+        "out_of_frame": 16,
+        "visible": 472,
+        "uncertain": 66,
+        "fully_occluded": 4
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 484,
+      "valid_tracknet_triplets": 462,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r011",
+      "frames": 129,
+      "xml_images": 129,
+      "statuses": {
+        "fully_occluded": 31,
+        "uncertain": 23,
+        "visible": 73,
+        "blurred_visible": 2
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 75,
+      "valid_tracknet_triplets": 88,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r012",
+      "frames": 582,
+      "xml_images": 582,
+      "statuses": {
+        "visible": 480,
+        "uncertain": 80,
+        "blurred_visible": 8,
+        "fully_occluded": 14
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 488,
+      "valid_tracknet_triplets": 463,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r013",
+      "frames": 180,
+      "xml_images": 180,
+      "statuses": {
+        "uncertain": 36,
+        "visible": 129,
+        "blurred_visible": 10,
+        "out_of_frame": 5
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 139,
+      "valid_tracknet_triplets": 134,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r014",
+      "frames": 120,
+      "xml_images": 120,
+      "statuses": {
+        "uncertain": 44,
+        "visible": 76
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 76,
+      "valid_tracknet_triplets": 68,
+      "errors": [],
+      "warnings": [
+        {
+          "split": "train",
+          "rally": "ytb_002_r014",
+          "frame": "000012.png",
+          "kind": "uncertain_with_box_ignored",
+          "detail": "Tentative box preserved; center and YOLO exporters ignore it."
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r015",
+      "frames": 405,
+      "xml_images": 405,
+      "statuses": {
+        "uncertain": 50,
+        "visible": 341,
+        "blurred_visible": 14
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 355,
+      "valid_tracknet_triplets": 329,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r016",
+      "frames": 105,
+      "xml_images": 105,
+      "statuses": {
+        "uncertain": 9,
+        "visible": 82,
+        "blurred_visible": 7,
+        "out_of_frame": 6,
+        "fully_occluded": 1
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 89,
+      "valid_tracknet_triplets": 92,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r017",
+      "frames": 120,
+      "xml_images": 120,
+      "statuses": {
+        "visible": 63,
+        "uncertain": 41,
+        "blurred_visible": 1,
+        "out_of_frame": 15
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 64,
+      "valid_tracknet_triplets": 69,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r018",
+      "frames": 240,
+      "xml_images": 240,
+      "statuses": {
+        "visible": 188,
+        "uncertain": 46,
+        "blurred_visible": 3,
+        "fully_occluded": 3
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 191,
+      "valid_tracknet_triplets": 172,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r019",
+      "frames": 420,
+      "xml_images": 420,
+      "statuses": {
+        "visible": 351,
+        "uncertain": 55,
+        "blurred_visible": 10,
+        "fully_occluded": 4
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 361,
+      "valid_tracknet_triplets": 347,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r020",
+      "frames": 240,
+      "xml_images": 240,
+      "statuses": {
+        "uncertain": 59,
+        "visible": 170,
+        "blurred_visible": 8,
+        "out_of_frame": 3
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 178,
+      "valid_tracknet_triplets": 161,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r021",
+      "frames": 240,
+      "xml_images": 240,
+      "statuses": {
+        "uncertain": 56,
+        "visible": 176,
+        "blurred_visible": 6,
+        "fully_occluded": 2
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 182,
+      "valid_tracknet_triplets": 174,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r022",
+      "frames": 390,
+      "xml_images": 390,
+      "statuses": {
+        "uncertain": 55,
+        "visible": 321,
+        "blurred_visible": 6,
+        "out_of_frame": 3,
+        "fully_occluded": 5
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 327,
+      "valid_tracknet_triplets": 302,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r023",
+      "frames": 129,
+      "xml_images": 129,
+      "statuses": {
+        "uncertain": 57,
+        "visible": 72
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 72,
+      "valid_tracknet_triplets": 68,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r024",
+      "frames": 450,
+      "xml_images": 450,
+      "statuses": {
+        "uncertain": 86,
+        "visible": 357,
+        "fully_occluded": 2,
+        "blurred_visible": 5
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 362,
+      "valid_tracknet_triplets": 332,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r025",
+      "frames": 189,
+      "xml_images": 189,
+      "statuses": {
+        "uncertain": 64,
+        "visible": 125
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 125,
+      "valid_tracknet_triplets": 114,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r026",
+      "frames": 216,
+      "xml_images": 216,
+      "statuses": {
+        "visible": 150,
+        "uncertain": 64,
+        "fully_occluded": 2
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 150,
+      "valid_tracknet_triplets": 142,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r027",
+      "frames": 270,
+      "xml_images": 270,
+      "statuses": {
+        "visible": 187,
+        "uncertain": 68,
+        "fully_occluded": 9,
+        "blurred_visible": 6
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 193,
+      "valid_tracknet_triplets": 189,
+      "errors": [],
+      "warnings": [
+        {
+          "split": "train",
+          "rally": "ytb_002_r027",
+          "frame": "000065.png",
+          "kind": "uncertain_with_box_ignored",
+          "detail": "Tentative box preserved; center and YOLO exporters ignore it."
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r028",
+      "frames": 90,
+      "xml_images": 90,
+      "statuses": {
+        "visible": 75,
+        "uncertain": 10,
+        "out_of_frame": 3,
+        "blurred_visible": 2
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 77,
+      "valid_tracknet_triplets": 75,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r029",
+      "frames": 510,
+      "xml_images": 510,
+      "statuses": {
+        "uncertain": 76,
+        "visible": 416,
+        "fully_occluded": 15,
+        "blurred_visible": 3
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 419,
+      "valid_tracknet_triplets": 412,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r030",
+      "frames": 120,
+      "xml_images": 120,
+      "statuses": {
+        "uncertain": 45,
+        "visible": 68,
+        "out_of_frame": 5,
+        "blurred_visible": 2
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 70,
+      "valid_tracknet_triplets": 70,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r031",
+      "frames": 210,
+      "xml_images": 210,
+      "statuses": {
+        "uncertain": 100,
+        "visible": 110
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 110,
+      "valid_tracknet_triplets": 98,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r032",
+      "frames": 120,
+      "xml_images": 120,
+      "statuses": {
+        "uncertain": 16,
+        "visible": 96,
+        "out_of_frame": 6,
+        "blurred_visible": 2
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 98,
+      "valid_tracknet_triplets": 96,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r033",
+      "frames": 120,
+      "xml_images": 120,
+      "statuses": {
+        "uncertain": 54,
+        "visible": 64,
+        "fully_occluded": 2
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 64,
+      "valid_tracknet_triplets": 60,
+      "errors": [],
+      "warnings": [
+        {
+          "split": "train",
+          "rally": "ytb_002_r033",
+          "frame": "000048.png",
+          "kind": "uncertain_with_box_ignored",
+          "detail": "Tentative box preserved; center and YOLO exporters ignore it."
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r034",
+      "frames": 186,
+      "xml_images": 186,
+      "statuses": {
+        "uncertain": 77,
+        "visible": 109
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 109,
+      "valid_tracknet_triplets": 101,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r035",
+      "frames": 216,
+      "xml_images": 216,
+      "statuses": {
+        "uncertain": 26,
+        "visible": 190
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 190,
+      "valid_tracknet_triplets": 180,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r036",
+      "frames": 195,
+      "xml_images": 195,
+      "statuses": {
+        "uncertain": 33,
+        "visible": 160,
+        "blurred_visible": 2
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 162,
+      "valid_tracknet_triplets": 154,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r037",
+      "frames": 360,
+      "xml_images": 360,
+      "statuses": {
+        "uncertain": 30,
+        "fully_occluded": 13,
+        "visible": 306,
+        "out_of_frame": 11
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 306,
+      "valid_tracknet_triplets": 314,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r038",
+      "frames": 450,
+      "xml_images": 450,
+      "statuses": {
+        "visible": 409,
+        "uncertain": 39,
+        "fully_occluded": 2
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 409,
+      "valid_tracknet_triplets": 386,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r039",
+      "frames": 210,
+      "xml_images": 210,
+      "statuses": {
+        "fully_occluded": 41,
+        "uncertain": 16,
+        "visible": 153
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 153,
+      "valid_tracknet_triplets": 181,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r040",
+      "frames": 246,
+      "xml_images": 246,
+      "statuses": {
+        "visible": 209,
+        "uncertain": 32,
+        "blurred_visible": 2,
+        "fully_occluded": 3
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 211,
+      "valid_tracknet_triplets": 193,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r041",
+      "frames": 150,
+      "xml_images": 150,
+      "statuses": {
+        "uncertain": 40,
+        "visible": 89,
+        "fully_occluded": 21
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 89,
+      "valid_tracknet_triplets": 94,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r042",
+      "frames": 180,
+      "xml_images": 180,
+      "statuses": {
+        "visible": 134,
+        "uncertain": 46
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 134,
+      "valid_tracknet_triplets": 121,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r043",
+      "frames": 516,
+      "xml_images": 516,
+      "statuses": {
+        "visible": 424,
+        "uncertain": 73,
+        "fully_occluded": 19
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 424,
+      "valid_tracknet_triplets": 397,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r044",
+      "frames": 210,
+      "xml_images": 210,
+      "statuses": {
+        "uncertain": 34,
+        "visible": 165,
+        "out_of_frame": 11
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 165,
+      "valid_tracknet_triplets": 168,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r045",
+      "frames": 240,
+      "xml_images": 240,
+      "statuses": {
+        "uncertain": 41,
+        "fully_occluded": 7,
+        "visible": 192
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 192,
+      "valid_tracknet_triplets": 189,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r046",
+      "frames": 126,
+      "xml_images": 126,
+      "statuses": {
+        "uncertain": 25,
+        "visible": 94,
+        "out_of_frame": 7
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 94,
+      "valid_tracknet_triplets": 96,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r047",
+      "frames": 135,
+      "xml_images": 135,
+      "statuses": {
+        "uncertain": 23,
+        "visible": 112
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 112,
+      "valid_tracknet_triplets": 106,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r048",
+      "frames": 255,
+      "xml_images": 255,
+      "statuses": {
+        "uncertain": 42,
+        "visible": 182,
+        "out_of_frame": 5,
+        "fully_occluded": 26
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 182,
+      "valid_tracknet_triplets": 201,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r049",
+      "frames": 225,
+      "xml_images": 225,
+      "statuses": {
+        "uncertain": 11,
+        "visible": 213,
+        "blurred_visible": 1
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 214,
+      "valid_tracknet_triplets": 206,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "val",
+      "video": "video_005",
+      "rally": "ytb_005_r001",
+      "frames": 525,
+      "xml_images": 525,
+      "statuses": {
+        "fully_occluded": 117,
+        "blurred_visible": 91,
+        "visible": 279,
+        "uncertain": 38
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 370,
+      "valid_tracknet_triplets": 450,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "val",
+      "video": "video_005",
+      "rally": "ytb_005_r003",
+      "frames": 147,
+      "xml_images": 147,
+      "statuses": {
+        "blurred_visible": 62,
+        "uncertain": 24,
+        "fully_occluded": 23,
+        "visible": 38
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 100,
+      "valid_tracknet_triplets": 101,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "val",
+      "video": "video_005",
+      "rally": "ytb_005_r005",
+      "frames": 261,
+      "xml_images": 261,
+      "statuses": {
+        "fully_occluded": 15,
+        "blurred_visible": 77,
+        "visible": 155,
+        "uncertain": 6,
+        "out_of_frame": 8
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 232,
+      "valid_tracknet_triplets": 244,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "val",
+      "video": "video_005",
+      "rally": "ytb_005_r007",
+      "frames": 221,
+      "xml_images": 221,
+      "statuses": {
+        "visible": 116,
+        "blurred_visible": 72,
+        "uncertain": 8,
+        "fully_occluded": 25
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 188,
+      "valid_tracknet_triplets": 203,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "val",
+      "video": "video_005",
+      "rally": "ytb_005_r008",
+      "frames": 261,
+      "xml_images": 261,
+      "statuses": {
+        "blurred_visible": 96,
+        "visible": 141,
+        "uncertain": 16,
+        "fully_occluded": 8
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 237,
+      "valid_tracknet_triplets": 225,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "val",
+      "video": "video_005",
+      "rally": "ytb_005_r009",
+      "frames": 624,
+      "xml_images": 624,
+      "statuses": {
+        "uncertain": 27,
+        "fully_occluded": 8,
+        "blurred_visible": 276,
+        "visible": 313
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 589,
+      "valid_tracknet_triplets": 569,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "val",
+      "video": "video_005",
+      "rally": "ytb_005_r014",
+      "frames": 300,
+      "xml_images": 300,
+      "statuses": {
+        "uncertain": 69,
+        "blurred_visible": 122,
+        "visible": 103,
+        "fully_occluded": 6
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 225,
+      "valid_tracknet_triplets": 199,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "val",
+      "video": "video_005",
+      "rally": "ytb_005_r015",
+      "frames": 149,
+      "xml_images": 149,
+      "statuses": {
+        "uncertain": 22,
+        "blurred_visible": 65,
+        "visible": 62
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 127,
+      "valid_tracknet_triplets": 121,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "val",
+      "video": "video_005",
+      "rally": "ytb_005_r018",
+      "frames": 210,
+      "xml_images": 210,
+      "statuses": {
+        "uncertain": 81,
+        "blurred_visible": 59,
+        "visible": 65,
+        "fully_occluded": 5
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 124,
+      "valid_tracknet_triplets": 120,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "val",
+      "video": "video_005",
+      "rally": "ytb_005_r020",
+      "frames": 177,
+      "xml_images": 177,
+      "statuses": {
+        "blurred_visible": 71,
+        "uncertain": 13,
+        "visible": 90,
+        "fully_occluded": 3
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 161,
+      "valid_tracknet_triplets": 154,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "val",
+      "video": "video_005",
+      "rally": "ytb_005_r022",
+      "frames": 360,
+      "xml_images": 360,
+      "statuses": {
+        "blurred_visible": 143,
+        "uncertain": 72,
+        "visible": 141,
+        "fully_occluded": 4
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 284,
+      "valid_tracknet_triplets": 271,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "val",
+      "video": "video_005",
+      "rally": "ytb_005_r024",
+      "frames": 150,
+      "xml_images": 150,
+      "statuses": {
+        "blurred_visible": 70,
+        "visible": 74,
+        "uncertain": 5,
+        "fully_occluded": 1
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 144,
+      "valid_tracknet_triplets": 135,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "val",
+      "video": "video_005",
+      "rally": "ytb_005_r025",
+      "frames": 176,
+      "xml_images": 176,
+      "statuses": {
+        "blurred_visible": 111,
+        "uncertain": 19,
+        "fully_occluded": 10,
+        "visible": 36
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 147,
+      "valid_tracknet_triplets": 145,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "val",
+      "video": "video_005",
+      "rally": "ytb_005_r027",
+      "frames": 287,
+      "xml_images": 287,
+      "statuses": {
+        "blurred_visible": 85,
+        "visible": 129,
+        "uncertain": 20,
+        "fully_occluded": 31,
+        "out_of_frame": 22
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 214,
+      "valid_tracknet_triplets": 248,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "val",
+      "video": "video_005",
+      "rally": "ytb_005_r028",
+      "frames": 330,
+      "xml_images": 330,
+      "statuses": {
+        "blurred_visible": 128,
+        "visible": 187,
+        "uncertain": 11,
+        "fully_occluded": 4
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 315,
+      "valid_tracknet_triplets": 300,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "val",
+      "video": "video_005",
+      "rally": "ytb_005_r030",
+      "frames": 262,
+      "xml_images": 262,
+      "statuses": {
+        "visible": 164,
+        "blurred_visible": 82,
+        "uncertain": 16
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 246,
+      "valid_tracknet_triplets": 232,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "val",
+      "video": "video_005",
+      "rally": "ytb_005_r035",
+      "frames": 135,
+      "xml_images": 135,
+      "statuses": {
+        "fully_occluded": 12,
+        "uncertain": 22,
+        "blurred_visible": 58,
+        "visible": 42,
+        "out_of_frame": 1
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 100,
+      "valid_tracknet_triplets": 105,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "val",
+      "video": "video_005",
+      "rally": "ytb_005_r036",
+      "frames": 342,
+      "xml_images": 342,
+      "statuses": {
+        "blurred_visible": 99,
+        "uncertain": 19,
+        "visible": 224
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 323,
+      "valid_tracknet_triplets": 307,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "val",
+      "video": "video_005",
+      "rally": "ytb_005_r037",
+      "frames": 212,
+      "xml_images": 212,
+      "statuses": {
+        "visible": 127,
+        "blurred_visible": 75,
+        "uncertain": 10
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 202,
+      "valid_tracknet_triplets": 190,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r001",
+      "frames": 119,
+      "xml_images": 119,
+      "statuses": {
+        "out_of_frame": 30,
+        "fully_occluded": 33,
+        "uncertain": 4,
+        "visible": 48,
+        "blurred_visible": 4
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 52,
+      "valid_tracknet_triplets": 107,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r002",
+      "frames": 225,
+      "xml_images": 225,
+      "statuses": {
+        "fully_occluded": 25,
+        "visible": 154,
+        "uncertain": 14,
+        "out_of_frame": 25,
+        "blurred_visible": 7
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 161,
+      "valid_tracknet_triplets": 193,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r003",
+      "frames": 120,
+      "xml_images": 120,
+      "statuses": {
+        "out_of_frame": 33,
+        "uncertain": 36,
+        "fully_occluded": 4,
+        "visible": 44,
+        "blurred_visible": 3
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 47,
+      "valid_tracknet_triplets": 74,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r004",
+      "frames": 255,
+      "xml_images": 255,
+      "statuses": {
+        "visible": 182,
+        "uncertain": 40,
+        "fully_occluded": 11,
+        "out_of_frame": 19,
+        "blurred_visible": 3
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 185,
+      "valid_tracknet_triplets": 190,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r005",
+      "frames": 315,
+      "xml_images": 315,
+      "statuses": {
+        "out_of_frame": 25,
+        "fully_occluded": 94,
+        "uncertain": 35,
+        "visible": 161
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 161,
+      "valid_tracknet_triplets": 251,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r006",
+      "frames": 90,
+      "xml_images": 90,
+      "statuses": {
+        "uncertain": 28,
+        "fully_occluded": 3,
+        "visible": 42,
+        "out_of_frame": 17
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 42,
+      "valid_tracknet_triplets": 52,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r007",
+      "frames": 180,
+      "xml_images": 180,
+      "statuses": {
+        "visible": 101,
+        "uncertain": 42,
+        "fully_occluded": 17,
+        "out_of_frame": 18,
+        "blurred_visible": 2
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 103,
+      "valid_tracknet_triplets": 120,
+      "errors": [],
+      "warnings": [
+        {
+          "split": "train",
+          "rally": "ytb_008_r007",
+          "frame": "000044.jpg",
+          "kind": "uncertain_with_box_ignored",
+          "detail": "Tentative box preserved; center and YOLO exporters ignore it."
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r008",
+      "frames": 105,
+      "xml_images": 105,
+      "statuses": {
+        "fully_occluded": 32,
+        "uncertain": 6,
+        "visible": 47,
+        "out_of_frame": 20
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 47,
+      "valid_tracknet_triplets": 90,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r009",
+      "frames": 165,
+      "xml_images": 165,
+      "statuses": {
+        "fully_occluded": 7,
+        "uncertain": 18,
+        "visible": 118,
+        "out_of_frame": 22
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 118,
+      "valid_tracknet_triplets": 135,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r010",
+      "frames": 99,
+      "xml_images": 99,
+      "statuses": {
+        "out_of_frame": 31,
+        "uncertain": 27,
+        "visible": 38,
+        "blurred_visible": 3
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 41,
+      "valid_tracknet_triplets": 64,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r011",
+      "frames": 174,
+      "xml_images": 174,
+      "statuses": {
+        "visible": 104,
+        "uncertain": 37,
+        "out_of_frame": 20,
+        "blurred_visible": 13
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 117,
+      "valid_tracknet_triplets": 118,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r012",
+      "frames": 150,
+      "xml_images": 150,
+      "statuses": {
+        "fully_occluded": 19,
+        "uncertain": 23,
+        "blurred_visible": 5,
+        "visible": 83,
+        "out_of_frame": 20
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 88,
+      "valid_tracknet_triplets": 119,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r013",
+      "frames": 120,
+      "xml_images": 120,
+      "statuses": {
+        "out_of_frame": 26,
+        "uncertain": 57,
+        "visible": 34,
+        "blurred_visible": 3
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 37,
+      "valid_tracknet_triplets": 55,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r014",
+      "frames": 345,
+      "xml_images": 345,
+      "statuses": {
+        "visible": 277,
+        "uncertain": 25,
+        "out_of_frame": 34,
+        "blurred_visible": 6,
+        "fully_occluded": 3
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 283,
+      "valid_tracknet_triplets": 304,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r015",
+      "frames": 330,
+      "xml_images": 330,
+      "statuses": {
+        "fully_occluded": 36,
+        "visible": 247,
+        "uncertain": 21,
+        "out_of_frame": 17,
+        "blurred_visible": 9
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 256,
+      "valid_tracknet_triplets": 289,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r017",
+      "frames": 165,
+      "xml_images": 165,
+      "statuses": {
+        "out_of_frame": 24,
+        "fully_occluded": 41,
+        "uncertain": 10,
+        "visible": 90
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 90,
+      "valid_tracknet_triplets": 137,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r018",
+      "frames": 255,
+      "xml_images": 255,
+      "statuses": {
+        "visible": 192,
+        "uncertain": 23,
+        "out_of_frame": 19,
+        "fully_occluded": 18,
+        "blurred_visible": 3
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 195,
+      "valid_tracknet_triplets": 210,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r019",
+      "frames": 270,
+      "xml_images": 270,
+      "statuses": {
+        "out_of_frame": 28,
+        "fully_occluded": 22,
+        "uncertain": 15,
+        "visible": 203,
+        "blurred_visible": 2
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 205,
+      "valid_tracknet_triplets": 235,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r020",
+      "frames": 465,
+      "xml_images": 465,
+      "statuses": {
+        "visible": 351,
+        "uncertain": 45,
+        "out_of_frame": 22,
+        "blurred_visible": 21,
+        "fully_occluded": 26
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 372,
+      "valid_tracknet_triplets": 387,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r021",
+      "frames": 120,
+      "xml_images": 120,
+      "statuses": {
+        "fully_occluded": 32,
+        "uncertain": 8,
+        "visible": 76,
+        "blurred_visible": 4
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 80,
+      "valid_tracknet_triplets": 104,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r022",
+      "frames": 300,
+      "xml_images": 300,
+      "statuses": {
+        "fully_occluded": 48,
+        "uncertain": 21,
+        "visible": 227,
+        "blurred_visible": 4
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 231,
+      "valid_tracknet_triplets": 256,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r023",
+      "frames": 90,
+      "xml_images": 90,
+      "statuses": {
+        "fully_occluded": 13,
+        "uncertain": 3,
+        "visible": 70,
+        "blurred_visible": 4
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 74,
+      "valid_tracknet_triplets": 83,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r024",
+      "frames": 240,
+      "xml_images": 240,
+      "statuses": {
+        "fully_occluded": 14,
+        "uncertain": 17,
+        "visible": 198,
+        "blurred_visible": 11
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 209,
+      "valid_tracknet_triplets": 198,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r025",
+      "frames": 165,
+      "xml_images": 165,
+      "statuses": {
+        "visible": 130,
+        "fully_occluded": 13,
+        "uncertain": 10,
+        "blurred_visible": 7,
+        "out_of_frame": 5
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 137,
+      "valid_tracknet_triplets": 147,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r026",
+      "frames": 180,
+      "xml_images": 180,
+      "statuses": {
+        "out_of_frame": 4,
+        "uncertain": 9,
+        "fully_occluded": 38,
+        "visible": 125,
+        "blurred_visible": 4
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 129,
+      "valid_tracknet_triplets": 157,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r027",
+      "frames": 114,
+      "xml_images": 114,
+      "statuses": {
+        "uncertain": 5,
+        "visible": 104,
+        "blurred_visible": 4,
+        "fully_occluded": 1
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 108,
+      "valid_tracknet_triplets": 104,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r029",
+      "frames": 492,
+      "xml_images": 492,
+      "statuses": {
+        "visible": 420,
+        "out_of_frame": 10,
+        "uncertain": 22,
+        "blurred_visible": 19,
+        "fully_occluded": 21
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 439,
+      "valid_tracknet_triplets": 437,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r030",
+      "frames": 183,
+      "xml_images": 183,
+      "statuses": {
+        "visible": 156,
+        "blurred_visible": 6,
+        "fully_occluded": 14,
+        "uncertain": 7
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 162,
+      "valid_tracknet_triplets": 161,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r031",
+      "frames": 90,
+      "xml_images": 90,
+      "statuses": {
+        "uncertain": 17,
+        "visible": 73
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 73,
+      "valid_tracknet_triplets": 71,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r060",
+      "frames": 540,
+      "xml_images": 540,
+      "statuses": {
+        "visible": 452,
+        "uncertain": 45,
+        "out_of_frame": 15,
+        "blurred_visible": 19,
+        "fully_occluded": 9
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 471,
+      "valid_tracknet_triplets": 448,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r061",
+      "frames": 150,
+      "xml_images": 150,
+      "statuses": {
+        "fully_occluded": 9,
+        "visible": 116,
+        "uncertain": 5,
+        "out_of_frame": 17,
+        "blurred_visible": 3
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 119,
+      "valid_tracknet_triplets": 135,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r062",
+      "frames": 114,
+      "xml_images": 114,
+      "statuses": {
+        "uncertain": 16,
+        "visible": 88,
+        "out_of_frame": 10
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 88,
+      "valid_tracknet_triplets": 86,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r063",
+      "frames": 87,
+      "xml_images": 87,
+      "statuses": {
+        "visible": 75,
+        "blurred_visible": 9,
+        "uncertain": 3
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 84,
+      "valid_tracknet_triplets": 79,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r064",
+      "frames": 96,
+      "xml_images": 96,
+      "statuses": {
+        "visible": 95,
+        "uncertain": 1
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 95,
+      "valid_tracknet_triplets": 91,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r065",
+      "frames": 117,
+      "xml_images": 117,
+      "statuses": {
+        "visible": 109,
+        "blurred_visible": 7,
+        "fully_occluded": 1
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 116,
+      "valid_tracknet_triplets": 115,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r066",
+      "frames": 90,
+      "xml_images": 90,
+      "statuses": {
+        "visible": 78,
+        "blurred_visible": 4,
+        "uncertain": 1,
+        "out_of_frame": 7
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 82,
+      "valid_tracknet_triplets": 85,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r067",
+      "frames": 78,
+      "xml_images": 78,
+      "statuses": {
+        "visible": 74,
+        "blurred_visible": 4
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 78,
+      "valid_tracknet_triplets": 76,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r068",
+      "frames": 294,
+      "xml_images": 294,
+      "statuses": {
+        "visible": 264,
+        "blurred_visible": 14,
+        "out_of_frame": 5,
+        "uncertain": 9,
+        "fully_occluded": 2
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 278,
+      "valid_tracknet_triplets": 270,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r069",
+      "frames": 99,
+      "xml_images": 99,
+      "statuses": {
+        "visible": 85,
+        "blurred_visible": 10,
+        "out_of_frame": 3,
+        "uncertain": 1
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 95,
+      "valid_tracknet_triplets": 94,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r070",
+      "frames": 279,
+      "xml_images": 279,
+      "statuses": {
+        "visible": 263,
+        "blurred_visible": 12,
+        "uncertain": 4
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 275,
+      "valid_tracknet_triplets": 265,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r071",
+      "frames": 171,
+      "xml_images": 171,
+      "statuses": {
+        "visible": 164,
+        "blurred_visible": 6,
+        "uncertain": 1
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 170,
+      "valid_tracknet_triplets": 166,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r072",
+      "frames": 315,
+      "xml_images": 315,
+      "statuses": {
+        "uncertain": 13,
+        "visible": 266,
+        "blurred_visible": 6,
+        "fully_occluded": 30
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 272,
+      "valid_tracknet_triplets": 286,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r074",
+      "frames": 156,
+      "xml_images": 156,
+      "statuses": {
+        "visible": 140,
+        "blurred_visible": 9,
+        "fully_occluded": 2,
+        "uncertain": 5
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 149,
+      "valid_tracknet_triplets": 143,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r075",
+      "frames": 642,
+      "xml_images": 642,
+      "statuses": {
+        "uncertain": 25,
+        "visible": 560,
+        "fully_occluded": 19,
+        "blurred_visible": 28,
+        "out_of_frame": 10
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 588,
+      "valid_tracknet_triplets": 587,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r076",
+      "frames": 282,
+      "xml_images": 282,
+      "statuses": {
+        "visible": 257,
+        "blurred_visible": 5,
+        "uncertain": 8,
+        "fully_occluded": 12
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 262,
+      "valid_tracknet_triplets": 262,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r077",
+      "frames": 153,
+      "xml_images": 153,
+      "statuses": {
+        "visible": 120,
+        "fully_occluded": 26,
+        "uncertain": 7
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 120,
+      "valid_tracknet_triplets": 136,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r079",
+      "frames": 291,
+      "xml_images": 291,
+      "statuses": {
+        "visible": 254,
+        "out_of_frame": 20,
+        "blurred_visible": 2,
+        "uncertain": 15
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 256,
+      "valid_tracknet_triplets": 253,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r080",
+      "frames": 198,
+      "xml_images": 198,
+      "statuses": {
+        "fully_occluded": 3,
+        "uncertain": 8,
+        "visible": 141,
+        "out_of_frame": 44,
+        "blurred_visible": 2
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 143,
+      "valid_tracknet_triplets": 177,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r081",
+      "frames": 120,
+      "xml_images": 120,
+      "statuses": {
+        "visible": 94,
+        "out_of_frame": 21,
+        "blurred_visible": 1,
+        "uncertain": 4
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 95,
+      "valid_tracknet_triplets": 108,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r083",
+      "frames": 222,
+      "xml_images": 222,
+      "statuses": {
+        "visible": 185,
+        "out_of_frame": 19,
+        "uncertain": 7,
+        "blurred_visible": 11
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 196,
+      "valid_tracknet_triplets": 200,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r084",
+      "frames": 186,
+      "xml_images": 186,
+      "statuses": {
+        "visible": 125,
+        "out_of_frame": 19,
+        "uncertain": 16,
+        "blurred_visible": 9,
+        "fully_occluded": 17
+      },
+      "center_export_passed": true,
+      "yolo_export_passed": true,
+      "positive_frames": 134,
+      "valid_tracknet_triplets": 151,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "errors": [],
+  "warnings": [
+    {
+      "split": "train",
+      "rally": "ytb_002_r014",
+      "frame": "000012.png",
+      "kind": "uncertain_with_box_ignored",
+      "detail": "Tentative box preserved; center and YOLO exporters ignore it."
+    },
+    {
+      "split": "train",
+      "rally": "ytb_002_r027",
+      "frame": "000065.png",
+      "kind": "uncertain_with_box_ignored",
+      "detail": "Tentative box preserved; center and YOLO exporters ignore it."
+    },
+    {
+      "split": "train",
+      "rally": "ytb_002_r033",
+      "frame": "000048.png",
+      "kind": "uncertain_with_box_ignored",
+      "detail": "Tentative box preserved; center and YOLO exporters ignore it."
+    },
+    {
+      "split": "train",
+      "rally": "ytb_008_r007",
+      "frame": "000044.jpg",
+      "kind": "uncertain_with_box_ignored",
+      "detail": "Tentative box preserved; center and YOLO exporters ignore it."
+    }
+  ],
+  "decoded_repaired_frames": 123,
+  "images_preserved": 38133,
+  "test_xml_unchanged": true,
+  "source_backups_verified": true,
+  "totals_by_split": {
+    "train": {
+      "rallies": 100,
+      "frames": 23000,
+      "positive_frames": 18124,
+      "valid_tracknet_triplets": 18400,
+      "statuses": {
+        "fully_occluded": 1032,
+        "uncertain": 3062,
+        "visible": 17623,
+        "blurred_visible": 501,
+        "out_of_frame": 782
+      }
+    },
+    "val": {
+      "rallies": 19,
+      "frames": 5129,
+      "positive_frames": 4328,
+      "valid_tracknet_triplets": 4319,
+      "statuses": {
+        "fully_occluded": 272,
+        "blurred_visible": 1842,
+        "visible": 2486,
+        "uncertain": 498,
+        "out_of_frame": 31
+      }
+    },
+    "test": {
+      "rallies": 19,
+      "frames": 5004,
+      "positive_frames": 4016,
+      "valid_tracknet_triplets": 4421,
+      "statuses": {
+        "fully_occluded": 318,
+        "visible": 2494,
+        "uncertain": 302,
+        "blurred_visible": 1522,
+        "out_of_frame": 368
+      }
+    }
+  }
+}

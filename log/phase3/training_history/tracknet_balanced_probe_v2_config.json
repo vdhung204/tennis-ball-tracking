@@ -1,0 +1,41 @@
+{
+  "model": "tracknet",
+  "run_name": "tracknet_balanced_probe_v2",
+  "initial_checkpoint": "/content/drive/MyDrive/datasets/tennis_dataset/tracknetv2_run_01/epoch04.pt",
+  "baseline_val_f1": 0.7858325901388712,
+  "epochs": 3,
+  "batch": 8,
+  "seed": 42,
+  "input_size": [
+    512,
+    288
+  ],
+  "optimizer": "Adadelta lr0.3",
+  "optimizer_initialization": "fresh fine-tuning optimizer",
+  "loss": "binary focal gamma2 mean",
+  "augmentation": {
+    "horizontal_flip": 0.5,
+    "brightness": [
+      0.85,
+      1.15
+    ],
+    "contrast": [
+      0.85,
+      1.15
+    ],
+    "motion_blur_probability": 0.15,
+    "motion_blur_kernel": 3,
+    "synchronized_three_frames": true
+  },
+  "sampler": {
+    "blurred_sequence_weight": 2.5,
+    "empty_target_weight": 1.5,
+    "other_weight": 1.0
+  },
+  "selection": "validation point F1; keep original baseline if none improves",
+  "test_used": false,
+  "training_memory_format": "channels_last",
+  "validation_memory_format": "contiguous canonical",
+  "cudnn_benchmark": true,
+  "amp_overflow_policy": "skip update, halve loss scale, stop after 3 consecutive or over 10 skips per epoch"
+}

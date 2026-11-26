@@ -1,0 +1,13 @@
+{
+  "title": "Ch\u1ecdn \u0111\u1ee7 c\u00e1c epoch tr\u00ean validation, c\u1ed1 \u0111\u1ecbnh c\u1ea5u h\u00ecnh r\u1ed3i ch\u1ea5m test",
+  "started": 1795589521.4949098,
+  "command": [
+    "python3",
+    "/content/phase2_tools/phase3_evaluation.py",
+    "--stage",
+    "validation_then_test"
+  ],
+  "stage": "complete",
+  "seconds": 1785.525251865387,
+  "log_path": "/content/drive/MyDrive/tennis_cv_experiments_v3/logs/1c453c777ba049f68f7f1723e49b967f.log"
+}

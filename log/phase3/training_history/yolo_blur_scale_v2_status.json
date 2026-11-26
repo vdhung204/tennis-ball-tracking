@@ -1,0 +1,11 @@
+{
+  "stage": "complete",
+  "model": "yolo",
+  "run_name": "yolo_blur_scale_v2",
+  "timestamp": 1795586901.8373375,
+  "completed_epochs": 3,
+  "best_f1": 0.8094756932749523,
+  "best_epoch": 0,
+  "improved_over_baseline": false,
+  "elapsed_seconds": 4501.332884550095
+}

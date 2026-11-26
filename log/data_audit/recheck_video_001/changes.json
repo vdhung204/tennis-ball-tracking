@@ -1,0 +1,126 @@
+[
+  {
+    "rally": "ytb_001_r017",
+    "frame": "000038.png",
+    "before": {
+      "frame": "000038.png",
+      "status": "fully_occluded",
+      "box": [
+        1475.49,
+        472.64,
+        1487.88,
+        489.84
+      ]
+    },
+    "after": {
+      "frame": "000038.png",
+      "status": "visible",
+      "box": [
+        1475.49,
+        472.64,
+        1487.88,
+        489.84
+      ]
+    }
+  },
+  {
+    "rally": "ytb_001_r017",
+    "frame": "000039.png",
+    "before": {
+      "frame": "000039.png",
+      "status": "fully_occluded",
+      "box": [
+        1472.55,
+        475.28,
+        1486.33,
+        491.7
+      ]
+    },
+    "after": {
+      "frame": "000039.png",
+      "status": "visible",
+      "box": [
+        1472.55,
+        475.28,
+        1486.33,
+        491.7
+      ]
+    }
+  },
+  {
+    "rally": "ytb_001_r017",
+    "frame": "000040.png",
+    "before": {
+      "frame": "000040.png",
+      "status": "fully_occluded",
+      "box": [
+        1468.68,
+        481.16,
+        1481.53,
+        495.57
+      ]
+    },
+    "after": {
+      "frame": "000040.png",
+      "status": "visible",
+      "box": [
+        1468.68,
+        481.16,
+        1481.53,
+        495.57
+      ]
+    }
+  },
+  {
+    "rally": "ytb_001_r017",
+    "frame": "000041.png",
+    "before": {
+      "frame": "000041.png",
+      "status": "fully_occluded",
+      "box": [
+        1465.27,
+        488.6,
+        1478.9,
+        503.0
+      ]
+    },
+    "after": {
+      "frame": "000041.png",
+      "status": "visible",
+      "box": [
+        1465.27,
+        488.6,
+        1478.9,
+        503.0
+      ]
+    }
+  },
+  {
+    "rally": "ytb_001_r018",
+    "frame": "000000.png",
+    "before": {
+      "frame": "000000.png",
+      "status": "unreviewed",
+      "box": null
+    },
+    "after": {
+      "frame": "000000.png",
+      "status": "fully_occluded",
+      "box": null
+    }
+  },
+  {
+    "rally": "ytb_001_r019",
+    "frame": "000016.png",
+    "before": {
+      "frame": "000016.png",
+      "status": "unreviewed",
+      "box": null
+    },
+    "after": {
+      "frame": "000016.png",
+      "status": "uncertain",
+      "box": null
+    }
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "checkpoint_epoch": 4,
+  "selection_split": "val",
+  "match_radius_px": 5.0,
+  "threshold": 0.5345213711261749,
+  "val_precision": 0.8685987619583568,
+  "val_recall": 0.7170731707317073,
+  "val_f1": 0.7855961318233872,
+  "checkpoint_file": "epoch04.pt",
+  "preprocessing": "OpenCV INTER_LINEAR matching training"
+}

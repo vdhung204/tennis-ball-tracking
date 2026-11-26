@@ -1,0 +1,12 @@
+{
+  "checkpoint": "/content/phase2_runs/cnn_balanced_probe_v2/weights/epoch01.pt",
+  "sha256": "a973efe3a58f7a9ad0946247fae0011af2674a4c7926d5e7e603f07644fa3d29",
+  "frames": 5129,
+  "split": "val",
+  "imgsz": 512,
+  "batch": 8,
+  "players": false,
+  "model": "cnn",
+  "preprocessing": "cached OpenCV RGB INTER_LINEAR 512x288",
+  "annotation_sha256": "6458d9b767f1d0029d48a341db654dd8913b189ddea2f0aeccddd0530d9b2445"
+}

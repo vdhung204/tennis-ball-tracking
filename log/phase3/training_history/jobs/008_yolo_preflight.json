@@ -1,0 +1,14 @@
+{
+  "title": "YOLO: ki\u1ec3m tra transfer, augmentation v\u00e0 train/val tr\u00ean t\u1eadp nh\u1ecf",
+  "started": 1795570234.9480476,
+  "command": [
+    "python3",
+    "/content/phase2_tools/train_yolo_phase2.py",
+    "--smoke",
+    "--batch",
+    "16"
+  ],
+  "stage": "complete",
+  "seconds": 60.859249114990234,
+  "log_path": "/content/drive/MyDrive/tennis_cv_experiments_v3/logs/6eb6f059a4d340d6b24b386302c8dc08.log"
+}

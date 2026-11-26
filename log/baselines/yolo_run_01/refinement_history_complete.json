@@ -1,0 +1,178 @@
+[
+  {
+    "split": "val",
+    "checkpoint": "/content/yolo_workspace/runs/refine_low_lr/weights/last.pt",
+    "imgsz": 1280,
+    "batch": 16,
+    "confidence_floor": 0.001,
+    "selected": {
+      "threshold": 0.2081298828125,
+      "tolerance_px": 5.0,
+      "tp": 3280,
+      "fp": 1074,
+      "fn": 1025,
+      "tn": 102,
+      "precision": 0.7533302710151585,
+      "recall": 0.7619047619047619,
+      "f1": 0.757593255572237,
+      "frames": 4602
+    },
+    "at_05": {
+      "threshold": 0.5,
+      "tolerance_px": 5.0,
+      "tp": 2557,
+      "fp": 618,
+      "fn": 1748,
+      "tn": 208,
+      "precision": 0.8053543307086615,
+      "recall": 0.5939605110336817,
+      "f1": 0.6836898395721925,
+      "frames": 4602
+    },
+    "threshold_source": "validation",
+    "protocol": "highest-confidence box center; common causal-window frames; wrong-location=FP+FN",
+    "epoch": 1,
+    "phase": "refine_low_lr",
+    "native_metrics": {
+      "metrics/precision(B)": 0.66013,
+      "metrics/recall(B)": 0.58018,
+      "metrics/mAP50(B)": 0.56233,
+      "metrics/mAP50-95(B)": 0.20558,
+      "val/box_loss": 2.63024,
+      "val/cls_loss": 1.417,
+      "val/dfl_loss": 0.66751
+    }
+  },
+  {
+    "split": "val",
+    "checkpoint": "/content/yolo_workspace/runs/refine_low_lr/weights/last.pt",
+    "imgsz": 1280,
+    "batch": 16,
+    "confidence_floor": 0.001,
+    "selected": {
+      "threshold": 0.036895751953125,
+      "tolerance_px": 5.0,
+      "tp": 3491,
+      "fp": 1111,
+      "fn": 814,
+      "tn": 0,
+      "precision": 0.7585832246849196,
+      "recall": 0.8109175377468061,
+      "f1": 0.7838778488829011,
+      "frames": 4602
+    },
+    "at_05": {
+      "threshold": 0.5,
+      "tolerance_px": 5.0,
+      "tp": 2590,
+      "fp": 592,
+      "fn": 1715,
+      "tn": 160,
+      "precision": 0.813953488372093,
+      "recall": 0.6016260162601627,
+      "f1": 0.6918659008948844,
+      "frames": 4602
+    },
+    "threshold_source": "validation",
+    "protocol": "highest-confidence box center; common causal-window frames; wrong-location=FP+FN",
+    "epoch": 2,
+    "phase": "refine_low_lr",
+    "native_metrics": {
+      "metrics/precision(B)": 0.6766,
+      "metrics/recall(B)": 0.61247,
+      "metrics/mAP50(B)": 0.55624,
+      "metrics/mAP50-95(B)": 0.20277,
+      "val/box_loss": 2.62641,
+      "val/cls_loss": 1.36658,
+      "val/dfl_loss": 0.6689
+    }
+  },
+  {
+    "split": "val",
+    "checkpoint": "/content/yolo_workspace/runs/refine_low_lr/weights/last.pt",
+    "imgsz": 1280,
+    "batch": 16,
+    "confidence_floor": 0.001,
+    "selected": {
+      "threshold": 0.021942138671875,
+      "tolerance_px": 5.0,
+      "tp": 3605,
+      "fp": 997,
+      "fn": 700,
+      "tn": 0,
+      "precision": 0.7833550630160799,
+      "recall": 0.8373983739837398,
+      "f1": 0.8094756932749523,
+      "frames": 4602
+    },
+    "at_05": {
+      "threshold": 0.5,
+      "tolerance_px": 5.0,
+      "tp": 2509,
+      "fp": 480,
+      "fn": 1796,
+      "tn": 174,
+      "precision": 0.8394111743057879,
+      "recall": 0.5828106852497097,
+      "f1": 0.6879627090759528,
+      "frames": 4602
+    },
+    "threshold_source": "validation",
+    "protocol": "highest-confidence box center; common causal-window frames; wrong-location=FP+FN",
+    "epoch": 3,
+    "phase": "refine_low_lr",
+    "native_metrics": {
+      "metrics/precision(B)": 0.72429,
+      "metrics/recall(B)": 0.59219,
+      "metrics/mAP50(B)": 0.6085,
+      "metrics/mAP50-95(B)": 0.235,
+      "val/box_loss": 2.57082,
+      "val/cls_loss": 1.3218,
+      "val/dfl_loss": 0.66346
+    }
+  },
+  {
+    "split": "val",
+    "checkpoint": "/content/yolo_workspace/runs/refine_low_lr/weights/last.pt",
+    "imgsz": 1280,
+    "batch": 16,
+    "confidence_floor": 0.001,
+    "selected": {
+      "threshold": 0.045013427734375,
+      "tolerance_px": 5.0,
+      "tp": 3502,
+      "fp": 1100,
+      "fn": 803,
+      "tn": 0,
+      "precision": 0.7609734897870492,
+      "recall": 0.8134727061556329,
+      "f1": 0.7863478163242393,
+      "frames": 4602
+    },
+    "at_05": {
+      "threshold": 0.5,
+      "tolerance_px": 5.0,
+      "tp": 2732,
+      "fp": 708,
+      "fn": 1573,
+      "tn": 130,
+      "precision": 0.7941860465116279,
+      "recall": 0.6346109175377468,
+      "f1": 0.7054874112330536,
+      "frames": 4602
+    },
+    "threshold_source": "validation",
+    "protocol": "highest-confidence box center; common causal-window frames; wrong-location=FP+FN",
+    "epoch": 4,
+    "phase": "refine_low_lr",
+    "native_metrics": {
+      "metrics/precision(B)": 0.66592,
+      "metrics/recall(B)": 0.60374,
+      "metrics/mAP50(B)": 0.58787,
+      "metrics/mAP50-95(B)": 0.23135,
+      "val/box_loss": 2.53484,
+      "val/cls_loss": 1.57167,
+      "val/dfl_loss": 0.66229
+    }
+  }
+]

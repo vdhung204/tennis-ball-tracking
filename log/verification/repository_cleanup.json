@@ -1,0 +1,63 @@
+{
+  "completed_on": "2026-11-26",
+  "purpose": "Report and demo repository cleanup requested by user",
+  "result": "passed",
+  "removed_files": 3331,
+  "removed_bytes_gross": 1276090921,
+  "project_files_before": 2418,
+  "project_files_after": 396,
+  "count_scope": "Project code, report, checkpoint and demo files; excludes raw data, local venv, .git, .codex and generated outputs",
+  "approximate_reclaimed_bytes": 1236491971,
+  "retained_evidence_artifacts": 283,
+  "retained_checkpoints": {
+    "cnn": 3,
+    "tracknet": 3,
+    "yolo": 3
+  },
+  "native_checkpoint_and_tracker_bytes_unchanged": true,
+  "common_validation_reports_unchanged": true,
+  "frozen_selection_unchanged": true,
+  "rally_exports_consolidated": 304,
+  "categories_removed": [
+    "Repeated extracted archives",
+    "Backup copies of code and notebooks",
+    "Transfer/recovery administration and chat transcripts",
+    "Derived outputs and prediction caches",
+    "Temporary Drive downloads and retired checkpoint copy"
+  ],
+  "categories_kept": [
+    "Current source and experiment code",
+    "Nine selected native checkpoints and tracker configs",
+    "Common validation/test evidence and training histories",
+    "Baseline metrics and consolidated predictions",
+    "Checkpoint metadata including full 8-epoch CNN history",
+    "Final annotation/split audits",
+    "Selected report figures and four demo videos",
+    "Raw source dataset and local Python environment"
+  ],
+  "tests": {
+    "passed": 24,
+    "failed": 0
+  },
+  "demo_smoke": [
+    {
+      "model": "cnn",
+      "passed": true,
+      "output_frames": 3,
+      "annotations_used_for_inference": false
+    },
+    {
+      "model": "tracknet",
+      "passed": true,
+      "output_frames": 3,
+      "annotations_used_for_inference": false
+    },
+    {
+      "model": "yolo",
+      "passed": true,
+      "output_frames": 3,
+      "annotations_used_for_inference": false
+    }
+  ],
+  "local_markdown_links_verified": 50
+}

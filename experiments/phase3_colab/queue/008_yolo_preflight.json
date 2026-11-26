@@ -1,0 +1,23 @@
+{
+  "title": "YOLO: kiểm tra transfer, augmentation và train/val trên tập nhỏ",
+  "command": [
+    "python3",
+    "/content/phase2_tools/train_yolo_phase2.py",
+    "--smoke",
+    "--batch",
+    "16"
+  ],
+  "configuration": {
+    "train_images": 64,
+    "val_images": 32,
+    "epochs": 1,
+    "test_used": false
+  },
+  "artifacts": [
+    {
+      "kind": "image",
+      "path": "/content/phase2_runs/ultralytics/yolo_blur_scale_smoke/train_batch0.jpg"
+    }
+  ],
+  "cwd": "/content/phase2_tools"
+}

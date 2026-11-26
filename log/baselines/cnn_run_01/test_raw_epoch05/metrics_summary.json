@@ -1,0 +1,22 @@
+{
+  "checkpoint_epoch": 5,
+  "score_threshold": 0.5,
+  "match_radius_px": 5.0,
+  "target_width": 512,
+  "target_height": 288,
+  "output_channel": 2,
+  "roi": "none",
+  "rally_count": 19,
+  "predicted_frames": 4966,
+  "tp": 1701,
+  "fp": 171,
+  "fn": 2298,
+  "tn": 628,
+  "location_errors": 125,
+  "ignored": 293,
+  "evaluated_frames": 4673,
+  "precision": 0.9086538461538461,
+  "recall": 0.4253563390847712,
+  "f1": 0.5794583546244251,
+  "mean_tp_error_px": 1.2501476832981748
+}

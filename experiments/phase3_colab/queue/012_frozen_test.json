@@ -1,0 +1,15 @@
+{
+  "title": "Chọn đủ các epoch trên validation, cố định cấu hình rồi chấm test",
+  "command": [
+    "python3",
+    "/content/phase2_tools/phase3_evaluation.py",
+    "--stage",
+    "validation_then_test"
+  ],
+  "configuration": {
+    "frozen_validation_selection_required": true,
+    "test_used_for_tuning": false,
+    "validate_all_saved_epochs_before_test": true
+  },
+  "cwd": "/content/phase2_tools"
+}

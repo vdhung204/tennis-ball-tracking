@@ -1,0 +1,58 @@
+{
+  "method": "raw",
+  "raw_threshold": 0.9886682629585266,
+  "parameters": null,
+  "max_gap": 0,
+  "validation_selected": {
+    "threshold": 0.9886682629585266,
+    "tolerance_px": 5.0,
+    "tp": 3768,
+    "fp": 355,
+    "fn": 537,
+    "tn": 207,
+    "precision": 0.9138976473441669,
+    "recall": 0.8752613240418119,
+    "f1": 0.8941623160892264,
+    "frames": 4602
+  },
+  "validation_raw": {
+    "threshold": 0.9886682629585266,
+    "tolerance_px": 5.0,
+    "tp": 3768,
+    "fp": 355,
+    "fn": 537,
+    "tn": 207,
+    "precision": 0.9138976473441669,
+    "recall": 0.8752613240418119,
+    "f1": 0.8941623160892264,
+    "frames": 4602
+  },
+  "selection_split": "val",
+  "input_cache": "/content/phase3_evaluation/caches/cnn_finetuned_val.jsonl",
+  "cache_metadata": {
+    "checkpoint": "/content/phase2_runs/cnn_balanced_probe_v2/weights/best.pt",
+    "sha256": "6e64ef62ecfaf02ee15a9dabb6cd490bee6c1a6948aa793469c809c466e5ccbf",
+    "frames": 5129,
+    "split": "val",
+    "imgsz": 512,
+    "batch": 8,
+    "players": false,
+    "model": "cnn",
+    "preprocessing": "cached OpenCV RGB INTER_LINEAR 512x288",
+    "annotation_sha256": "6458d9b767f1d0029d48a341db654dd8913b189ddea2f0aeccddd0530d9b2445"
+  },
+  "confidence_grid": [
+    0.02,
+    0.06,
+    0.12,
+    0.4943341314792633,
+    0.7909346103668213,
+    0.9886682629585266
+  ],
+  "confidence_calibration": "shared floors [.02,.06,.12] plus validation raw threshold times [.5,.8,1.]",
+  "search_version": "shared_floors_and_raw_threshold_anchors_v2",
+  "interpolation_policy": {
+    "minimum_validation_examples": 20,
+    "minimum_validation_precision": 0.8
+  }
+}

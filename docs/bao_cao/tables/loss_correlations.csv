@@ -1,0 +1,4 @@
+model,n,pearson_r
+CNN weighted BCE,8,0.8648312734091822
+TrackNetV2 focal,5,0.7893542527376272
+YOLO classification,6,-0.6465222903542359

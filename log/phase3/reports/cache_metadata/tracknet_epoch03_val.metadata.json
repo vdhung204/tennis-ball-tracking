@@ -1,0 +1,12 @@
+{
+  "checkpoint": "/content/phase2_runs/tracknet_balanced_probe_v2/weights/epoch03.pt",
+  "sha256": "44ccce8c1fb9d2d64ab2fe2163e0b0a9b88f0073a51fc342463f1bd8588a48f3",
+  "frames": 5129,
+  "split": "val",
+  "imgsz": 512,
+  "batch": 8,
+  "players": false,
+  "model": "tracknet",
+  "preprocessing": "cached OpenCV RGB INTER_LINEAR 512x288",
+  "annotation_sha256": "6458d9b767f1d0029d48a341db654dd8913b189ddea2f0aeccddd0530d9b2445"
+}

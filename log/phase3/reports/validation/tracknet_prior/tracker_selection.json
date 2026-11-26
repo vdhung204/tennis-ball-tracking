@@ -1,0 +1,63 @@
+{
+  "method": "temporal",
+  "raw_threshold": 0.5368592739105225,
+  "parameters": {
+    "min_conf": 0.429487419128418,
+    "acceleration_weight": 0.6,
+    "motion_weight": 0.8,
+    "color_weight": 0.4
+  },
+  "max_gap": 0,
+  "validation_selected": {
+    "threshold": 0.0,
+    "tolerance_px": 5.0,
+    "tp": 3537,
+    "fp": 549,
+    "fn": 768,
+    "tn": 179,
+    "precision": 0.8656387665198237,
+    "recall": 0.821602787456446,
+    "f1": 0.8430461208437612,
+    "frames": 4602
+  },
+  "validation_raw": {
+    "threshold": 0.5368592739105225,
+    "tolerance_px": 5.0,
+    "tp": 3084,
+    "fp": 460,
+    "fn": 1221,
+    "tn": 210,
+    "precision": 0.8702031602708804,
+    "recall": 0.716376306620209,
+    "f1": 0.7858325901388712,
+    "frames": 4602
+  },
+  "selection_split": "val",
+  "input_cache": "/content/phase3_evaluation/caches/tracknet_prior_val.jsonl",
+  "cache_metadata": {
+    "checkpoint": "/content/drive/MyDrive/datasets/tennis_dataset/tracknetv2_run_01/epoch04.pt",
+    "sha256": "a0f665bc727146595ea47fe4c931655ae9a0a36e65cb4418460f017e2457d35f",
+    "frames": 5129,
+    "split": "val",
+    "imgsz": 512,
+    "batch": 8,
+    "players": false,
+    "model": "tracknet",
+    "preprocessing": "cached OpenCV RGB INTER_LINEAR 512x288",
+    "annotation_sha256": "6458d9b767f1d0029d48a341db654dd8913b189ddea2f0aeccddd0530d9b2445"
+  },
+  "confidence_grid": [
+    0.02,
+    0.06,
+    0.12,
+    0.26842963695526123,
+    0.429487419128418,
+    0.5368592739105225
+  ],
+  "confidence_calibration": "shared floors [.02,.06,.12] plus validation raw threshold times [.5,.8,1.]",
+  "search_version": "shared_floors_and_raw_threshold_anchors_v2",
+  "interpolation_policy": {
+    "minimum_validation_examples": 20,
+    "minimum_validation_precision": 0.8
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "method": "temporal",
+  "raw_threshold": 0.9697853922843933,
+  "parameters": {
+    "min_conf": 0.7758283138275147,
+    "acceleration_weight": 0.2,
+    "motion_weight": 0.0,
+    "color_weight": 0.4
+  },
+  "max_gap": 0,
+  "validation_selected": {
+    "threshold": 0.0,
+    "tolerance_px": 5.0,
+    "tp": 3596,
+    "fp": 487,
+    "fn": 709,
+    "tn": 178,
+    "precision": 0.8807249571393583,
+    "recall": 0.835307781649245,
+    "f1": 0.8574153552694326,
+    "frames": 4602
+  },
+  "validation_raw": {
+    "threshold": 0.9697853922843933,
+    "tolerance_px": 5.0,
+    "tp": 3483,
+    "fp": 604,
+    "fn": 822,
+    "tn": 174,
+    "precision": 0.8522143381453389,
+    "recall": 0.8090592334494774,
+    "f1": 0.8300762631077216,
+    "frames": 4602
+  },
+  "selection_split": "val",
+  "input_cache": "/content/phase3_evaluation/caches/cnn_prior_val.jsonl",
+  "cache_metadata": {
+    "checkpoint": "/content/drive/MyDrive/datasets/tennis_dataset/cnn_run_02_aug_ft05/epoch01_after_train.pt",
+    "sha256": "91d18c44db4a3980bae4ff66df30b62865cfcdf35268889aa889944dd2ef2984",
+    "frames": 5129,
+    "split": "val",
+    "imgsz": 512,
+    "batch": 8,
+    "players": false,
+    "model": "cnn",
+    "preprocessing": "cached OpenCV RGB INTER_LINEAR 512x288",
+    "annotation_sha256": "6458d9b767f1d0029d48a341db654dd8913b189ddea2f0aeccddd0530d9b2445"
+  },
+  "confidence_grid": [
+    0.02,
+    0.06,
+    0.12,
+    0.48489269614219666,
+    0.7758283138275147,
+    0.9697853922843933
+  ],
+  "confidence_calibration": "shared floors [.02,.06,.12] plus validation raw threshold times [.5,.8,1.]",
+  "search_version": "shared_floors_and_raw_threshold_anchors_v2",
+  "interpolation_policy": {
+    "minimum_validation_examples": 20,
+    "minimum_validation_precision": 0.8
+  }
+}

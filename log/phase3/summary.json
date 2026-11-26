@@ -1,0 +1,235 @@
+{
+  "stage": "evaluation_complete",
+  "comparison": [
+    {
+      "model": "cnn",
+      "role": "baseline",
+      "case": "cnn_prior",
+      "validation_raw_f1": 0.8300762631077216,
+      "validation_tracked_f1": 0.8574153552694326,
+      "test_raw_f1": 0.5340746054519369,
+      "test_tracked_f1": 0.6573265205208505,
+      "test_precision": 0.9642166344294004,
+      "test_recall": 0.498624656164041,
+      "test_fn": 2005,
+      "test_fp": 74,
+      "interpolated_frames": 0
+    },
+    {
+      "model": "cnn",
+      "role": "case",
+      "case": "cnn_finetuned",
+      "validation_raw_f1": 0.8941623160892264,
+      "validation_tracked_f1": 0.8941623160892264,
+      "test_raw_f1": 0.6380429355966051,
+      "test_tracked_f1": 0.6380429355966051,
+      "test_precision": 0.9537313432835821,
+      "test_recall": 0.47936984246061515,
+      "test_fn": 2082,
+      "test_fp": 93,
+      "interpolated_frames": 0
+    },
+    {
+      "model": "tracknet",
+      "role": "baseline",
+      "case": "tracknet_prior",
+      "validation_raw_f1": 0.7858325901388712,
+      "validation_tracked_f1": 0.8430461208437612,
+      "test_raw_f1": 0.34411704100556356,
+      "test_tracked_f1": 0.5529445073612684,
+      "test_precision": 0.6371941272430669,
+      "test_recall": 0.4883720930232558,
+      "test_fn": 2046,
+      "test_fp": 1112,
+      "interpolated_frames": 0
+    },
+    {
+      "model": "tracknet",
+      "role": "case",
+      "case": "tracknet_prior",
+      "validation_raw_f1": 0.7858325901388712,
+      "validation_tracked_f1": 0.8430461208437612,
+      "test_raw_f1": 0.34411704100556356,
+      "test_tracked_f1": 0.5529445073612684,
+      "test_precision": 0.6371941272430669,
+      "test_recall": 0.4883720930232558,
+      "test_fn": 2046,
+      "test_fp": 1112,
+      "interpolated_frames": 0
+    },
+    {
+      "model": "yolo",
+      "role": "baseline",
+      "case": "yolo_prior",
+      "validation_raw_f1": 0.8094756932749523,
+      "validation_tracked_f1": 0.9426781704290274,
+      "test_raw_f1": 0.5971552555448408,
+      "test_tracked_f1": 0.8057008368200836,
+      "test_precision": 0.8443409153192656,
+      "test_recall": 0.7704426106526632,
+      "test_fn": 918,
+      "test_fp": 568,
+      "interpolated_frames": 0
+    },
+    {
+      "model": "yolo",
+      "role": "case",
+      "case": "yolo_epoch02",
+      "validation_raw_f1": 0.7897159537442461,
+      "validation_tracked_f1": 0.9454673390406942,
+      "test_raw_f1": 0.5623599701269604,
+      "test_tracked_f1": 0.7537149146945514,
+      "test_precision": 0.8378709085347201,
+      "test_recall": 0.6849212303075769,
+      "test_fn": 1260,
+      "test_fp": 530,
+      "interpolated_frames": 0
+    }
+  ],
+  "selection": {
+    "selection_split": "val",
+    "test_used_for_selection": false,
+    "minimum_validation_gain": 0.002,
+    "recall_must_not_drop_below_baseline": true,
+    "models": {
+      "cnn": {
+        "case": {
+          "tag": "cnn_finetuned",
+          "model": "cnn",
+          "baseline": false,
+          "checkpoint": "/content/phase2_runs/cnn_balanced_probe_v2/weights/best.pt",
+          "sha256": "6e64ef62ecfaf02ee15a9dabb6cd490bee6c1a6948aa793469c809c466e5ccbf"
+        },
+        "baseline": {
+          "tag": "cnn_prior",
+          "model": "cnn",
+          "baseline": true,
+          "checkpoint": "/content/drive/MyDrive/datasets/tennis_dataset/cnn_run_02_aug_ft05/epoch01_after_train.pt",
+          "sha256": "91d18c44db4a3980bae4ff66df30b62865cfcdf35268889aa889944dd2ef2984"
+        },
+        "selection": "/content/phase3_evaluation/validation/cnn_finetuned/tracker_selection.json",
+        "validation": {
+          "threshold": 0.9886682629585266,
+          "tolerance_px": 5.0,
+          "tp": 3768,
+          "fp": 355,
+          "fn": 537,
+          "tn": 207,
+          "precision": 0.9138976473441669,
+          "recall": 0.8752613240418119,
+          "f1": 0.8941623160892264,
+          "frames": 4602
+        },
+        "baseline_validation": {
+          "threshold": 0.0,
+          "tolerance_px": 5.0,
+          "tp": 3596,
+          "fp": 487,
+          "fn": 709,
+          "tn": 178,
+          "precision": 0.8807249571393583,
+          "recall": 0.835307781649245,
+          "f1": 0.8574153552694326,
+          "frames": 4602
+        },
+        "retained_baseline": false
+      },
+      "tracknet": {
+        "case": {
+          "tag": "tracknet_prior",
+          "model": "tracknet",
+          "baseline": true,
+          "checkpoint": "/content/drive/MyDrive/datasets/tennis_dataset/tracknetv2_run_01/epoch04.pt",
+          "sha256": "a0f665bc727146595ea47fe4c931655ae9a0a36e65cb4418460f017e2457d35f"
+        },
+        "baseline": {
+          "tag": "tracknet_prior",
+          "model": "tracknet",
+          "baseline": true,
+          "checkpoint": "/content/drive/MyDrive/datasets/tennis_dataset/tracknetv2_run_01/epoch04.pt",
+          "sha256": "a0f665bc727146595ea47fe4c931655ae9a0a36e65cb4418460f017e2457d35f"
+        },
+        "selection": "/content/phase3_evaluation/validation/tracknet_prior/tracker_selection.json",
+        "validation": {
+          "threshold": 0.0,
+          "tolerance_px": 5.0,
+          "tp": 3537,
+          "fp": 549,
+          "fn": 768,
+          "tn": 179,
+          "precision": 0.8656387665198237,
+          "recall": 0.821602787456446,
+          "f1": 0.8430461208437612,
+          "frames": 4602
+        },
+        "baseline_validation": {
+          "threshold": 0.0,
+          "tolerance_px": 5.0,
+          "tp": 3537,
+          "fp": 549,
+          "fn": 768,
+          "tn": 179,
+          "precision": 0.8656387665198237,
+          "recall": 0.821602787456446,
+          "f1": 0.8430461208437612,
+          "frames": 4602
+        },
+        "retained_baseline": true
+      },
+      "yolo": {
+        "case": {
+          "tag": "yolo_epoch02",
+          "model": "yolo",
+          "baseline": false,
+          "checkpoint": "/content/phase2_runs/yolo_blur_scale_v2/weights/epoch02.pt",
+          "sha256": "6ff2132ae99dbbf97f296dde2e5bacc4f1a035554003e09dd5389600e09bfc96"
+        },
+        "baseline": {
+          "tag": "yolo_prior",
+          "model": "yolo",
+          "baseline": true,
+          "checkpoint": "/content/yolo_workspace/refine_low_lr_best_point_f1.pt",
+          "sha256": "e2d3b90939e73cb514867666bd6468039638ff61d11ac0bd284128a3a4c590c8"
+        },
+        "selection": "/content/phase3_evaluation/validation/yolo_epoch02/tracker_selection.json",
+        "validation": {
+          "threshold": 0.0,
+          "tolerance_px": 5.0,
+          "tp": 4031,
+          "fp": 191,
+          "fn": 274,
+          "tn": 209,
+          "precision": 0.9547607768829939,
+          "recall": 0.9363530778164925,
+          "f1": 0.9454673390406942,
+          "frames": 4602
+        },
+        "baseline_validation": {
+          "threshold": 0.0,
+          "tolerance_px": 5.0,
+          "tp": 3988,
+          "fp": 168,
+          "fn": 317,
+          "tn": 214,
+          "precision": 0.9595765158806545,
+          "recall": 0.9263646922183507,
+          "f1": 0.9426781704290274,
+          "frames": 4602
+        },
+        "retained_baseline": false
+      }
+    },
+    "frozen_at": 1795590547.4287658,
+    "protocol": "5px at 512x288; wrong localization counts FP+FN; common causal mask",
+    "input_budget": {
+      "cnn": "3 RGB frames, 512x288",
+      "tracknet": "3 RGB frames, 512x288",
+      "yolo": "1 RGB frame, 1280 inference"
+    },
+    "tracking": "offline association uses future frames; no ground-truth coordinates or statuses used in association"
+  },
+  "completed_at": 1795591443.5157967,
+  "court": "manual calibration, unchanged",
+  "players": "COCO YOLO11s person model, unchanged",
+  "heldout_test_policy": "All winners/configurations frozen before test; no retuning after seeing test"
+}

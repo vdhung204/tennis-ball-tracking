@@ -1,0 +1,21 @@
+{
+  "title": "YOLO: fine-tune 3 epoch với motion blur nhẹ và scale augmentation",
+  "command": [
+    "python3",
+    "/content/phase2_tools/train_yolo_phase2.py",
+    "--epochs",
+    "3",
+    "--batch",
+    "16"
+  ],
+  "configuration": {
+    "imgsz": 1280,
+    "batch": 16,
+    "epochs": 3,
+    "lr0": 5e-05,
+    "motion_blur_probability": 0.15,
+    "checkpoint_policy": "Lưu mọi epoch; giữ baseline nếu validation point F1 không cải thiện",
+    "test_used": false
+  },
+  "cwd": "/content/phase2_tools"
+}

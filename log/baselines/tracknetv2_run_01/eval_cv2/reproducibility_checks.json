@@ -1,0 +1,11 @@
+{
+  "exported_definitions": 11,
+  "fresh_namespace_import": true,
+  "checkpoint_state_loaded_strictly": true,
+  "forward_shape": [
+    1,
+    3,
+    32,
+    64
+  ]
+}

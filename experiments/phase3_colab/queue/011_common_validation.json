@@ -1,0 +1,16 @@
+{
+  "title": "So sánh các checkpoint và chọn tracking trên validation",
+  "command": [
+    "python3",
+    "/content/phase2_tools/phase3_evaluation.py",
+    "--stage",
+    "validation"
+  ],
+  "configuration": {
+    "selection_split": "val",
+    "test_used": false,
+    "minimum_f1_gain": 0.002,
+    "recall_must_not_drop": true
+  },
+  "cwd": "/content/phase2_tools"
+}

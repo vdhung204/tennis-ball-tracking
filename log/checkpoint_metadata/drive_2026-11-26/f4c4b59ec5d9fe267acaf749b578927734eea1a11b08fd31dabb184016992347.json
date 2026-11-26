@@ -1,0 +1,52 @@
+{
+  "source": "MyDrive/datasets/tennis_dataset/cnn_run_01/best.pt",
+  "drive_id": "19lPwMd-nYJSb5Am9IT5aUeBtDTVZczVo",
+  "drive_url": "https://drive.google.com/file/d/19lPwMd-nYJSb5Am9IT5aUeBtDTVZczVo/view?usp=drivesdk",
+  "sha256": "f4c4b59ec5d9fe267acaf749b578927734eea1a11b08fd31dabb184016992347",
+  "metadata": {
+    "epoch": 5,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.06073022772887033,
+        "val_loss": 0.006639365662509477,
+        "seconds": 5566.907227615
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.0026883425226032673,
+        "val_loss": 0.004864934336277198,
+        "seconds": 5779.982374002
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.0015586756395603752,
+        "val_loss": 0.0039193207882774915,
+        "seconds": 5474.414947708
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.0012515993973394634,
+        "val_loss": 0.003386986316478755,
+        "seconds": 5474.509186031999
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.0009899216569149007,
+        "val_loss": 0.0032246339086647474,
+        "seconds": 5522.226689723
+      }
+    ],
+    "config": {
+      "model_name": "TennisBallCNN",
+      "target_width": 512,
+      "target_height": 288,
+      "heatmap_radius": 2.5,
+      "pos_weight": 100.0,
+      "learning_rate": 0.0001,
+      "batch_size": 4,
+      "seed": 42
+    },
+    "best_val_loss": 0.0032246339086647474
+  }
+}

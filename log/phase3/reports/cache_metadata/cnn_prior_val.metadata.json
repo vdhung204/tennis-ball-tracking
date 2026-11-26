@@ -1,0 +1,12 @@
+{
+  "checkpoint": "/content/drive/MyDrive/datasets/tennis_dataset/cnn_run_02_aug_ft05/epoch01_after_train.pt",
+  "sha256": "91d18c44db4a3980bae4ff66df30b62865cfcdf35268889aa889944dd2ef2984",
+  "frames": 5129,
+  "split": "val",
+  "imgsz": 512,
+  "batch": 8,
+  "players": false,
+  "model": "cnn",
+  "preprocessing": "cached OpenCV RGB INTER_LINEAR 512x288",
+  "annotation_sha256": "6458d9b767f1d0029d48a341db654dd8913b189ddea2f0aeccddd0530d9b2445"
+}

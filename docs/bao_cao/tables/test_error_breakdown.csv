@@ -1,0 +1,6 @@
+﻿tag,label,method,frames,positive_frames,negative_frames,correct_location,wrong_location,missed_positive,false_alarm,true_negative
+cnn_prior,CNN baseline,temporal,4673,3999,674,1994,55,1950,19,655
+cnn_finetuned,CNN được chọn,raw,4673,3999,674,1917,77,2005,16,658
+tracknet_prior,TrackNetV2 giữ baseline,temporal,4673,3999,674,1953,878,1168,234,440
+yolo_prior,YOLO11s baseline,temporal,4673,3999,674,3081,365,553,203,471
+yolo_epoch02,YOLO11s được chọn,temporal,4673,3999,674,2739,345,915,185,489

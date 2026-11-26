@@ -1,0 +1,11 @@
+{
+  "stage": "complete",
+  "model": "tracknet",
+  "run_name": "tracknet_balanced_probe_v2",
+  "timestamp": 1795548473.1878474,
+  "completed_epochs": 3,
+  "best_f1": 0.8032827654812236,
+  "best_epoch": 2,
+  "improved_over_baseline": true,
+  "best_checkpoint": "/content/drive/MyDrive/tennis_cv_experiments_v2/tracknet_balanced_probe_v2/weights/best.pt"
+}

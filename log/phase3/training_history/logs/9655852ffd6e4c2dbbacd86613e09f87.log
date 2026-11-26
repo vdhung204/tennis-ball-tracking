@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "dry_run": false,
+  "annotation_sha256": "6458d9b767f1d0029d48a341db654dd8913b189ddea2f0aeccddd0530d9b2445",
+  "source_root": "/content/tennis_data/dataset_ball_tennis",
+  "classes": {
+    "0": "tennis_ball"
+  },
+  "splits": {
+    "train": {
+      "total_frames": 23000,
+      "fully_occluded": 1032,
+      "comparison_frames": 19807,
+      "yolo_images": 19938,
+      "negative_images": 1814,
+      "uncertain": 3062,
+      "visible": 17623,
+      "positive_images": 18124,
+      "blurred_visible": 501,
+      "out_of_frame": 782
+    },
+    "val": {
+      "total_frames": 5129,
+      "fully_occluded": 272,
+      "comparison_frames": 4602,
+      "yolo_images": 4631,
+      "negative_images": 303,
+      "blurred_visible": 1842,
+      "positive_images": 4328,
+      "visible": 2486,
+      "uncertain": 498,
+      "out_of_frame": 31
+    },
+    "test": {
+      "total_frames": 5004,
+      "fully_occluded": 318,
+      "comparison_frames": 4673,
+      "yolo_images": 4702,
+      "negative_images": 686,
+      "visible": 2494,
+      "positive_images": 4016,
+      "uncertain": 302,
+      "blurred_visible": 1522,
+      "out_of_frame": 368
+    }
+  },
+  "label_policy": "visible/blurred boxes; empty labels for fully_occluded/out_of_frame; uncertain omitted",
+  "comparison_policy": "same causal-window eligible non-uncertain target frames as CNN/TrackNet"
+}

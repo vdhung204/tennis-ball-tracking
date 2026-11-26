@@ -1,0 +1,62 @@
+{
+  "epoch": 2,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.0012522251710280492,
+      "train_seconds": 948.4974291324615,
+      "val_f1": 0.878318064364576,
+      "val_precision": 0.8883345212639582,
+      "val_recall": 0.8685249709639954,
+      "val_threshold": 0.9713473320007324
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.0010866885399952045,
+      "train_seconds": 983.2096180915833
+    }
+  ],
+  "config": {
+    "model": "cnn",
+    "run_name": "cnn_balanced_probe_v2",
+    "initial_checkpoint": "/content/drive/MyDrive/datasets/tennis_dataset/cnn_run_02_aug_ft05/epoch01_after_train.pt",
+    "baseline_val_f1": 0.8300762631077216,
+    "epochs": 3,
+    "batch": 8,
+    "seed": 42,
+    "input_size": [
+      512,
+      288
+    ],
+    "optimizer": "Adam lr5e-5",
+    "optimizer_initialization": "fresh fine-tuning optimizer",
+    "loss": "weighted BCE pos_weight100",
+    "augmentation": {
+      "horizontal_flip": 0.5,
+      "brightness": [
+        0.85,
+        1.15
+      ],
+      "contrast": [
+        0.85,
+        1.15
+      ],
+      "motion_blur_probability": 0.15,
+      "motion_blur_kernel": 3,
+      "synchronized_three_frames": true
+    },
+    "sampler": {
+      "blurred_sequence_weight": 2.5,
+      "empty_target_weight": 1.5,
+      "other_weight": 1.0
+    },
+    "selection": "validation point F1; keep original baseline if none improves",
+    "test_used": false,
+    "training_memory_format": "channels_last",
+    "validation_memory_format": "contiguous canonical",
+    "cudnn_benchmark": true
+  },
+  "best_f1": 0.878318064364576,
+  "best_epoch": 1,
+  "validation_pending": true
+}

@@ -1,0 +1,142 @@
+{
+  "protocol": {
+    "checkpoint_epoch": 4,
+    "checkpoint_file": "epoch04.pt",
+    "high_threshold": 0.5345213711261749,
+    "low_threshold": 0.25,
+    "max_gap_frames": 3,
+    "acceleration_sigma": 4.0,
+    "measurement_sigma": 2.0,
+    "gate_squared": 9.0,
+    "match_radius_px": 5.0,
+    "output_channel": 2,
+    "width": 512,
+    "height": 288,
+    "preprocessing": "OpenCV INTER_LINEAR matching training",
+    "support_rule": "raw high-score detections OR Kalman-accepted measurements",
+    "emit_estimated_points_as_detections": false,
+    "selection_split": "val",
+    "support_improved_validation": true
+  },
+  "validation_comparison": [
+    {
+      "method": "raw_validation_threshold",
+      "tp": 3087,
+      "fp": 467,
+      "fn": 1218,
+      "precision": 0.8685987619583568,
+      "recall": 0.7170731707317073,
+      "f1": 0.7855961318233872
+    },
+    {
+      "method": "kalman_support",
+      "tp": 3283,
+      "fp": 683,
+      "fn": 1022,
+      "precision": 0.8277861825516893,
+      "recall": 0.7626016260162601,
+      "f1": 0.7938580582759037
+    }
+  ],
+  "test_comparison": [
+    {
+      "method": "raw_threshold_0.5",
+      "tp": 920,
+      "fp": 34,
+      "fn": 3079,
+      "precision": 0.9643605870020965,
+      "recall": 0.23005751437859465,
+      "f1": 0.37149202503533213
+    },
+    {
+      "method": "raw_validation_threshold",
+      "tp": 844,
+      "fp": 20,
+      "fn": 3155,
+      "precision": 0.9768518518518519,
+      "recall": 0.2110527631907977,
+      "f1": 0.347110836931935
+    },
+    {
+      "method": "kalman_support",
+      "tp": 1277,
+      "fp": 92,
+      "fn": 2722,
+      "precision": 0.9327976625273923,
+      "recall": 0.3193298324581145,
+      "f1": 0.47578241430700446
+    }
+  ],
+  "test_diagnostics": {
+    "evaluated_frames": 4673,
+    "ignored_frames": 293,
+    "positive_frames": 3999,
+    "near_target_below_threshold": 1411,
+    "positive_frames_wrong_peak": 1744
+  },
+  "validation_checkpoint_comparison": [
+    {
+      "epoch": 1,
+      "threshold": 0.4408453553915024,
+      "f1_at_05": 0.5429025423728814,
+      "precision_selected": 0.5929322902616672,
+      "recall_selected": 0.510569105691057,
+      "f1_selected": 0.5486769845232152
+    },
+    {
+      "epoch": 2,
+      "threshold": 0.519094705581665,
+      "f1_at_05": 0.6874620706396407,
+      "precision_selected": 0.7321661876143193,
+      "recall_selected": 0.6508710801393728,
+      "f1_selected": 0.6891293654697491
+    },
+    {
+      "epoch": 3,
+      "threshold": 0.5428935885429382,
+      "f1_at_05": 0.7591545834357336,
+      "precision_selected": 0.8488964346349746,
+      "recall_selected": 0.6968641114982579,
+      "f1_selected": 0.7654037504783774
+    },
+    {
+      "epoch": 4,
+      "threshold": 0.5345213711261749,
+      "f1_at_05": 0.7832359159308544,
+      "precision_selected": 0.8685987619583568,
+      "recall_selected": 0.7170731707317073,
+      "f1_selected": 0.7855961318233872
+    },
+    {
+      "epoch": 5,
+      "threshold": 0.5093067586421967,
+      "f1_at_05": 0.773582554517134,
+      "precision_selected": 0.8408041293126868,
+      "recall_selected": 0.718931475029036,
+      "f1_selected": 0.7751064362634611
+    }
+  ],
+  "preview": {
+    "file": "tracking_preview_30fps.mp4",
+    "rally": "ytb_001_r006",
+    "playback_fps": 30,
+    "selection": "median raw test rally F1; illustrative only",
+    "estimated_points": "visual only; excluded from detection metrics"
+  },
+  "versions": {
+    "python": "3.13.16",
+    "torch": "2.14.1+cu130",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "opencv": "4.14.0",
+    "pillow": "11.3.0"
+  },
+  "artifacts": [
+    "pipeline_definitions.py",
+    "validation_f1.png",
+    "loss_curves.png",
+    "test_metrics.png",
+    "test_examples.png",
+    "tracking_preview_30fps.mp4"
+  ]
+}

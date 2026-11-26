@@ -1,0 +1,48 @@
+{
+  "split": "val",
+  "raw": {
+    "threshold": 0.48157572746276855,
+    "tolerance_px": 5.0,
+    "tp": 3343,
+    "fp": 724,
+    "fn": 962,
+    "tn": 151,
+    "precision": 0.8219818047701009,
+    "recall": 0.7765389082462253,
+    "f1": 0.7986144290492116,
+    "frames": 4602
+  },
+  "tracked": {
+    "threshold": 0.0,
+    "tolerance_px": 5.0,
+    "tp": 3617,
+    "fp": 658,
+    "fn": 688,
+    "tn": 125,
+    "precision": 0.8460818713450292,
+    "recall": 0.8401858304297328,
+    "f1": 0.8431235431235431,
+    "frames": 4602
+  },
+  "tracked_measured_only": {
+    "threshold": 0.0,
+    "tolerance_px": 5.0,
+    "tp": 3617,
+    "fp": 658,
+    "fn": 688,
+    "tn": 125,
+    "precision": 0.8460818713450292,
+    "recall": 0.8401858304297328,
+    "f1": 0.8431235431235431,
+    "frames": 4602
+  },
+  "interpolated_frames": 0,
+  "method": "temporal",
+  "parameters": {
+    "min_conf": 0.38526058197021484,
+    "acceleration_weight": 0.6,
+    "motion_weight": 0.8,
+    "color_weight": 0.4
+  },
+  "max_gap": 0
+}

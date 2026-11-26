@@ -1,0 +1,16 @@
+{
+  "title": "Tạo cache RGB cho validation/test để so sánh ba mô hình",
+  "command": [
+    "python3",
+    "/content/phase2_tools/prepare_heatmap_cache.py",
+    "--splits",
+    "val",
+    "test"
+  ],
+  "configuration": {
+    "frames": 10133,
+    "preprocessing": "deterministic OpenCV RGB resize",
+    "learned_transform": false
+  },
+  "cwd": "/content/phase2_tools"
+}

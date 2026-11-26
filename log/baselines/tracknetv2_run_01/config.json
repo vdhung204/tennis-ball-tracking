@@ -1,0 +1,20 @@
+{
+  "model_name": "TrackNetV2",
+  "conv_layers": 18,
+  "block_order": "Conv-ReLU-BN",
+  "initialization": "PyTorch defaults",
+  "input_width": 512,
+  "input_height": 288,
+  "sequence_length": 3,
+  "heatmap_radius": 2.5,
+  "batch_size": 4,
+  "loss": "binary focal loss, gamma=2, mean reduction",
+  "optimizer": "Adadelta",
+  "learning_rate": 1.0,
+  "rho": 0.95,
+  "eps": 1e-07,
+  "mixed_precision": true,
+  "train_sequences": 18400,
+  "val_sequences": 4319,
+  "seed": 42
+}

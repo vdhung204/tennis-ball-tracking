@@ -1,0 +1,1285 @@
+{
+  "scheme": "A",
+  "status": "APPLIED",
+  "train_videos": [
+    "video_002",
+    "video_008"
+  ],
+  "val_video": "video_005",
+  "test_video": "video_001",
+  "excluded_video": "video_005",
+  "frame_counts": {
+    "test": 5004,
+    "train": 23000,
+    "val": 5129,
+    "excluded": 5000
+  },
+  "rally_counts": {
+    "test": 19,
+    "train": 100,
+    "val": 19,
+    "excluded": 19
+  },
+  "rallies": [
+    {
+      "split": "test",
+      "video": "video_001",
+      "rally": "ytb_001_r001",
+      "frames": 177,
+      "xml_path": "data\\video_001\\annotations\\ytb_001_r001\\annotations.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "test",
+      "video": "video_001",
+      "rally": "ytb_001_r002",
+      "frames": 396,
+      "xml_path": "data\\video_001\\annotations\\ytb_001_r002\\annotations.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "test",
+      "video": "video_001",
+      "rally": "ytb_001_r003",
+      "frames": 191,
+      "xml_path": "data\\video_001\\annotations\\ytb_001_r003\\annotations.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "test",
+      "video": "video_001",
+      "rally": "ytb_001_r004",
+      "frames": 161,
+      "xml_path": "data\\video_001\\annotations\\ytb_001_r004\\annotations.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "test",
+      "video": "video_001",
+      "rally": "ytb_001_r005",
+      "frames": 168,
+      "xml_path": "data\\video_001\\annotations\\ytb_001_r005\\annotations.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "test",
+      "video": "video_001",
+      "rally": "ytb_001_r006",
+      "frames": 191,
+      "xml_path": "data\\video_001\\annotations\\ytb_001_r006\\annotations.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "test",
+      "video": "video_001",
+      "rally": "ytb_001_r008",
+      "frames": 363,
+      "xml_path": "data\\video_001\\annotations\\ytb_001_r008\\annotations.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "test",
+      "video": "video_001",
+      "rally": "ytb_001_r009",
+      "frames": 770,
+      "xml_path": "data\\video_001\\annotations\\ytb_001_r009\\annotations.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "test",
+      "video": "video_001",
+      "rally": "ytb_001_r010",
+      "frames": 152,
+      "xml_path": "data\\video_001\\annotations\\ytb_001_r010\\annotations.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "test",
+      "video": "video_001",
+      "rally": "ytb_001_r011",
+      "frames": 302,
+      "xml_path": "data\\video_001\\annotations\\ytb_001_r011\\annotations.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "test",
+      "video": "video_001",
+      "rally": "ytb_001_r012",
+      "frames": 293,
+      "xml_path": "data\\video_001\\annotations\\ytb_001_r012\\annotations.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "test",
+      "video": "video_001",
+      "rally": "ytb_001_r015",
+      "frames": 201,
+      "xml_path": "data\\video_001\\annotations\\ytb_001_r015\\annotations.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "test",
+      "video": "video_001",
+      "rally": "ytb_001_r016",
+      "frames": 278,
+      "xml_path": "data\\video_001\\annotations\\ytb_001_r016\\annotations.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "test",
+      "video": "video_001",
+      "rally": "ytb_001_r017",
+      "frames": 287,
+      "xml_path": "data\\video_001\\annotations\\ytb_001_r017\\annotations.xml",
+      "issue_frames_to_review": 4
+    },
+    {
+      "split": "test",
+      "video": "video_001",
+      "rally": "ytb_001_r018",
+      "frames": 167,
+      "xml_path": "data\\video_001\\annotations\\ytb_001_r018\\annotations.xml",
+      "issue_frames_to_review": 1
+    },
+    {
+      "split": "test",
+      "video": "video_001",
+      "rally": "ytb_001_r019",
+      "frames": 174,
+      "xml_path": "data\\video_001\\annotations\\ytb_001_r019\\annotations.xml",
+      "issue_frames_to_review": 1
+    },
+    {
+      "split": "test",
+      "video": "video_001",
+      "rally": "ytb_001_r020",
+      "frames": 206,
+      "xml_path": "data\\video_001\\annotations\\ytb_001_r020\\annotations.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "test",
+      "video": "video_001",
+      "rally": "ytb_001_r021",
+      "frames": 233,
+      "xml_path": "data\\video_001\\annotations\\ytb_001_r021\\annotations.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "test",
+      "video": "video_001",
+      "rally": "ytb_001_r022",
+      "frames": 294,
+      "xml_path": "data\\video_001\\annotations\\ytb_001_r022\\annotations.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r001",
+      "frames": 210,
+      "xml_path": "data\\video_002\\annotations\\ytb_002_r001\\annotations.xml",
+      "issue_frames_to_review": 2
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r002",
+      "frames": 120,
+      "xml_path": "data\\video_002\\annotations\\ytb_002_r002\\annotations.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r003",
+      "frames": 180,
+      "xml_path": "data\\video_002\\annotations\\ytb_002_r003\\annotations.xml",
+      "issue_frames_to_review": 1
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r004",
+      "frames": 330,
+      "xml_path": "data\\video_002\\annotations\\ytb_002_r004\\annotations.xml",
+      "issue_frames_to_review": 1
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r005",
+      "frames": 150,
+      "xml_path": "data\\video_002\\annotations\\ytb_002_r005\\annotations.xml",
+      "issue_frames_to_review": 3
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r006",
+      "frames": 210,
+      "xml_path": "data\\video_002\\annotations\\ytb_002_r006\\annotations.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r007",
+      "frames": 354,
+      "xml_path": "data\\video_002\\annotations\\ytb_002_r007\\annotations.xml",
+      "issue_frames_to_review": 52
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r008",
+      "frames": 420,
+      "xml_path": "data\\video_002\\annotations\\ytb_002_r008\\annotations.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r009",
+      "frames": 360,
+      "xml_path": "data\\video_002\\annotations\\ytb_002_r009\\annotations.xml",
+      "issue_frames_to_review": 1
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r010",
+      "frames": 570,
+      "xml_path": "data\\video_002\\annotations\\ytb_002_r010\\annotations.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r011",
+      "frames": 129,
+      "xml_path": "data\\video_002\\annotations\\ytb_002_r011\\annotations.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r012",
+      "frames": 582,
+      "xml_path": "data\\video_002\\annotations\\ytb_002_r012\\annotations.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r013",
+      "frames": 180,
+      "xml_path": "data\\video_002\\annotations\\ytb_002_r013\\annotations.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r014",
+      "frames": 120,
+      "xml_path": "data\\video_002\\annotations\\ytb_002_r014\\annotations.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r015",
+      "frames": 405,
+      "xml_path": "data\\video_002\\annotations\\ytb_002_r015\\annotations.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r016",
+      "frames": 105,
+      "xml_path": "data\\video_002\\annotations\\ytb_002_r016\\annotations.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r017",
+      "frames": 120,
+      "xml_path": "data\\video_002\\annotations\\ytb_002_r017\\annotations.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r018",
+      "frames": 240,
+      "xml_path": "data\\video_002\\annotations\\ytb_002_r018\\annotations.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r019",
+      "frames": 420,
+      "xml_path": "data\\video_002\\annotations\\ytb_002_r019\\annotations.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r020",
+      "frames": 240,
+      "xml_path": "data\\video_002\\annotations\\ytb_002_r020\\annotations.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r021",
+      "frames": 240,
+      "xml_path": "data\\video_002\\annotations\\ytb_002_r021\\annotations.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r022",
+      "frames": 390,
+      "xml_path": "data\\video_002\\annotations\\ytb_002_r022\\annotations.xml",
+      "issue_frames_to_review": 2
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r023",
+      "frames": 129,
+      "xml_path": "data\\video_002\\annotations\\ytb_002_r023\\annotations.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r024",
+      "frames": 450,
+      "xml_path": "data\\video_002\\annotations\\ytb_002_r024\\annotations.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r025",
+      "frames": 189,
+      "xml_path": "data\\video_002\\annotations\\ytb_002_r025\\annotations.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r026",
+      "frames": 216,
+      "xml_path": "data\\video_002\\annotations\\ytb_002_r026\\annotations.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r027",
+      "frames": 270,
+      "xml_path": "data\\video_002\\annotations\\ytb_002_r027\\annotations.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r028",
+      "frames": 90,
+      "xml_path": "data\\video_002\\annotations\\ytb_002_r028\\annotations.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r029",
+      "frames": 510,
+      "xml_path": "data\\video_002\\annotations\\ytb_002_r029\\annotations.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r030",
+      "frames": 120,
+      "xml_path": "data\\video_002\\annotations\\ytb_002_r030\\annotations.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r031",
+      "frames": 210,
+      "xml_path": "data\\video_002\\annotations\\ytb_002_r031\\annotations.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r032",
+      "frames": 120,
+      "xml_path": "data\\video_002\\annotations\\ytb_002_r032\\annotations.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r033",
+      "frames": 120,
+      "xml_path": "data\\video_002\\annotations\\ytb_002_r033\\annotations.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r034",
+      "frames": 186,
+      "xml_path": "data\\video_002\\annotations\\ytb_002_r034\\annotations.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r035",
+      "frames": 216,
+      "xml_path": "data\\video_002\\annotations\\ytb_002_r035\\annotations.xml",
+      "issue_frames_to_review": 1
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r036",
+      "frames": 195,
+      "xml_path": "data\\video_002\\annotations\\ytb_002_r036\\annotations.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r037",
+      "frames": 360,
+      "xml_path": "data\\video_002\\annotations\\ytb_002_r037\\annotations.xml",
+      "issue_frames_to_review": 1
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r038",
+      "frames": 450,
+      "xml_path": "data\\video_002\\annotations\\ytb_002_r038\\annotations.xml",
+      "issue_frames_to_review": 1
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r039",
+      "frames": 210,
+      "xml_path": "data\\video_002\\annotations\\ytb_002_r039\\annotations.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r040",
+      "frames": 246,
+      "xml_path": "data\\video_002\\annotations\\ytb_002_r040\\annotations.xml",
+      "issue_frames_to_review": 1
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r041",
+      "frames": 150,
+      "xml_path": "data\\video_002\\annotations\\ytb_002_r041\\annotations.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r042",
+      "frames": 180,
+      "xml_path": "data\\video_002\\annotations\\ytb_002_r042\\annotations.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r043",
+      "frames": 516,
+      "xml_path": "data\\video_002\\annotations\\ytb_002_r043\\annotations.xml",
+      "issue_frames_to_review": 1
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r044",
+      "frames": 210,
+      "xml_path": "data\\video_002\\annotations\\ytb_002_r044\\annotations.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r045",
+      "frames": 240,
+      "xml_path": "data\\video_002\\annotations\\ytb_002_r045\\annotations.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r046",
+      "frames": 126,
+      "xml_path": "data\\video_002\\annotations\\ytb_002_r046\\annotations.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r047",
+      "frames": 135,
+      "xml_path": "data\\video_002\\annotations\\ytb_002_r047\\annotations.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r048",
+      "frames": 255,
+      "xml_path": "data\\video_002\\annotations\\ytb_002_r048\\annotations.xml",
+      "issue_frames_to_review": 1
+    },
+    {
+      "split": "train",
+      "video": "video_002",
+      "rally": "ytb_002_r049",
+      "frames": 225,
+      "xml_path": "data\\video_002\\annotations\\ytb_002_r049\\annotations.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "val",
+      "video": "video_005",
+      "rally": "ytb_005_r001",
+      "frames": 525,
+      "xml_path": "data\\video_005\\annotations\\ytb_005_r001\\annotations_v1.0.1.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "excluded",
+      "video": "video_005",
+      "rally": "ytb_005_r002",
+      "frames": 314,
+      "xml_path": "data\\video_005\\annotations\\ytb_005_r002\\annotations_v1.0.1.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "val",
+      "video": "video_005",
+      "rally": "ytb_005_r003",
+      "frames": 147,
+      "xml_path": "data\\video_005\\annotations\\ytb_005_r003\\annotations_v1.0.1.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "excluded",
+      "video": "video_005",
+      "rally": "ytb_005_r004",
+      "frames": 129,
+      "xml_path": "data\\video_005\\annotations\\ytb_005_r004\\annotations_v1.0.1.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "val",
+      "video": "video_005",
+      "rally": "ytb_005_r005",
+      "frames": 261,
+      "xml_path": "data\\video_005\\annotations\\ytb_005_r005\\annotations_v1.0.1.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "excluded",
+      "video": "video_005",
+      "rally": "ytb_005_r006",
+      "frames": 530,
+      "xml_path": "data\\video_005\\annotations\\ytb_005_r006\\annotations_v1.0.1.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "val",
+      "video": "video_005",
+      "rally": "ytb_005_r007",
+      "frames": 221,
+      "xml_path": "data\\video_005\\annotations\\ytb_005_r007\\annotations_v1.0.1.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "val",
+      "video": "video_005",
+      "rally": "ytb_005_r008",
+      "frames": 261,
+      "xml_path": "data\\video_005\\annotations\\ytb_005_r008\\annotations.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "val",
+      "video": "video_005",
+      "rally": "ytb_005_r009",
+      "frames": 624,
+      "xml_path": "data\\video_005\\annotations\\ytb_005_r009\\annotations_v1.0.1.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "excluded",
+      "video": "video_005",
+      "rally": "ytb_005_r010",
+      "frames": 124,
+      "xml_path": "data\\video_005\\annotations\\ytb_005_r010\\annotations_v1.0.1.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "excluded",
+      "video": "video_005",
+      "rally": "ytb_005_r011",
+      "frames": 177,
+      "xml_path": "data\\video_005\\annotations\\ytb_005_r011\\annotations_v1.0.1.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "excluded",
+      "video": "video_005",
+      "rally": "ytb_005_r012",
+      "frames": 132,
+      "xml_path": "data\\video_005\\annotations\\ytb_005_r012\\annotations_v1.0.1.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "excluded",
+      "video": "video_005",
+      "rally": "ytb_005_r013",
+      "frames": 189,
+      "xml_path": "data\\video_005\\annotations\\ytb_005_r013\\annotations_v1.0.1.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "val",
+      "video": "video_005",
+      "rally": "ytb_005_r014",
+      "frames": 300,
+      "xml_path": "data\\video_005\\annotations\\ytb_005_r014\\annotations_v1.0.0.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "val",
+      "video": "video_005",
+      "rally": "ytb_005_r015",
+      "frames": 149,
+      "xml_path": "data\\video_005\\annotations\\ytb_005_r015\\annotations_v1.0.0.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "excluded",
+      "video": "video_005",
+      "rally": "ytb_005_r016",
+      "frames": 569,
+      "xml_path": "data\\video_005\\annotations\\ytb_005_r016\\annotations_v1.0.0.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "excluded",
+      "video": "video_005",
+      "rally": "ytb_005_r017",
+      "frames": 90,
+      "xml_path": "data\\video_005\\annotations\\ytb_005_r017\\annotations_v1.0.1.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "val",
+      "video": "video_005",
+      "rally": "ytb_005_r018",
+      "frames": 210,
+      "xml_path": "data\\video_005\\annotations\\ytb_005_r018\\annotations_v1.0.0.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "excluded",
+      "video": "video_005",
+      "rally": "ytb_005_r019",
+      "frames": 168,
+      "xml_path": "data\\video_005\\annotations\\ytb_005_r019\\annotations_v1.0.1.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "val",
+      "video": "video_005",
+      "rally": "ytb_005_r020",
+      "frames": 177,
+      "xml_path": "data\\video_005\\annotations\\ytb_005_r020\\annotations_v1.0.0.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "excluded",
+      "video": "video_005",
+      "rally": "ytb_005_r021",
+      "frames": 210,
+      "xml_path": "data\\video_005\\annotations\\ytb_005_r021\\annotations_v1.0.0.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "val",
+      "video": "video_005",
+      "rally": "ytb_005_r022",
+      "frames": 360,
+      "xml_path": "data\\video_005\\annotations\\ytb_005_r022\\annotations_v1.0.0.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "excluded",
+      "video": "video_005",
+      "rally": "ytb_005_r023",
+      "frames": 240,
+      "xml_path": "data\\video_005\\annotations\\ytb_005_r023\\annotations_v1.0.0.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "val",
+      "video": "video_005",
+      "rally": "ytb_005_r024",
+      "frames": 150,
+      "xml_path": "data\\video_005\\annotations\\ytb_005_r024\\annotations_v1.0.0.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "val",
+      "video": "video_005",
+      "rally": "ytb_005_r025",
+      "frames": 176,
+      "xml_path": "data\\video_005\\annotations\\ytb_005_r025\\annotations_v1.0.0.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "excluded",
+      "video": "video_005",
+      "rally": "ytb_005_r026",
+      "frames": 117,
+      "xml_path": "data\\video_005\\annotations\\ytb_005_r026\\annotations_v1.0.0.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "val",
+      "video": "video_005",
+      "rally": "ytb_005_r027",
+      "frames": 287,
+      "xml_path": "data\\video_005\\annotations\\ytb_005_r027\\annotations_v1.0.1.xml",
+      "issue_frames_to_review": 1
+    },
+    {
+      "split": "val",
+      "video": "video_005",
+      "rally": "ytb_005_r028",
+      "frames": 330,
+      "xml_path": "data\\video_005\\annotations\\ytb_005_r028\\annotations_v1.0.0.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "excluded",
+      "video": "video_005",
+      "rally": "ytb_005_r029",
+      "frames": 482,
+      "xml_path": "data\\video_005\\annotations\\ytb_005_r029\\annotations_v1.0.0.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "val",
+      "video": "video_005",
+      "rally": "ytb_005_r030",
+      "frames": 262,
+      "xml_path": "data\\video_005\\annotations\\ytb_005_r030\\annotations_v1.0.0.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "excluded",
+      "video": "video_005",
+      "rally": "ytb_005_r031",
+      "frames": 240,
+      "xml_path": "data\\video_005\\annotations\\ytb_005_r031\\annotations_v1.0.1.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "excluded",
+      "video": "video_005",
+      "rally": "ytb_005_r032",
+      "frames": 149,
+      "xml_path": "data\\video_005\\annotations\\ytb_005_r032\\annotations_v1.0.0.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "excluded",
+      "video": "video_005",
+      "rally": "ytb_005_r033",
+      "frames": 255,
+      "xml_path": "data\\video_005\\annotations\\ytb_005_r033\\annotations_v1.0.0.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "excluded",
+      "video": "video_005",
+      "rally": "ytb_005_r034",
+      "frames": 285,
+      "xml_path": "data\\video_005\\annotations\\ytb_005_r034\\annotations_v1.0.0.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "val",
+      "video": "video_005",
+      "rally": "ytb_005_r035",
+      "frames": 135,
+      "xml_path": "data\\video_005\\annotations\\ytb_005_r035\\annotations_v1.0.1.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "val",
+      "video": "video_005",
+      "rally": "ytb_005_r036",
+      "frames": 342,
+      "xml_path": "data\\video_005\\annotations\\ytb_005_r036\\annotations_v1.0.0.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "val",
+      "video": "video_005",
+      "rally": "ytb_005_r037",
+      "frames": 212,
+      "xml_path": "data\\video_005\\annotations\\ytb_005_r037\\annotations_v1.0.1.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "excluded",
+      "video": "video_005",
+      "rally": "ytb_005_r038",
+      "frames": 600,
+      "xml_path": "data\\video_005\\annotations\\ytb_005_r038\\annotations_v1.0.0.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r001",
+      "frames": 119,
+      "xml_path": "data\\video_008\\annotations\\ytb_008_r001\\annotations.xml",
+      "issue_frames_to_review": 2
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r002",
+      "frames": 225,
+      "xml_path": "data\\video_008\\annotations\\ytb_008_r002\\annotations.xml",
+      "issue_frames_to_review": 7
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r003",
+      "frames": 120,
+      "xml_path": "data\\video_008\\annotations\\ytb_008_r003\\annotations.xml",
+      "issue_frames_to_review": 2
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r004",
+      "frames": 255,
+      "xml_path": "data\\video_008\\annotations\\ytb_008_r004\\annotations.xml",
+      "issue_frames_to_review": 2
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r005",
+      "frames": 315,
+      "xml_path": "data\\video_008\\annotations\\ytb_008_r005\\annotations.xml",
+      "issue_frames_to_review": 9
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r006",
+      "frames": 90,
+      "xml_path": "data\\video_008\\annotations\\ytb_008_r006\\annotations.xml",
+      "issue_frames_to_review": 1
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r007",
+      "frames": 180,
+      "xml_path": "data\\video_008\\annotations\\ytb_008_r007\\annotations.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r008",
+      "frames": 105,
+      "xml_path": "data\\video_008\\annotations\\ytb_008_r008\\annotations.xml",
+      "issue_frames_to_review": 1
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r009",
+      "frames": 165,
+      "xml_path": "data\\video_008\\annotations\\ytb_008_r009\\annotations.xml",
+      "issue_frames_to_review": 4
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r010",
+      "frames": 99,
+      "xml_path": "data\\video_008\\annotations\\ytb_008_r010\\annotations.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r011",
+      "frames": 174,
+      "xml_path": "data\\video_008\\annotations\\ytb_008_r011\\annotations.xml",
+      "issue_frames_to_review": 1
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r012",
+      "frames": 150,
+      "xml_path": "data\\video_008\\annotations\\ytb_008_r012\\annotations.xml",
+      "issue_frames_to_review": 1
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r013",
+      "frames": 120,
+      "xml_path": "data\\video_008\\annotations\\ytb_008_r013\\annotations.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r014",
+      "frames": 345,
+      "xml_path": "data\\video_008\\annotations\\ytb_008_r014\\annotations.xml",
+      "issue_frames_to_review": 1
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r015",
+      "frames": 330,
+      "xml_path": "data\\video_008\\annotations\\ytb_008_r015\\annotations.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r017",
+      "frames": 165,
+      "xml_path": "data\\video_008\\annotations\\ytb_008_r017\\annotations.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r018",
+      "frames": 255,
+      "xml_path": "data\\video_008\\annotations\\ytb_008_r018\\annotations.xml",
+      "issue_frames_to_review": 1
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r019",
+      "frames": 270,
+      "xml_path": "data\\video_008\\annotations\\ytb_008_r019\\annotations.xml",
+      "issue_frames_to_review": 1
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r020",
+      "frames": 465,
+      "xml_path": "data\\video_008\\annotations\\ytb_008_r020\\annotations.xml",
+      "issue_frames_to_review": 3
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r021",
+      "frames": 120,
+      "xml_path": "data\\video_008\\annotations\\ytb_008_r021\\annotations.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r022",
+      "frames": 300,
+      "xml_path": "data\\video_008\\annotations\\ytb_008_r022\\annotations.xml",
+      "issue_frames_to_review": 5
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r023",
+      "frames": 90,
+      "xml_path": "data\\video_008\\annotations\\ytb_008_r023\\annotations.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r024",
+      "frames": 240,
+      "xml_path": "data\\video_008\\annotations\\ytb_008_r024\\annotations.xml",
+      "issue_frames_to_review": 2
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r025",
+      "frames": 165,
+      "xml_path": "data\\video_008\\annotations\\ytb_008_r025\\annotations.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r026",
+      "frames": 180,
+      "xml_path": "data\\video_008\\annotations\\ytb_008_r026\\annotations.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r027",
+      "frames": 114,
+      "xml_path": "data\\video_008\\annotations\\ytb_008_r027\\annotations.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r029",
+      "frames": 492,
+      "xml_path": "data\\video_008\\annotations\\ytb_008_r029\\annotations.xml",
+      "issue_frames_to_review": 1
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r030",
+      "frames": 183,
+      "xml_path": "data\\video_008\\annotations\\ytb_008_r030\\annotations.xml",
+      "issue_frames_to_review": 1
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r031",
+      "frames": 90,
+      "xml_path": "data\\video_008\\annotations\\ytb_008_r031\\annotations.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r060",
+      "frames": 540,
+      "xml_path": "data\\video_008\\annotations\\ytb_008_r060\\annotations.xml",
+      "issue_frames_to_review": 2
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r061",
+      "frames": 150,
+      "xml_path": "data\\video_008\\annotations\\ytb_008_r061\\annotations.xml",
+      "issue_frames_to_review": 1
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r062",
+      "frames": 114,
+      "xml_path": "data\\video_008\\annotations\\ytb_008_r062\\annotations.xml",
+      "issue_frames_to_review": 1
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r063",
+      "frames": 87,
+      "xml_path": "data\\video_008\\annotations\\ytb_008_r063\\annotations.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r064",
+      "frames": 96,
+      "xml_path": "data\\video_008\\annotations\\ytb_008_r064\\annotations.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r065",
+      "frames": 117,
+      "xml_path": "data\\video_008\\annotations\\ytb_008_r065\\annotations.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r066",
+      "frames": 90,
+      "xml_path": "data\\video_008\\annotations\\ytb_008_r066\\annotations.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r067",
+      "frames": 78,
+      "xml_path": "data\\video_008\\annotations\\ytb_008_r067\\annotations.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r068",
+      "frames": 294,
+      "xml_path": "data\\video_008\\annotations\\ytb_008_r068\\annotations.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r069",
+      "frames": 99,
+      "xml_path": "data\\video_008\\annotations\\ytb_008_r069\\annotations.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r070",
+      "frames": 279,
+      "xml_path": "data\\video_008\\annotations\\ytb_008_r070\\annotations.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r071",
+      "frames": 171,
+      "xml_path": "data\\video_008\\annotations\\ytb_008_r071\\annotations.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r072",
+      "frames": 315,
+      "xml_path": "data\\video_008\\annotations\\ytb_008_r072\\annotations.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r074",
+      "frames": 156,
+      "xml_path": "data\\video_008\\annotations\\ytb_008_r074\\annotations.xml",
+      "issue_frames_to_review": 2
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r075",
+      "frames": 642,
+      "xml_path": "data\\video_008\\annotations\\ytb_008_r075\\annotations.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r076",
+      "frames": 282,
+      "xml_path": "data\\video_008\\annotations\\ytb_008_r076\\annotations.xml",
+      "issue_frames_to_review": 1
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r077",
+      "frames": 153,
+      "xml_path": "data\\video_008\\annotations\\ytb_008_r077\\annotations.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r079",
+      "frames": 291,
+      "xml_path": "data\\video_008\\annotations\\ytb_008_r079\\annotations.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r080",
+      "frames": 198,
+      "xml_path": "data\\video_008\\annotations\\ytb_008_r080\\annotations.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r081",
+      "frames": 120,
+      "xml_path": "data\\video_008\\annotations\\ytb_008_r081\\annotations.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r083",
+      "frames": 222,
+      "xml_path": "data\\video_008\\annotations\\ytb_008_r083\\annotations.xml",
+      "issue_frames_to_review": 0
+    },
+    {
+      "split": "train",
+      "video": "video_008",
+      "rally": "ytb_008_r084",
+      "frames": 186,
+      "xml_path": "data\\video_008\\annotations\\ytb_008_r084\\annotations.xml",
+      "issue_frames_to_review": 0
+    }
+  ],
+  "selection": "Seed 20261117; 200000 random whole-rally subsets of size 19; require exact target; minimize status and six chronological-bin proportion differences; no model predictions used. Chronological bins follow rally ids, not source timestamps.",
+  "important": "Raw frame counts before uncertain filtering, annotation repair and TrackNet sequence construction.",
+  "active_manifest": "data/split_manifest.json",
+  "note": "Original rally paths below are historical; use active_manifest for current paths."
+}

@@ -1,0 +1,50 @@
+{
+  "preprocessing": "cv2.imread -> BGR2RGB -> INTER_LINEAR -> float32 / 255",
+  "width": 512,
+  "height": 288,
+  "batch_size": 4,
+  "output_channel": 2,
+  "match_radius_px": 5.0,
+  "temporal_policy": "causal 3-frame windows; reset on gaps/rally boundaries",
+  "ignored_label": "uncertain",
+  "checkpoint_selection": "validation F1 after validation threshold calibration",
+  "epochs_to_compare": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "preflight": [
+    {
+      "index": 0,
+      "exact_match": true,
+      "old_pil_mean_difference": 0.010094230994582176,
+      "old_pil_max_difference": 0.4705882668495178
+    },
+    {
+      "index": 12,
+      "exact_match": true,
+      "old_pil_mean_difference": 0.010287265293300152,
+      "old_pil_max_difference": 0.4705882668495178
+    },
+    {
+      "index": 14,
+      "exact_match": true,
+      "old_pil_mean_difference": 0.010315066203474998,
+      "old_pil_max_difference": 0.4705882668495178
+    },
+    {
+      "index": 2159,
+      "exact_match": true,
+      "old_pil_mean_difference": 0.009984961710870266,
+      "old_pil_max_difference": 0.458823561668396
+    },
+    {
+      "index": 4318,
+      "exact_match": true,
+      "old_pil_mean_difference": 0.009320950135588646,
+      "old_pil_max_difference": 0.4784314036369324
+    }
+  ]
+}

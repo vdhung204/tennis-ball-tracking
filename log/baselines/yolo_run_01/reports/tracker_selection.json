@@ -1,0 +1,58 @@
+{
+  "method": "temporal",
+  "raw_threshold": 0.021942138671875,
+  "parameters": {
+    "min_conf": 0.06,
+    "acceleration_weight": 0.6,
+    "motion_weight": 1.6,
+    "color_weight": 0.4
+  },
+  "max_gap": 0,
+  "validation_selected": {
+    "threshold": 0.0,
+    "tolerance_px": 5.0,
+    "tp": 3988,
+    "fp": 168,
+    "fn": 317,
+    "tn": 214,
+    "precision": 0.9595765158806545,
+    "recall": 0.9263646922183507,
+    "f1": 0.9426781704290274,
+    "frames": 4602
+  },
+  "validation_raw": {
+    "threshold": 0.021942138671875,
+    "tolerance_px": 5.0,
+    "tp": 3605,
+    "fp": 997,
+    "fn": 700,
+    "tn": 0,
+    "precision": 0.7833550630160799,
+    "recall": 0.8373983739837398,
+    "f1": 0.8094756932749523,
+    "frames": 4602
+  },
+  "interpolation_policy": {
+    "minimum_validation_examples": 20,
+    "minimum_validation_precision": 0.8
+  },
+  "oracle_recall": {
+    "1": 0.8373983739837398,
+    "3": 0.9284552845528455,
+    "5": 0.9477351916376306,
+    "10": 0.9688734030197445,
+    "20": 0.9767711962833914
+  },
+  "selection_split": "val",
+  "input_cache": "/content/yolo_workspace/candidates/val_refined.jsonl",
+  "cache_metadata": {
+    "checkpoint": "/content/yolo_workspace/refine_low_lr_best_point_f1.pt",
+    "sha256": "e2d3b90939e73cb514867666bd6468039638ff61d11ac0bd284128a3a4c590c8",
+    "frames": 5129,
+    "split": "val",
+    "imgsz": 1280,
+    "batch": 16,
+    "players": false,
+    "annotation_sha256": "6458d9b767f1d0029d48a341db654dd8913b189ddea2f0aeccddd0530d9b2445"
+  }
+}

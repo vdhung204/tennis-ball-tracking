@@ -1,0 +1,13 @@
+{
+  "title": "So s\u00e1nh c\u00e1c checkpoint v\u00e0 ch\u1ecdn tracking tr\u00ean validation",
+  "started": 1795587382.600155,
+  "command": [
+    "python3",
+    "/content/phase2_tools/phase3_evaluation.py",
+    "--stage",
+    "validation"
+  ],
+  "stage": "complete",
+  "seconds": 2138.8737168312073,
+  "log_path": "/content/drive/MyDrive/tennis_cv_experiments_v3/logs/4d0e053a52b548a2ba9e9f50f34bb0b1.log"
+}

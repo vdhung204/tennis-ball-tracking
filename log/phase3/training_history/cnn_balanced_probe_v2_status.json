@@ -1,0 +1,11 @@
+{
+  "stage": "complete",
+  "model": "cnn",
+  "run_name": "cnn_balanced_probe_v2",
+  "timestamp": 1795544664.1635306,
+  "completed_epochs": 3,
+  "best_f1": 0.8941623160892264,
+  "best_epoch": 3,
+  "improved_over_baseline": true,
+  "best_checkpoint": "/content/drive/MyDrive/tennis_cv_experiments_v2/cnn_balanced_probe_v2/weights/best.pt"
+}

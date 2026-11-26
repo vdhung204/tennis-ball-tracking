@@ -1,0 +1,5 @@
+Đã hoàn tất từ phiên trước, không chạy lại: yolo_blur_scale_smoke
+Khôi phục checkpoint: best.pt | MiB: 90.5
+Khôi phục checkpoint: epoch01.pt | MiB: 90.5
+Khôi phục checkpoint: last.pt | MiB: 90.5
+Sẽ tiếp tục từ checkpoint và chấm nốt validation còn thiếu.

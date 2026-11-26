@@ -1,0 +1,81 @@
+[
+  {
+    "rally": "ytb_001_r001",
+    "passed": true
+  },
+  {
+    "rally": "ytb_001_r002",
+    "passed": true
+  },
+  {
+    "rally": "ytb_001_r003",
+    "passed": true
+  },
+  {
+    "rally": "ytb_001_r004",
+    "passed": true
+  },
+  {
+    "rally": "ytb_001_r005",
+    "passed": true
+  },
+  {
+    "rally": "ytb_001_r006",
+    "passed": true
+  },
+  {
+    "rally": "ytb_001_r008",
+    "passed": true
+  },
+  {
+    "rally": "ytb_001_r009",
+    "passed": true
+  },
+  {
+    "rally": "ytb_001_r010",
+    "passed": true
+  },
+  {
+    "rally": "ytb_001_r011",
+    "passed": true
+  },
+  {
+    "rally": "ytb_001_r012",
+    "passed": true
+  },
+  {
+    "rally": "ytb_001_r015",
+    "passed": true
+  },
+  {
+    "rally": "ytb_001_r016",
+    "passed": true
+  },
+  {
+    "rally": "ytb_001_r017",
+    "passed": false,
+    "error": "000038.png: box mâu thuẫn với fully_occluded"
+  },
+  {
+    "rally": "ytb_001_r018",
+    "passed": false,
+    "error": "000000.png: chưa có box hoặc Tag"
+  },
+  {
+    "rally": "ytb_001_r019",
+    "passed": false,
+    "error": "000016.png: chưa có box hoặc Tag"
+  },
+  {
+    "rally": "ytb_001_r020",
+    "passed": true
+  },
+  {
+    "rally": "ytb_001_r021",
+    "passed": true
+  },
+  {
+    "rally": "ytb_001_r022",
+    "passed": true
+  }
+]

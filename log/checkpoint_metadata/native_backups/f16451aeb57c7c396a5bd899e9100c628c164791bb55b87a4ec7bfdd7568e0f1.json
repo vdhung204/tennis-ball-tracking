@@ -1,0 +1,69 @@
+{
+  "source": "phase2_live_backup/tracknet_balanced_probe_v2/epoch02.pt",
+  "sha256": "f16451aeb57c7c396a5bd899e9100c628c164791bb55b87a4ec7bfdd7568e0f1",
+  "metadata": {
+    "epoch": 2,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 5.7473389932293563e-05,
+        "train_seconds": 1105.7339625358582,
+        "skipped_amp_updates": 0,
+        "val_f1": 0.7949101796407185,
+        "val_precision": 0.8585286984640259,
+        "val_recall": 0.7400696864111498,
+        "val_threshold": 0.5412876009941101
+      },
+      {
+        "epoch": 2,
+        "train_loss": 5.285159963023034e-05,
+        "train_seconds": 1107.3574802875519,
+        "skipped_amp_updates": 0
+      }
+    ],
+    "config": {
+      "model": "tracknet",
+      "run_name": "tracknet_balanced_probe_v2",
+      "initial_checkpoint": "/content/drive/MyDrive/datasets/tennis_dataset/tracknetv2_run_01/epoch04.pt",
+      "baseline_val_f1": 0.7858325901388712,
+      "epochs": 3,
+      "batch": 8,
+      "seed": 42,
+      "input_size": [
+        512,
+        288
+      ],
+      "optimizer": "Adadelta lr0.3",
+      "optimizer_initialization": "fresh fine-tuning optimizer",
+      "loss": "binary focal gamma2 mean",
+      "augmentation": {
+        "horizontal_flip": 0.5,
+        "brightness": [
+          0.85,
+          1.15
+        ],
+        "contrast": [
+          0.85,
+          1.15
+        ],
+        "motion_blur_probability": 0.15,
+        "motion_blur_kernel": 3,
+        "synchronized_three_frames": true
+      },
+      "sampler": {
+        "blurred_sequence_weight": 2.5,
+        "empty_target_weight": 1.5,
+        "other_weight": 1.0
+      },
+      "selection": "validation point F1; keep original baseline if none improves",
+      "test_used": false,
+      "training_memory_format": "channels_last",
+      "validation_memory_format": "contiguous canonical",
+      "cudnn_benchmark": true,
+      "amp_overflow_policy": "skip update, halve loss scale, stop after 3 consecutive or over 10 skips per epoch"
+    },
+    "best_f1": 0.7949101796407185,
+    "best_epoch": 1,
+    "validation_pending": true
+  }
+}

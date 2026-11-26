@@ -1,0 +1,27 @@
+TENNIS VISUALIZER — KẾT QUẢ KIỂM CHỨNG
+
+Cùng tập frame được chấm và sai số 5 pixel trong hệ 512x288.
+Các mạng dùng kích thước đầu vào khác nhau; hệ YOLO dùng ngữ cảnh tương lai của video offline.
+Đây là so sánh các pipeline, không phải so sánh kiến trúc với ngân sách đầu vào giống hệt nhau.
+
+VAL
+TrackNetV2: P=86.86% R=71.71% F1=78.56%
+TrackNetV2 + Kalman: P=82.78% R=76.26% F1=79.39%
+YOLO detector: P=78.34% R=83.74% F1=80.95%
+YOLO + association: P=95.96% R=92.64% F1=94.27%
+Điểm nội suy được chấm: 0
+F1 chỉ dùng điểm đo: 94.27%
+
+TEST
+TrackNetV2: P=97.69% R=21.11% F1=34.71%
+TrackNetV2 + Kalman: P=93.28% R=31.93% F1=47.58%
+YOLO detector: P=57.64% R=61.94% F1=59.72%
+YOLO + association: P=84.43% R=77.04% F1=80.57%
+Điểm nội suy được chấm: 0
+F1 chỉ dùng điểm đo: 80.57%
+
+GIỚI HẠN
+Sân được hiệu chỉnh cho hai camera cố định; camera mới cần cấu hình riêng.
+Sân thu nhỏ không đo tọa độ 3D, tốc độ bóng hay điểm rơi.
+Test hiện tại thuộc một video nguồn; kết quả chưa chứng minh độ ổn định trên mọi sân hoặc video truyền hình.
+Thư mục experiments lưu các lựa chọn đã so trên validation; checkpoint cuối không được chọn theo F1 test.

@@ -1,0 +1,55 @@
+{
+  "export": {
+    "source_checkpoint_sha256": "6ff2132ae99dbbf97f296dde2e5bacc4f1a035554003e09dd5389600e09bfc96",
+    "deploy_checkpoint_sha256": "2c9a866a02fa74ad2ed73f6822a9db3b1b34147cd76c2ccb86baadec0fd01ee4",
+    "all_state_tensors_equal": true,
+    "compared_tensors": 499,
+    "selected_model": "yolo_epoch02",
+    "source_checkpoint": "/content/phase2_runs/yolo_blur_scale_v2/weights/epoch02.pt",
+    "tracker_selection_split": "val",
+    "test_used_for_selection": false,
+    "court_method": "manual calibration for fixed cameras",
+    "offline_association": true,
+    "imgsz": 1280,
+    "batch": 16,
+    "quantize": 16,
+    "source_checkpoint_bytes": 94916067,
+    "deployment_checkpoint_bytes": 19265986,
+    "runtime": {
+      "python": "3.13.16",
+      "torch": "2.14.1+cu130",
+      "ultralytics": "8.4.218",
+      "numpy": "2.4.6",
+      "opencv": "4.14.0",
+      "gpu": "Tesla T4"
+    }
+  },
+  "real_video": {
+    "frames": 177,
+    "render_fps": 30.0,
+    "source_fps_metadata_available": true,
+    "timing_basis": "input_video_metadata",
+    "measured_ball_frames": 116,
+    "interpolated_ball_frames": 0,
+    "missing_ball_frames": 61,
+    "court_calibration": "manual fixed-camera correspondences",
+    "minicourt_ball": "ground-plane homography projection of image location, not 3-D position or bounce estimate",
+    "player_detection": "COCO pretrained YOLO person detections associated by court half and motion",
+    "rallies": [
+      [
+        "video_001",
+        "input_video"
+      ]
+    ],
+    "source_video": "demo_input.mp4",
+    "source_fps": 30.0,
+    "output_fps": 30.0,
+    "inference_fps": 9.042573451257068,
+    "end_to_end_fps": 5.854314162997639,
+    "inference_seconds": 19.574073791503906,
+    "total_seconds": 30.234113693237305,
+    "offline_association": true,
+    "ball_checkpoint_sha256": "2c9a866a02fa74ad2ed73f6822a9db3b1b34147cd76c2ccb86baadec0fd01ee4",
+    "annotations_used_for_inference": false
+  }
+}

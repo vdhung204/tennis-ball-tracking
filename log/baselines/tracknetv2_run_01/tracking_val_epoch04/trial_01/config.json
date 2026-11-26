@@ -1,0 +1,11 @@
+{
+  "checkpoint_epoch": 4,
+  "split": "val",
+  "high_threshold": 0.4959107488393783,
+  "low_threshold": 0.25,
+  "max_gap_frames": 3,
+  "acceleration_sigma": 4.0,
+  "measurement_sigma": 2.0,
+  "gate_squared": 9.0,
+  "match_radius_px": 5.0
+}

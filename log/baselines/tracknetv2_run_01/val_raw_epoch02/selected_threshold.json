@@ -1,0 +1,9 @@
+{
+  "checkpoint_epoch": 2,
+  "selection_split": "val",
+  "match_radius_px": 5.0,
+  "threshold": 0.5487339496612549,
+  "val_precision": 0.8230353929214157,
+  "val_recall": 0.6373983739837399,
+  "val_f1": 0.7184186411834009
+}

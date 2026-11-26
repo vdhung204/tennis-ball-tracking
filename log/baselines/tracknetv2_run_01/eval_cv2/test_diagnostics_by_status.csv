@@ -1,0 +1,5 @@
+status,frames,correct_detections,missed_positive_frames,false_detections_on_empty,median_peak_score
+blurred_visible,1518,305,1213,0,0.2652138769626617
+fully_occluded,306,0,0,1,0.1238950043916702
+out_of_frame,368,0,0,5,0.1411640122532844
+visible,2481,539,1942,0,0.2731864154338836

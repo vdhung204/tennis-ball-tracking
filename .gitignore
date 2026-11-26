@@ -216,3 +216,57 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# Datasets and videos
+data/
+!data/
+data/*
+!data/cut_rally.py
+!data/extract_frames.py
+!data/rally_times.txt
+!data/README.md
+!data/split_manifest.json
+!data/split_rallies.csv
+datasets/
+*.mp4
+*.avi
+*.mov
+
+# Model weights
+weights/
+checkpoints/
+*.pt
+*.pth
+*.onnx
+
+# Training outputs
+runs/
+outputs/
+wandb/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+.codex/
+
+# Local report previews, QA renders and backup copies
+/tmp/
+
+# Keep research notes, complete experiment logs and the curated demo assets.
+!log/**/*.log
+!checkpoints/
+!checkpoints/**/
+!checkpoints/**/*.json
+!checkpoints/**/*.csv
+!checkpoints/**/*.md
+!checkpoints/**/*.pt
+!model/pretrained/
+!model/pretrained/*.pt
+!demo/videos/**/*.mp4
+!demo/input.mp4
+demo/outputs/
+src/tennis_visualizer/yolo_config/

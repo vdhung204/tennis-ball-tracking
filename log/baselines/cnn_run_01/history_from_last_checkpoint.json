@@ -1,0 +1,64 @@
+{
+  "source_checkpoint_sha256": "84f82afb8e1782f2d9ab00f6e3886961e690089c74ff854062000a7ea84626e9",
+  "epoch": 8,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.06073022772887033,
+      "val_loss": 0.006639365662509477,
+      "seconds": 5566.907227615
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.0026883425226032673,
+      "val_loss": 0.004864934336277198,
+      "seconds": 5779.982374002
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.0015586756395603752,
+      "val_loss": 0.0039193207882774915,
+      "seconds": 5474.414947708
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.0012515993973394634,
+      "val_loss": 0.003386986316478755,
+      "seconds": 5474.509186031999
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.0009899216569149007,
+      "val_loss": 0.0032246339086647474,
+      "seconds": 5522.226689723
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.0009316797703080659,
+      "val_loss": 0.0038158324036315842,
+      "seconds": 5410.2415831789995
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.0007796072638255124,
+      "val_loss": 0.004287074047349295,
+      "seconds": 5561.481127364999
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.0007355902912430515,
+      "val_loss": 0.004558494440077205,
+      "seconds": 5652.71181138
+    }
+  ],
+  "config": {
+    "model_name": "TennisBallCNN",
+    "target_width": 512,
+    "target_height": 288,
+    "heatmap_radius": 2.5,
+    "pos_weight": 100.0,
+    "learning_rate": 0.0001,
+    "batch_size": 4,
+    "seed": 42
+  }
+}

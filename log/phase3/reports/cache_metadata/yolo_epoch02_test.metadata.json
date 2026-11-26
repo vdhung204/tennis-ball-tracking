@@ -1,0 +1,13 @@
+{
+  "checkpoint": "/content/phase2_runs/yolo_blur_scale_v2/weights/epoch02.pt",
+  "sha256": "6ff2132ae99dbbf97f296dde2e5bacc4f1a035554003e09dd5389600e09bfc96",
+  "frames": 5004,
+  "split": "test",
+  "imgsz": 1280,
+  "batch": 16,
+  "players": false,
+  "annotation_sha256": "6458d9b767f1d0029d48a341db654dd8913b189ddea2f0aeccddd0530d9b2445",
+  "decoder": "official PIL path in two workers; canonical fallback if equivalence fails",
+  "parallel_decode_equivalence": true,
+  "checked_frames": 16
+}
